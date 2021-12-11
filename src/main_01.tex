@@ -1,0 +1,97 @@
+%=======================================%
+%																					%
+%			      Pleanote: a pleasing novel template				%
+%						     by Samuel Gaucher							%
+%									Mar 2019									%
+%																					%
+%										***										%
+%							     Happy writing!								%
+%										***										%
+%=======================================%
+
+\documentclass{pleanote} 	% pleanote.cls file (must be in same folder) contains all includes, packages, dimensions, etc. 
+
+
+% ====================
+% = DOCUMENT CONTENT = 
+% ====================
+\def\theauthorAnon{Wildbow}
+\def\theauthorReal{John McCrae}
+\def\yourtitle{Worm}
+\def\year{2013}
+
+\def\wormsep{+++++++++++++++++++++++}
+
+% ================
+%  = THE DOCUMENT =
+% ================
+\begin{document}
+\setlength{\pdfpagewidth}{12.5cm} 	% define the size of the pdf pages
+\setlength{\pdfpageheight}{19.5cm} 	% 
+\setlength{\parskip}{0cm} 					% set spacing between paragraphs
+\begin{spacing}{0.96} 						% set spacing between text lines
+
+
+% ============
+% = TITLE PAGE =
+% ============
+\thispagestyle{empty}
+\begin{center}
+\huge\theauthorAnon\\
+\vspace{2.1cm}
+\scalebox{3}{\Huge\textbf{\yourtitle}}\\
+\vspace{3.0cm}
+\normalsize
+THE ROAD TO HELL\\
+IS PAVED WITH\\
+GOOD INTENTIONS\\
+\vfill
+\Large\textit{A Complete Web Serial}
+\end{center}
+
+% =============
+%  = DEDICATION =
+% =============
+\newpage
+\thispagestyle{empty}
+\vspace*{\fill}
+\begin{center}
+Copyright {\footnotesize{\textcopyright{}}} \year{} by \theauthorReal{} \\
+\vspace{0.5cm}
+All rights reserved. No part of this work may be reproduced or transmitted in any
+form or by any means, electronic or mechanical, including photocopying and
+recording, or by any information storage or retrieval system, without the prior written
+\vspace{1.0cm}
+permission of the publisher. \\
+Printed by Mike Schw\"orer \\
+Typeset with \LaTeX{} and the \textit{Pleanote} template \\
+\end{center}
+
+
+% ============
+%  = CHAPTERS =
+% ============
+\pagenumbering{arabic} % return to arabic page numbering
+
+\newpage
+\thispagestyle{empty}
+\vspace*{\fill}
+\begin{center}
+\scalebox{1.5}{\Huge\textbf{Arc 1}}\\
+\vspace{1cm}
+\scalebox{2}{\Huge\textbf{Gestation}}\\
+\end{center}
+\vspace*{\fill}
+
+
+\setcounter{page}{1}
+\input{arcs/01_gestation}
+
+% ==========
+%  = THE END =
+% ==========
+\newpage
+\thispagestyle{empty}
+\null
+\end{spacing}
+\end{document}
