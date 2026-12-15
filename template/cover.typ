@@ -223,8 +223,6 @@
     Book #roman(vol-no) \
     Arcs #first–#last \
     By #cfg.book.author
-    #v(0.8em)
-    Art by #vol.art-credits
   ])
 }
 
