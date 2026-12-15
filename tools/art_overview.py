@@ -1,10 +1,15 @@
 #!/usr/bin/env python3
-"""Build out/art-overview/: a browsable page of the current cover art, all
-alternatives and the known problems (thumbnails, effective dpi, cover renders).
+"""Build out/art-overview/: a browsable page of every open design decision
+(cover art, emblems, blurbs, epigraphs, dividers), the current state and all
+collected images.
+
+Images are bundled as data URIs into packs/*.json, which keeps the number of
+files to publish small.
 
   tools/art_overview.py            (needs built interiors for the spine widths)
 """
 
+import base64
 import json
 import re
 import shutil
@@ -20,7 +25,9 @@ import build  # noqa: E402
 ROOT = build.ROOT
 ART = ROOT / "data" / "artwork"
 OUT = ROOT / "out" / "art-overview"
-THUMBS = OUT / "img"
+CACHE = build.OUT / "art-overview-cache"
+THUMBS = CACHE / "img"
+PACK_LIMIT = 2_500_000  # bytes of image data per pack
 
 SECTIONS = {
     "Used in kkzinho's print": "current",
@@ -141,81 +148,214 @@ def thumb(src: Path, dst: Path, width=520):
         run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(src), "-vf", vf, "-frames:v", "1", "-q:v", "80", str(dst)])
 
 
+def read_json(path: Path, default):
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else default
+
+
+def picked(entries):
+    return next((e for e in entries if e.get("pick")), entries[0] if entries else None)
+
+
+def resolve(base: Path, name: str) -> Path:
+    """Index files name their images relative to the repository or to themselves."""
+    return next((p for p in (ROOT / name, base / name) if p.exists()), ROOT / name)
+
+
+def collect_options():
+    generated = read_json(ART / "generated" / "index.json", [])
+    for g in generated:
+        g["path"] = str(resolve(ART / "generated", g["file"]).relative_to(ROOT))
+    symbols = read_json(ART / "symbol" / "volumes" / "index.json", [])
+    for s in symbols:
+        s["path"] = str(resolve(ART / "symbol" / "volumes", s["file"]).relative_to(ROOT))
+    dividers = read_json(ART / "divider" / "index.json", [])
+    for d in dividers:
+        d["path"] = str(resolve(ART / "divider", d["file"]).relative_to(ROOT))
+    epigraphs = {}
+    for p in sorted((ROOT / "options").glob("epigraphs-*.json")):
+        epigraphs |= read_json(p, {})
+    return {
+        "generated": generated,
+        "symbols": symbols,
+        "dividers": dividers,
+        "blurbs": read_json(ROOT / "options" / "blurbs.json", {"official": [], "volumes": {}}),
+        "epigraphs": epigraphs,
+        "upscaled": [
+            {"path": str(p.relative_to(ROOT)), "size": list(build.image_size(p))}
+            for p in sorted((ART / "upscaled").glob("*.*"))
+            if p.suffix.lower() in (".jpg", ".png")
+        ],
+        "compare": [str(p.relative_to(ROOT)) for p in sorted((ART / "upscaled" / "compare").glob("*.*"))],
+    }
+
+
+def write_packs(files):
+    """files: key -> image path. Returns the pack names in load order."""
+    shutil.rmtree(OUT / "packs", ignore_errors=True)
+    (OUT / "packs").mkdir(parents=True)
+    names, pack, size = [], {}, 0
+
+    def flush():
+        nonlocal pack, size
+        if pack:
+            names.append(f"packs/p{len(names):02d}.json")
+            (OUT / names[-1]).write_text(json.dumps(pack, indent=0), encoding="utf-8")
+        pack, size = {}, 0
+
+    for key, path in files.items():
+        raw = path.read_bytes()
+        mime = {".svg": "image/svg+xml", ".webp": "image/webp", ".png": "image/png"}[path.suffix]
+        if size + len(raw) > PACK_LIMIT:
+            flush()
+        pack[key] = f"data:{mime};base64," + base64.b64encode(raw).decode()
+        size += len(raw)
+    flush()
+    return names
+
+
 def main():
     cfg, printer = build.load_cfg()
     with open(ROOT / "cover.toml", "rb") as f:
         design = tomllib.load(f)
+    structure = read_json(ROOT / "content" / "structure.json", {})
+    with open(ROOT / "content" / "epigraphs.toml", "rb") as f:
+        epigraphs = tomllib.load(f)
     boxes = target_boxes(printer, design)
-    if OUT.exists():
-        shutil.rmtree(OUT / "covers", ignore_errors=True)
+    shutil.rmtree(OUT, ignore_errors=True)
+    OUT.mkdir(parents=True)
     THUMBS.mkdir(parents=True, exist_ok=True)
-    (OUT / "covers").mkdir(exist_ok=True)
 
-    items = collect()
-    jobs = []
-    for i, it in enumerate(items):
-        src = ROOT / it["path"]
-        it["id"] = f"a{i:03d}"
-        size = image_size(src)
-        it["size"] = list(size) if size else None
-        it["dpiFront"] = dpi(size, boxes["front"])
-        it["dpiBack"] = dpi(size, boxes["back"])
-        it["thumb"] = f"img/{it['id']}.webp"
-        jobs.append((src, THUMBS / f"{it['id']}.webp"))
+    options = collect_options()
+    files, jobs = {}, []
 
-    by_path = {it["path"]: it for it in items}
-    volumes = []
-    for v in cfg["volume"]:
-        entry = {"number": v["number"], "title": v["title"], "arcs": v["arcs"], "credits": v["art-credits"]}
-        for side in ("front", "back"):
-            path = v.get(f"{side}-art", "")
-            it = by_path.get(path)
-            entry[side] = {
-                "path": path,
-                "id": it["id"] if it else None,
-                "dpi": dpi(it["size"], boxes[side], v.get(f"{side}-zoom", 1.0)) if it and it["size"] else None,
-            }
-        volumes.append(entry)
-    spine_char = by_path.get(design["panorama"].get("character", ""))
+    def image(path: str, width=520) -> str:
+        """Register an image for the packs and return its key."""
+        src = ROOT / path
+        key = path
+        if key not in files:
+            if src.suffix == ".svg" and src.stat().st_size < 60_000:
+                files[key] = src
+            else:
+                dst = THUMBS / f"{path.replace('/', '__')}-{width}.webp"
+                files[key] = dst
+                jobs.append((src, dst, width))
+        return key
 
-    refs = sorted((ROOT / "data" / "reference" / "kkzinho").glob("*.jpeg"))
-    for r in refs:
-        jobs.append((r, THUMBS / f"ref-{r.stem}.webp"))
-
-    jobs.append((ART / "textures" / "texture-grey-watercolor-02-pexels.jpg", THUMBS / "paper.webp", 1400))
-    with ThreadPoolExecutor(8) as ex:
-        list(ex.map(lambda j: thumb(*j), jobs))
-        list(ex.map(lambda j: thumb(*j, width=1100), [(r, THUMBS / f"refl-{r.stem}.webp") for r in refs]))
-
-    # cover renders and spine panorama
+    # cover renders: the current configuration and one built from the picked options
     pages = build.volume_pages([v["number"] for v in cfg["volume"]])
     widths = {v: round(build.spine_width(printer, p), 3) for v, p in pages.items()}
     spines = json.dumps({str(k): w for k, w in widths.items()})
 
-    def cover(n):
-        png = OUT / "covers" / f"cover-{n}.png"
-        build.typst("template/cover.typ", png, {"volume": n, "spines": spines}, extra=["--ppi", "90"])
+    def suggestion(v):
+        n = v["number"]
+        over = {}
+        for side in ("front", "back"):
+            g = picked([g for g in options["generated"] if g["volume"] == n and g["side"] == side])
+            if g:
+                over |= {f"{side}-art": g["path"], f"{side}-zoom": 1.0, f"{side}-focus": [0.5, 0.5]}
+        if s := picked([s for s in options["symbols"] if s["volume"] == n]):
+            over["symbol"] = s["path"]
+        if b := picked(options["blurbs"]["volumes"].get(str(n), [])):
+            over["blurb"] = b["text"]
+        return over
+
+    covers = CACHE / "covers"
+    covers.mkdir(exist_ok=True)
+
+    def cover(job):
+        n, kind, over = job
+        png = covers / f"{kind}-{n}.png"
+        inputs = {"volume": n, "spines": spines, "overrides": json.dumps(over)}
+        build.typst("template/cover.typ", png, inputs, extra=["--ppi", "110"])
         run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(png), "-q:v", "82", str(png.with_suffix(".webp"))])
         png.unlink()
 
-    with ThreadPoolExecutor(4) as ex:
-        list(ex.map(cover, [v["number"] for v in cfg["volume"]]))
+    renders = []
+    for v in cfg["volume"]:
+        renders.append((v["number"], "current", {}))
+        if over := suggestion(v):
+            renders.append((v["number"], "suggestion", over))
+    with ThreadPoolExecutor(6) as ex:
+        list(ex.map(cover, renders))
     build.spines_preview(cfg, printer, pages)
-    run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(build.OUT / "spines-preview.png"), "-q:v", "85", str(OUT / "covers" / "spines.webp")])
+    run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(build.OUT / "spines-preview.png"), "-q:v", "85", str(covers / "spines.webp")])
+    files["spines"] = covers / "spines.webp"
+    for n, kind, _ in renders:
+        files[f"cover-{kind}-{n}"] = covers / f"{kind}-{n}.webp"
+
+    def option(path, size=None, width=800, **kw):
+        size = size or image_size(ROOT / path)
+        return {"path": path, "img": image(path, width), "size": list(size) if size else None, **kw}
+
+    generated = [
+        option(g["path"], volume=g["volume"], side=g["side"], title=g["title"], note=g["motif"], pick=bool(g.get("pick")))
+        for g in options["generated"]
+    ]
+    upscaled = [option(u["path"], size=u["size"]) for u in options["upscaled"]]
+    for o in generated + upscaled:
+        o["dpi"] = {side: dpi(o["size"], boxes[side]) for side in boxes}
+
+    items = collect()
+    for i, it in enumerate(items):
+        size = image_size(ROOT / it["path"])
+        it["id"] = f"a{i:03d}"
+        it["size"] = list(size) if size else None
+        it["dpiFront"] = dpi(size, boxes["front"])
+        it["dpiBack"] = dpi(size, boxes["back"])
+        it["thumb"] = image(it["path"], 520)
+
+    volumes = []
+    for v in cfg["volume"]:
+        entry = {k: v[k] for k in ("number", "title", "arcs")} | {"credits": v["art-credits"]}
+        for side in ("front", "back"):
+            path = v.get(f"{side}-art", "")
+            size = image_size(ROOT / path)
+            entry[side] = {
+                "path": path,
+                "img": image(path, 800),
+                "size": size,
+                "dpi": dpi(size, boxes[side], v.get(f"{side}-zoom", 1.0)),
+            }
+        entry["symbol"] = v.get("symbol", cfg["book"]["symbol"])
+        image(entry["symbol"])
+        entry["blurb"] = v.get("blurb")
+        entry["suggestion"] = any(n == v["number"] and k == "suggestion" for n, k, _ in renders)
+        volumes.append(entry)
+
+    refs = []
+    for r in sorted((ROOT / "data" / "reference" / "kkzinho").glob("*.jpeg")):
+        refs.append(image(str(r.relative_to(ROOT)), 900))
+    character = design["panorama"].get("character", "")
+    files["paper"] = THUMBS / "paper.webp"
+    jobs.append((ROOT / design["background"], THUMBS / "paper.webp", 1400))
 
     data = {
         "printer": printer["name"],
         "boxes": {k: [round(x, 1) for x in v] for k, v in boxes.items()},
+        "book": {"blurb": cfg["book"]["blurb"], "symbol": image(cfg["book"]["symbol"])},
         "volumes": volumes,
-        "spine": {"id": spine_char["id"] if spine_char else None, "path": design["panorama"].get("character", "")},
+        "spine": character,
         "pages": pages,
         "spineWidths": widths,
+        "generated": generated,
+        "upscaled": upscaled,
+        "compare": [image(c, 1400) for c in options["compare"]],
+        "symbols": [s | {"img": image(s["path"])} for s in options["symbols"]],
+        "dividers": [d | {"img": image(d["path"])} for d in options["dividers"]],
+        "blurbs": options["blurbs"],
+        "epigraphs": options["epigraphs"],
+        "currentEpigraphs": epigraphs,
+        "arcs": [{"number": a["number"], "name": a["name"]} for a in structure["arcs"]],
         "items": items,
-        "refs": [r.stem for r in refs],
+        "refs": refs,
     }
+    with ThreadPoolExecutor(8) as ex:
+        list(ex.map(lambda j: thumb(*j), jobs))
+    data["packs"] = write_packs(files)
     (OUT / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     shutil.copy(ROOT / "tools" / "art_overview.html", OUT / "index.html")
-    print(OUT / "index.html", f"({len(items)} images)")
+    total = sum(p.stat().st_size for p in OUT.rglob("*") if p.is_file())
+    print(OUT / "index.html", f"({len(files)} images, {len(data['packs'])} packs, {total / 1e6:.1f} MB)")
 
 
 if __name__ == "__main__":
