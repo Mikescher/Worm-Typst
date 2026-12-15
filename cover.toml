@@ -2,7 +2,6 @@
 # Paths relative to the repository root; empty = placeholder.
 
 background = "data/artwork/textures/texture-grey-watercolor-02-pexels.jpg"
-symbol = "data/artwork/symbol/worm-bug-symbol-black-2000.png"
 paper-color = "#f4f4f4"
 
 [panorama]

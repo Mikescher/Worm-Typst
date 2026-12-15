@@ -226,9 +226,10 @@
     #set align(center)
     #set par(justify: false, leading: 0.55em)
     #set text(font: b.text-font, size: b.text-size * 1pt, fill: rgb(b.text-color))
-    #if design.symbol != "" { image("/" + design.symbol, height: mm(b.symbol-size)) }
+    #let symbol = vol.at("symbol", default: cfg.book.symbol)
+    #if symbol != "" { image("/" + symbol, height: mm(b.symbol-size)) }
     #v(0.6em)
-    #cfg.book.blurb
+    #vol.at("blurb", default: cfg.book.blurb)
     #v(1em)
     #set text(size: b.text-size * 1.12pt)
     Book #roman(vol-no) \

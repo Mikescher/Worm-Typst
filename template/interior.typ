@@ -94,8 +94,9 @@
 
 // ---------------------------------------------------------------- front matter
 #let symbol-image(width) = {
-  if "symbol" in cfg.book and cfg.book.symbol != "" {
-    image("/" + cfg.book.symbol, width: width)
+  let symbol = vol.at("symbol", default: cfg.book.symbol)
+  if symbol != "" {
+    image("/" + symbol, width: width)
   } else {
     text(size: width * 0.8, "■")
   }

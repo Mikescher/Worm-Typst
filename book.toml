@@ -19,11 +19,15 @@ paragraph-style = "spaced"
 # 1 = arcs only (like kkzinho's print), 2 = arcs and chapters
 toc-depth = 1
 running-headers = true
+# image between scenes; empty = ■
+divider = ""
+divider-width = "33%"
 
 # Volume split and cover art follow kkzinho's 8-volume print.
 # Paths are relative to the repository root; an empty path renders a placeholder.
 # Optional per side: front-/back-focus = [x, y] (0..1, which part stays visible when
 # cropping) and front-/back-zoom (> 1 crops further).
+# symbol and blurb override the ones from [book] for a single volume.
 
 [[volume]]
 number = 1
