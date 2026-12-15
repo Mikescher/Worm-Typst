@@ -1,0 +1,18 @@
+[
+  {"file":"v1-a-schluepfling.svg","volume":1,"title":"Schlüpfling","note":"Ein Ei bricht im Zickzack auf, und der Kopf der Larve mit Kieferzangen und Fühlern schiebt sich heraus.","pick":true},
+  {"file":"v1-b-larve.svg","volume":1,"title":"Larve","note":"Gedrungene Insektenlarve in Aufsicht mit sechs kurzen Beinen und geringeltem Hinterleib."},
+  {"file":"v2-a-zecke.svg","volume":2,"title":"Zecke","note":"Vollgesogene Zecke mit acht Beinen und Stechrüssel, der Ring sitzt im prallen Leib.","pick":true},
+  {"file":"v2-b-schlupfwespe.svg","volume":2,"title":"Schlupfwespe","note":"Fliegende Schlupfwespe mit Wespentaille, hängenden Beinen und Legestachel, der Ring sitzt im Hinterleib."},
+  {"file":"v3-a-stechmuecke.svg","volume":3,"title":"Stechmücke","note":"Stechmücke mit langem Rüssel, sechs geknickten Beinen und gebändertem Hinterleib.","pick":true},
+  {"file":"v3-b-fliege.svg","volume":3,"title":"Fliege","note":"Schwere Fliege mit großen Facettenaugen und schräg nach hinten gestellten Flügeln."},
+  {"file":"v4-a-heuschrecke.svg","volume":4,"title":"Wanderheuschrecke","note":"Heuschrecke in Aufsicht mit hochgestellten Sprungbeinen und bedornten Schienen."},
+  {"file":"v4-b-wanderfalter.svg","volume":4,"title":"Wanderfalter","note":"Wanderfalter mit ausgebreiteten Flügeln, deren helle Zellen strahlenförmig vom Ring ausgehen.","pick":true},
+  {"file":"v5-a-stuerzpuppe.svg","volume":5,"title":"Stürzpuppe","note":"Schmetterlingspuppe, die kopfüber an einem Zweig hängt, mit geringeltem Hinterleib und angelegten Flügelscheiden.","pick":true},
+  {"file":"v5-b-kokon.svg","volume":5,"title":"Kokon","note":"An Fäden aufgehängter Kokon, dessen Seidenhülle die Puppe wie ein Augenlid umschließt."},
+  {"file":"v6-a-biene.svg","volume":6,"title":"Biene","note":"Biene mit gestreiftem Hinterleib, deren Brust eine sechseckige Wabenzelle bildet.","pick":true},
+  {"file":"v6-b-wabentier.svg","volume":6,"title":"Wabentier","note":"Sechs Wabenzellen um eine offene Mitte bilden den Panzer eines sechsbeinigen Insekts."},
+  {"file":"v7-a-skarabaeus.svg","volume":7,"title":"Skarabäus","note":"Skarabäus, der Ring und Scheibe wie eine Sonne zwischen den gezähnten Vorderbeinen trägt.","pick":true},
+  {"file":"v7-b-schabe.svg","volume":7,"title":"Schabe","note":"Schabe mit langen Fühlern, bedornten Hinterbeinen und dem Ring im Halsschild."},
+  {"file":"v8-a-zikade.svg","volume":8,"title":"Frisch gehäutete Zikade","note":"Zikade mit breitem Kopf, die ihre noch durchscheinenden Flügel zum Trocknen abspreizt.","pick":true},
+  {"file":"v8-b-libelle.svg","volume":8,"title":"Frisch geschlüpfte Libelle","note":"Libelle mit vier noch weichen, leicht hängenden Flügeln und gegliedertem Hinterleib."}
+]
