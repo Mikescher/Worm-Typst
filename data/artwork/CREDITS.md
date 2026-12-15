@@ -28,7 +28,7 @@ None of the fan artists state a license. All rights stay with them: use the art 
 | `../worm___the_simurgh_by_sandara-d9nzjkl.jpg` (already in `data/`) | sandara | Worm - The Simurgh | https://www.deviantart.com/sandara/art/Worm-The-Simurgh-584485077 | Book VII "Extinction", front | 850x1081 | The existing file is the original size. |
 | `v-wind/the-simurgh-2025.jpg` | v-wind | The Simurgh (2025) | https://www.deviantart.com/v-wind/art/The-Simurgh-1258105348 | Book VII, back | 1280x906 | The original is 1414x1000, but downloading it needs a DeviantArt login. This is the public full view. |
 | `../worm___taylor_by_sandara-d9kb143.jpg` (already in `data/`) | sandara | Worm - Taylor | https://www.deviantart.com/sandara/art/Worm-Taylor-578302563 | Book VIII "Epilogue", front | 850x970 | The existing file is the original size. |
-| `spaghettiandart/taylor-butterflies-wings.jpg` | spaghettiandart | Taylor (Weaver flight pack, with Lisa and butterflies) | https://www.tumblr.com/spaghettiandart/799052981054160896/sketch-i-made-some-months-back-to-figure-out-her (https://64.media.tumblr.com/70e3db85f7d3c6cd22fa70e95719f65f/e59859f4bc304cf8-9a/s1280x1920/96bd79ebc7ff1e32854ca175e9b7629c21d1e951.jpg) | Book VIII, back | 1280x900 | Tumblr serves at most 1280 px wide. |
+| `spaghettiandart/taylor-butterflies-wings.jpg` | spaghettiandart | Taylor (Weaver flight pack, with Lisa and butterflies) | https://www.tumblr.com/spaghettiandart/796981757031350273/i-wonder-if-people-can-tell-shes-my-favorite (https://64.media.tumblr.com/70e3db85f7d3c6cd22fa70e95719f65f/e59859f4bc304cf8-9a/s1280x1920/96bd79ebc7ff1e32854ca175e9b7629c21d1e951.jpg) | Book VIII, back | 1280x900 | Larger original (2047x1439): `taylor-butterflies-wings-2047.jpg` |
 
 ### Not artwork
 

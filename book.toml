@@ -33,7 +33,7 @@ divider-width = "35mm"
 number = 1
 title = "Gestation"
 arcs = [1, 7]
-front-art = "data/artwork/ariirf/skitter.jpg"
+front-art = "data/artwork/upscaled/ariirf-skitter--nomos8ksc.jpg"
 back-art = "data/artwork/zearoe/gestation-1-01-washroom.jpg"
 art-credits = "ariirf and zearoe"
 
@@ -49,7 +49,7 @@ art-credits = "TisItheGreatNoodle and GrahamasaurusRex"
 number = 3
 title = "Plague"
 arcs = [12, 14]
-front-art = "data/artwork/aerryi/green-eyes.png"
+front-art = "data/artwork/upscaled/aerryi-green-eyes--nomos8ksc.jpg"
 back-art = "data/artwork/CyrixDrawsStuff/ward-cast-poster.jpg"
 back-zoom = 1.16  # crops the letterbox bars
 art-credits = "aerryi and CyrixDrawsStuff"
@@ -68,7 +68,7 @@ art-credits = "TisItheGreatNoodle and AffectionateView1094"
 number = 5
 title = "Chrysalis"
 arcs = [18, 20]
-front-art = "data/worm___endbringer_behemoth_by_sandara-d9n1huj.jpg"
+front-art = "data/artwork/upscaled/sandara-behemoth--nomos8ksc.jpg"
 back-art = "data/artwork/Erwidze/brockton-bay-before.jpg"
 art-credits = "sandara and Erwidze"
 
@@ -84,14 +84,14 @@ art-credits = "TisItheGreatNoodle and zearoe"
 number = 7
 title = "Extinction"
 arcs = [25, 27]
-front-art = "data/worm___the_simurgh_by_sandara-d9nzjkl.jpg"
-back-art = "data/artwork/v-wind/the-simurgh-2025.jpg"
+front-art = "data/artwork/upscaled/sandara-simurgh--nomos8ksc.jpg"
+back-art = "data/artwork/upscaled/v-wind-simurgh-2025--nomos8ksc.jpg"
 art-credits = "sandara and v_wind"
 
 [[volume]]
 number = 8
 title = "Teneral"
 arcs = [28, 31]
-front-art = "data/worm___taylor_by_sandara-d9kb143.jpg"
-back-art = "data/artwork/spaghettiandart/taylor-butterflies-wings.jpg"
+front-art = "data/artwork/upscaled/sandara-taylor--nomos8ksc.jpg"
+back-art = "data/artwork/spaghettiandart/taylor-butterflies-wings-2047.jpg"
 art-credits = "sandara and spaghettiandart"
