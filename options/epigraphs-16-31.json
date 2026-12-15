@@ -1,0 +1,601 @@
+{
+  "16": [
+    {
+      "quote": "My power is to control my own destiny, to reshape and cultivate it.",
+      "by": "Coil",
+      "file": "chapters/176-monarch-16.8.typ",
+      "line": 122,
+      "context": "Coil antwortet Direktorin Piggot auf offener Bühne; passt zum Titel „Monarch“, und nach dem Arc liest sich die Prahlerei ganz anders.",
+      "spoiler": "none",
+      "pick": true
+    },
+    {
+      "quote": "Right and wrong aren’t a matter of adding the good deeds and subtracting the bad.",
+      "by": "Director Piggot",
+      "file": "chapters/170-monarch-16.3.typ",
+      "line": 102,
+      "context": "Piggot hält Skitter vor, dass sich Schuld nicht aufrechnen lässt, und trifft damit die Grundfrage des ganzen Arcs.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "Or are you so mad you think we’ll let you crown yourself king?",
+      "by": "Director Piggot",
+      "file": "chapters/176-monarch-16.8.typ",
+      "line": 120,
+      "context": "Piggots Frage an Coil während der Bürgermeisterdebatte; der direkteste Bezug zum Titel „Monarch“, deutet aber Coils Griff nach der Macht an.",
+      "spoiler": "mild",
+      "pick": false
+    },
+    {
+      "quote": "I’d do everything over again, but do it better.",
+      "by": "Colin",
+      "file": "chapters/174-interlude-16-donation-bonus-2.typ",
+      "line": 376,
+      "context": "Colin im Gespräch mit Dragon über seine Fehler; reuig und uneinsichtig zugleich.",
+      "spoiler": "none",
+      "pick": false
+    }
+  ],
+  "17": [
+    {
+      "quote": "Then decide if it’s worth losing the present.",
+      "by": "Krouse’s mother",
+      "file": "chapters/183-migration-17.1.typ",
+      "line": 80,
+      "context": "Die Mutter droht nur damit, ein Weihnachtsgeschenk zurückzugeben; nach dem Arc meint „the present“ auch die Gegenwart, die Krouse verliert.",
+      "spoiler": "none",
+      "pick": true
+    },
+    {
+      "quote": "I’m not strong, I’m not brave, or smart, or creative. I don’t have it in me to be a hero.",
+      "by": "Oliver",
+      "file": "chapters/189-migration-17.7.typ",
+      "line": 557,
+      "context": "Oliver begründet, warum er sich mit der halben Dosis begnügt; ein stilles Gegenstück zum Zitat von Arc 1.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "We made a pact, a promise. To stick together, no matter what.",
+      "by": "Marissa",
+      "file": "chapters/190-migration-17.8.typ",
+      "line": 436,
+      "context": "Marissa erinnert Krouse an das Versprechen der Gruppe, gerade als es auf die Probe gestellt wird.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "We’ll go crazy trying to second guess everything.",
+      "by": "Krouse",
+      "file": "chapters/188-migration-17.6.typ",
+      "line": 36,
+      "context": "Krouse will sich von der Angst vor der Simurgh nicht lähmen lassen; im Rückblick klingt es wie eine Ausrede.",
+      "spoiler": "none",
+      "pick": false
+    }
+  ],
+  "18": [
+    {
+      "quote": "I’m not that kind of villain.",
+      "by": "Taylor",
+      "file": "chapters/191-queen-18.1.typ",
+      "line": 364,
+      "context": "Taylor antwortet Dinah auf die Frage, ob sie viele Menschen töten würde, um das Ende der Welt zu verhindern; knappes Gegenstück zum Zitat von Arc 1.",
+      "spoiler": "none",
+      "pick": true
+    },
+    {
+      "quote": "I’ve saved millions of lives. Billions.",
+      "by": "Kevin Norton",
+      "file": "chapters/193-interlude-18-donation-bonus-1.typ",
+      "line": 8,
+      "context": "Ein Obdachloser ruft es Passanten zu, die ihn nicht beachten; es klingt nach Wahn und ist doch wahr.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "The most powerful person in the world, and looking at him now, he’s like a child.",
+      "by": "Lisette",
+      "file": "chapters/193-interlude-18-donation-bonus-1.typ",
+      "line": 286,
+      "context": "Lisette über Scion, den sie mit Kevin Norton trifft; später bekommt der Satz viel mehr Gewicht.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "My friends will die, and if they’re lucky, they’ll die fighting.",
+      "by": "Vista",
+      "file": "chapters/199-interlude-18-donation-bonus-3.typ",
+      "line": 829,
+      "context": "Vista spricht in der Therapiestunde erschreckend nüchtern über die Zukunft; nennt keinen konkreten Tod, kündigt aber Verluste an.",
+      "spoiler": "mild",
+      "pick": false
+    }
+  ],
+  "19": [
+    {
+      "quote": "Monsters don’t get to be team captain.",
+      "by": "Gully",
+      "file": "chapters/208-scourge-19.4.typ",
+      "line": 292,
+      "context": "Gully erklärt ihrem Vorgesetzten, warum sie nie befördert wurde; der Arc fragt durchgehend, wer hier eigentlich die Monster sind.",
+      "spoiler": "none",
+      "pick": true
+    },
+    {
+      "quote": "There’s two people in the world. Those who get stronger when they come through a crisis and those who get weaker.",
+      "by": "Sophia",
+      "file": "chapters/213-interlude-19.typ",
+      "line": 374,
+      "context": "Sophia erklärt Emma ihr Weltbild; der Satz passt auf fast jede Figur im Arc.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "How can I target your weak points when you’re nothing but?",
+      "by": "Tattletale",
+      "file": "chapters/204-scourge-19.1.typ",
+      "line": 215,
+      "context": "Tattletale verspottet einen Klon von Skitter und beleidigt damit nebenbei auch das Original.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "Everything we did, we did for the right reasons.",
+      "by": "Alexandria",
+      "file": "chapters/211-scourge-19.7.typ",
+      "line": 486,
+      "context": "Alexandria rechtfertigt sich nach dem Kampf vor den anderen Helden; deutet an, dass es etwas zu rechtfertigen gibt.",
+      "spoiler": "mild",
+      "pick": false
+    }
+  ],
+  "20": [
+    {
+      "quote": "Sorry I’m not the person you wanted me to be.",
+      "by": "Taylor",
+      "file": "chapters/215-chrysalis-20.2.typ",
+      "line": 441,
+      "context": "Taylor wimmelt damit Greg ab, der ihr Geheimnis ahnt; der Satz könnte genauso ihrem Vater gelten.",
+      "spoiler": "none",
+      "pick": true
+    },
+    {
+      "quote": "I will graduate. I promise.",
+      "by": "Taylor",
+      "file": "chapters/214-chrysalis-20.1.typ",
+      "line": 82,
+      "context": "Taylor verspricht ihrem Vater den Schulabschluss; im Rückblick ein trauriges Versprechen.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "We used to be friends, don’t you remember?",
+      "by": "Emma",
+      "file": "chapters/216-chrysalis-20.3.typ",
+      "line": 6,
+      "context": "Emma stellt Taylor am Schultor; als Spott gemeint, aber schlicht wahr.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "The idea that you might never graduate high school never crossed our minds.",
+      "by": "Danny",
+      "file": "chapters/214-chrysalis-20.1.typ",
+      "line": 80,
+      "context": "Taylors Vater spricht über die Pläne der Eltern und ahnt nicht, wie weit seine Tochter sich davon entfernt hat.",
+      "spoiler": "none",
+      "pick": false
+    }
+  ],
+  "21": [
+    {
+      "quote": "Game? Little girl, this is a war.",
+      "by": "Director Tagg",
+      "file": "chapters/221-imago-21.1.typ",
+      "line": 348,
+      "context": "Tagg antwortet Skitter, die ihren Angriff auf das PRT-Gebäude als Teil des Spiels bezeichnet; der Satz verfolgt sie durch den ganzen Arc.",
+      "spoiler": "none",
+      "pick": true
+    },
+    {
+      "quote": "I enjoyed the peace. A moment of quiet before the storm.",
+      "by": "Taylor",
+      "file": "chapters/227-imago-21.7.typ",
+      "line": 194,
+      "context": "Taylor wartet auf Lisa und hat ihre Entscheidung schon getroffen, sagt es aber nicht.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "Power is less a thing unto itself than it is a journey.",
+      "by": "Citrine",
+      "file": "chapters/224-imago-21.4.typ",
+      "line": 154,
+      "context": "Citrine erklärt am Portal, warum Menschen für Macht alles riskieren; passt zur letzten Verwandlung im Titel „Imago“.",
+      "spoiler": "none",
+      "pick": false
+    }
+  ],
+  "22": [
+    {
+      "quote": "I can live with consequences.",
+      "by": "Taylor",
+      "file": "chapters/231-cell-22.2.typ",
+      "line": 280,
+      "context": "Taylor sagt es ihrem Anwalt, als es nur um das Strafmaß geht; am Ende des Arcs wiegt der Satz schwerer.",
+      "spoiler": "none",
+      "pick": true
+    },
+    {
+      "quote": "I want to make it possible for things to change.",
+      "by": "Taylor",
+      "file": "chapters/231-cell-22.2.typ",
+      "line": 386,
+      "context": "Taylor antwortet Tagg, der ihr vorwirft, die Welt verändern zu wollen; der Kern ihrer Verhandlung.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "I’m not a good guy. I’m not a bad guy.",
+      "by": "Dinah",
+      "file": "chapters/230-cell-22.1.typ",
+      "line": 496,
+      "context": "Dinah weigert sich, für das PRT zu arbeiten; könnte ebenso von Taylor stammen.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "People break promises too often.",
+      "by": "Alexandria",
+      "file": "chapters/233-cell-22.4.typ",
+      "line": 20,
+      "context": "Alexandria sucht nach einem stärkeren Wort als „Drohung“; kühl und im Rückblick unheilvoll.",
+      "spoiler": "none",
+      "pick": false
+    }
+  ],
+  "23": [
+    {
+      "quote": "Don’t be a hero.",
+      "by": "Tattletale",
+      "file": "chapters/242-drone-23.5.typ",
+      "line": 278,
+      "context": "Tattletale ruft es Taylor zum Abschied zu; gemeint ist „stirb nicht“, es trifft aber ihre ganze neue Rolle und antwortet auf das Zitat von Arc 1.",
+      "spoiler": "none",
+      "pick": true
+    },
+    {
+      "quote": "They’re really going to make me the butterfly girl?",
+      "by": "Taylor",
+      "file": "chapters/238-drone-23.1.typ",
+      "line": 500,
+      "context": "Taylor soll aus Imagegründen mit Schmetterlingen kämpfen; komisch und zugleich das Thema des Arcs.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "Doesn’t it say something ugly about me, if I make a pretty excellent villain and a crappy hero?",
+      "by": "Taylor",
+      "file": "chapters/241-drone-23.4.typ",
+      "line": 178,
+      "context": "Taylor fragt das ihre Therapeutin Jessica Yamada; verrät den Seitenwechsel, der aber schon am Ende von Arc 22 feststeht.",
+      "spoiler": "mild",
+      "pick": false
+    },
+    {
+      "quote": "About time I pay the price.",
+      "by": "Pretender",
+      "file": "chapters/239-drone-23.2.typ",
+      "line": 82,
+      "context": "Pretender nimmt seine Verhaftung in Las Vegas gefasst hin; wofür er bezahlt, bleibt offen.",
+      "spoiler": "none",
+      "pick": false
+    }
+  ],
+  "24": [
+    {
+      "quote": "What merit is a gamble, a sacrifice, if you stake things that matter nothing to you?",
+      "by": "Phir Sē",
+      "file": "chapters/247-crushed-24.4.typ",
+      "line": 98,
+      "context": "Phir Sē rechtfertigt gegenüber Taylor seinen Einsatz im Kampf um Neu-Delhi; die Frage gilt für alle, die dort kämpfen.",
+      "spoiler": "none",
+      "pick": true
+    },
+    {
+      "quote": "When fight cannot be won, I strike.",
+      "by": "Phir Sē",
+      "file": "chapters/246-crushed-24.3.typ",
+      "line": 676,
+      "context": "Phir Sē wartet unter der Stadt auf den richtigen Moment; knapp und bedrohlich.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "We could die any second, just like that.",
+      "by": "Cuff",
+      "file": "chapters/244-crushed-24.1.typ",
+      "line": 44,
+      "context": "Cuff erlebt ihren ersten Kampf gegen einen Endbringer; ehrliche Angst ohne Pathos.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "Can you ever be sure of anything?",
+      "by": "Taylor",
+      "file": "chapters/245-crushed-24.2.typ",
+      "line": 46,
+      "context": "Taylor antwortet Grue auf die Frage, ob dort wirklich Alexandria kämpft; losgelöst ein allgemeiner Zweifel.",
+      "spoiler": "none",
+      "pick": false
+    }
+  ],
+  "25": [
+    {
+      "quote": "You could have all of the power in the world, and you’d still feel like you should do more.",
+      "by": "Tecton",
+      "file": "chapters/255-scarab-25.5.typ",
+      "line": 58,
+      "context": "Tecton will Taylor nur ins Bett schicken; beschreibt sie besser, als er ahnt, und weist weit über den Arc hinaus.",
+      "spoiler": "none",
+      "pick": true
+    },
+    {
+      "quote": "I’m not all good, not all bad.",
+      "by": "Taylor",
+      "file": "chapters/251-scarab-25.1.typ",
+      "line": 244,
+      "context": "Taylor verteidigt sich vor den PRT-Direktoren; ihre ehrlichste Selbstbeschreibung.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "The true end draws nearer.",
+      "by": "Glaistig Uaine",
+      "file": "chapters/255-scarab-25.5.typ",
+      "line": 246,
+      "context": "Glaistig Uaine spricht beim Treffen der Mächtigen; das Weltende ist zu diesem Zeitpunkt längst angekündigt.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "Always, always watch your back. Don’t forget to watch your friend’s backs too.",
+      "by": "Taylor",
+      "file": "chapters/252-scarab-25.2.typ",
+      "line": 195,
+      "context": "Taylor trainiert Golem für die Begegnung mit Jack Slash; praktischer Rat mit düsterem Unterton.",
+      "spoiler": "none",
+      "pick": false
+    }
+  ],
+  "26": [
+    {
+      "quote": "You can’t stay sane, thinking it’s all going to end soon. There has to be something beyond it.",
+      "by": "Clockblocker",
+      "file": "chapters/260-sting-26.3.typ",
+      "line": 70,
+      "context": "Clockblocker erklärt Taylor, warum er trotz der Prophezeiung Pläne macht; im Rückblick bitter.",
+      "spoiler": "none",
+      "pick": true
+    },
+    {
+      "quote": "Something’s going to go wrong at some point. The later that occurs, the better.",
+      "by": "Defiant",
+      "file": "chapters/259-sting-26.2.typ",
+      "line": 54,
+      "context": "Defiant dämpft zu Beginn der Jagd auf die Nine Taylors Zuversicht; nüchtern und treffend.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "Careful is good. Keeps us alive.",
+      "by": "Imp",
+      "file": "chapters/258-sting-26.1.typ",
+      "line": 94,
+      "context": "Imp zwischen den Stolperdrähten in Killington; trocken und passend zum Titel „Sting“.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "But if the world is ending, then it’s an awfully quiet end.",
+      "by": "Tattletale",
+      "file": "chapters/267-interlude-26.typ",
+      "line": 786,
+      "context": "Tattletale beruhigt ihre Leute ganz am Schluss des Arcs; starke Ironie, deutet aber den Ausgang der Jagd an.",
+      "spoiler": "mild",
+      "pick": false
+    }
+  ],
+  "27": [
+    {
+      "quote": "Get enough rats together and they’ll take down a human, no matter how well equipped that human is.",
+      "by": "Sophia",
+      "file": "chapters/270-extinction-27.3.typ",
+      "line": 96,
+      "context": "Sophia vergleicht den Kampf gegen Endbringer mit Ungeziefer gegen Menschen; nimmt ungewollt vorweg, worauf die letzten Arcs hinauslaufen.",
+      "spoiler": "none",
+      "pick": true
+    },
+    {
+      "quote": "What do we do, and how do I protect my people?",
+      "by": "Dog King",
+      "file": "chapters/269-extinction-27.2.typ",
+      "line": 310,
+      "context": "Der Dog King stellt beim Krisentreffen die einzige Frage, die für alle zählt.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "The head that wears the crown bears a heavy burden.",
+      "by": "Glaistig Uaine",
+      "file": "chapters/271-extinction-27.4.typ",
+      "line": 210,
+      "context": "Glaistig Uaine spricht Taylor vor der Schlacht als Königin an; greift „Monarch“ und „Queen“ wieder auf.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "Whether we’re branded as the heroes or the villains of history will depend on the outcome of this war.",
+      "by": "Doctor Mother",
+      "file": "chapters/273-interlude-27.typ",
+      "line": 500,
+      "context": "Doctor Mother zu Legend in einem Rückblick; gilt am Ende nicht nur für Cauldron, verrät aber Legends Verstrickung nicht.",
+      "spoiler": "none",
+      "pick": false
+    }
+  ],
+  "28": [
+    {
+      "quote": "There are reasons for people to fight, reasons to keep going when all is lost.",
+      "by": "Canary",
+      "file": "chapters/275-cockroaches-28.1.typ",
+      "line": 444,
+      "context": "Canary gibt Taylor deren eigene Worte zurück; trifft das Durchhalten, das im Titel „Cockroaches“ steckt.",
+      "spoiler": "none",
+      "pick": true
+    },
+    {
+      "quote": "There are options. There are always options.",
+      "by": "Taylor",
+      "file": "chapters/280-cockroaches-28.6.typ",
+      "line": 238,
+      "context": "Taylor tröstet Tattletale, die nicht mehr weiterweiß; im Rückblick eher Drohung als Trost.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "But at the end of the day, sometimes humanity isn’t so bad.",
+      "by": "Taylor",
+      "file": "chapters/277-cockroaches-28.3.typ",
+      "line": 146,
+      "context": "Taylor nach einer langen Aufzählung menschlicher Fehler; widerwillig versöhnlich.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "Hospitals are where things get better, aren’t they?",
+      "by": "Revel",
+      "file": "chapters/281-interlude-28.typ",
+      "line": 714,
+      "context": "Revel versucht am Krankenbett von Chevalier, die Stimmung zu heben; Vista widerspricht sofort.",
+      "spoiler": "none",
+      "pick": false
+    }
+  ],
+  "29": [
+    {
+      "quote": "Think the world’s going to end today?",
+      "by": "Tattletale",
+      "file": "chapters/282-venom-29.1.typ",
+      "line": 10,
+      "context": "Tattletale fragt es beiläufig beim Aufwachen, mit den ersten Sätzen des Arcs; lakonisch, und die Frage ist ernst gemeint.",
+      "spoiler": "none",
+      "pick": true
+    },
+    {
+      "quote": "There’s a strength in knowing who you are.",
+      "by": "Marquis",
+      "file": "chapters/290-venom-29.9.typ",
+      "line": 507,
+      "context": "Marquis am Ende des Arcs; für Taylor wird genau das zur entscheidenden Frage.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "It’s the end of the world, spend it with people you care about.",
+      "by": "Revel",
+      "file": "chapters/284-venom-29.3.typ",
+      "line": 412,
+      "context": "Revel verabschiedet die Gruppe; freundlich gemeint und für Taylor ein wunder Punkt.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "I dream of home.",
+      "by": "Sveta",
+      "file": "chapters/288-venom-29.7.typ",
+      "line": 248,
+      "context": "Sveta zu Doctor Mother über ihre verlorene Erinnerung; sehr kurz, für sich allein aber etwas allgemein.",
+      "spoiler": "none",
+      "pick": false
+    }
+  ],
+  "30": [
+    {
+      "quote": "So many stars. The universe so vast.",
+      "by": "Taylor",
+      "file": "chapters/298-speck-30.7.typ",
+      "line": 604,
+      "context": "Taylors Gedanke in der letzten Szene des Arcs; für sich allein nur ein Blick nach oben, passend zum Titel „Speck“, verrät nichts.",
+      "spoiler": "none",
+      "pick": true
+    },
+    {
+      "quote": "A few thousand years is such a short time, you know.",
+      "by": "Glaistig Uaine",
+      "file": "chapters/293-speck-30.2.typ",
+      "line": 256,
+      "context": "Glaistig Uaine plaudert mitten in der Schlacht; macht alles Menschliche klein, wie der Titel.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "One last hurrah, a great war to end it all, like the best myths have.",
+      "by": "Glaistig Uaine",
+      "file": "chapters/293-speck-30.2.typ",
+      "line": 276,
+      "context": "Glaistig Uaine bietet Taylor ein Bündnis an; die Endschlacht ist da längst im Gange, der Ausgang bleibt offen.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "We’re s- so very small, in the end.",
+      "by": "Taylor",
+      "file": "chapters/298-speck-30.7.typ",
+      "line": 606,
+      "context": "Taylors letzter Gedanke im Arc und der Ursprung des Titels; das Stocken verrät ihren Zustand, deshalb grenzwertig.",
+      "spoiler": "mild",
+      "pick": false
+    }
+  ],
+  "31": [
+    {
+      "quote": "We have our low points, I won’t deny that, but it gets better.",
+      "by": "An old woman on the train",
+      "file": "chapters/304-interlude-end.typ",
+      "line": 92,
+      "context": "Eine alte Frau spricht im Zug mit der Person neben ihr; ein ruhiger Schlusston, der keine Figur und keinen Ausgang verrät.",
+      "spoiler": "none",
+      "pick": true
+    },
+    {
+      "quote": "People are allowed to do that. To change.",
+      "by": "Ciara",
+      "file": "chapters/299-teneral-e.1.typ",
+      "line": 81,
+      "context": "Ciara in der Therapiestunde bei Jessica Yamada; der Name sagt Lesern vorher nichts, passt zur Häutung im Titel „Teneral“.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "Can a person change?",
+      "by": "Marquis",
+      "file": "chapters/303-teneral-e.5.typ",
+      "line": 740,
+      "context": "Marquis zweifelt im Gespräch mit Ingenue und Teacher an sich selbst; die Zuschreibung verrät, dass er noch lebt.",
+      "spoiler": "mild",
+      "pick": false
+    },
+    {
+      "quote": "Everyone gets a second chance.",
+      "by": "Miss Militia",
+      "file": "chapters/302-teneral-e.4.typ",
+      "line": 464,
+      "context": "Miss Militia erklärt Rachel die Amnestie; verrät, dass es ein Danach gibt und dass sie es erlebt.",
+      "spoiler": "mild",
+      "pick": false
+    }
+  ]
+}
