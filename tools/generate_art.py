@@ -1,0 +1,91 @@
+#!/usr/bin/env python3
+"""Generate cover pictures with the OpenAI image API (paid, needs a key).
+
+  tools/generate_art.py motifs.json OUTDIR [SLUG...]
+
+motifs.json: list of {"slug", "side": "front"|"back", "motif",
+"people": optional bool}. Finished files
+are skipped, so a rerun only buys what is missing. The key comes from
+OPENAI_API_KEY or the git-ignored out/openai.key.
+"""
+
+import base64
+import json
+import os
+import sys
+import urllib.error
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+MODEL = os.environ.get("IMAGE_MODEL", "gpt-image-2.6-sunburst")
+QUALITY = os.environ.get("IMAGE_QUALITY", "high")
+USD_PER_OUTPUT_TOKEN = 30 / 1e6
+# multiples of 16, 300 dpi at the print boxes of cover.toml
+SIZES = {"front": "1664x2640", "back": "1664x1040"}
+
+STYLE = (
+    "Painterly digital illustration with visible loose brushwork, for a book cover. Muted grey-green to "
+    "blue-grey palette, overcast stormy light with a pale glow behind the subject, strong dark silhouettes, "
+    "exactly one small warm amber accent, fine particles drifting in the air, low camera. Quiet and ominous. "
+    "Insects are anatomically correct. No text, no lettering, no signature, no border."
+)
+PEOPLE = {
+    False: "No people.",
+    True: "The person is an original, ordinary adult in plain everyday or work clothes: no mask, no costume, no powers.",
+}
+LAYOUT = {
+    "front": "Portrait. The main subject sits in the upper two thirds; the bottom quarter is calm, pale mist.",
+    "back": "Landscape, wide calm composition.",
+}
+
+
+def api_key():
+    return os.environ.get("OPENAI_API_KEY") or (ROOT / "out" / "openai.key").read_text().strip()
+
+
+def generate(entry, outdir):
+    out = outdir / f"{entry['slug']}.png"
+    if out.exists():
+        return 0.0
+    body = {
+        "model": MODEL,
+        "prompt": f"{entry['motif']} {LAYOUT[entry['side']]} {PEOPLE[entry.get('people', False)]} {STYLE}",
+        "size": SIZES[entry["side"]],
+        "quality": QUALITY,
+        "n": 1,
+    }
+    req = urllib.request.Request(
+        "https://api.openai.com/v1/images/generations",
+        json.dumps(body).encode(),
+        {"Authorization": f"Bearer {api_key()}", "Content-Type": "application/json"},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=600) as r:
+            data = json.load(r)
+    except urllib.error.HTTPError as e:
+        print(f"{entry['slug']}: HTTP {e.code} {e.read().decode(errors='replace')[:400]}", flush=True)
+        return 0.0
+    out.write_bytes(base64.b64decode(data["data"][0]["b64_json"]))
+    usage = data.get("usage", {})
+    usd = usage.get("output_tokens", 0) * USD_PER_OUTPUT_TOKEN
+    print(f"{entry['slug']}: {usage.get('output_tokens')} tokens, ${usd:.3f}", flush=True)
+    return usd
+
+
+def main():
+    if len(sys.argv) < 3:
+        sys.exit(__doc__)
+    motifs = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+    outdir = Path(sys.argv[2])
+    outdir.mkdir(parents=True, exist_ok=True)
+    wanted = set(sys.argv[3:])
+    jobs = [m for m in motifs if not wanted or m["slug"] in wanted]
+    with ThreadPoolExecutor(4) as ex:
+        total = sum(ex.map(lambda m: generate(m, outdir), jobs))
+    print(f"total ${total:.2f}")
+
+
+if __name__ == "__main__":
+    main()

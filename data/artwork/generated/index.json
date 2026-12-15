@@ -1,0 +1,1163 @@
+[
+ {
+  "file": "front/v1-moth-street.jpg",
+  "volume": 1,
+  "side": "front",
+  "title": "Falter über der Hafenstraße",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": true
+ },
+ {
+  "file": "front/v1-egg-cluster.jpg",
+  "volume": 1,
+  "side": "front",
+  "title": "Gelege am Fenster",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v1-rail-web.jpg",
+  "volume": 1,
+  "side": "front",
+  "title": "Netz am Geländer",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v1-fire-escape-cocoon.jpg",
+  "volume": 1,
+  "side": "front",
+  "title": "Kokon an der Feuertreppe",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v1-beetle-puddle.jpg",
+  "volume": 1,
+  "side": "front",
+  "title": "Käfer am Rinnstein",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v1-lamp-swarm.jpg",
+  "volume": 1,
+  "side": "front",
+  "title": "Schwarm um die Laterne",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "back/v1-harbour-rooftops.jpg",
+  "volume": 1,
+  "side": "back",
+  "title": "Dächer am Hafen",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": true
+ },
+ {
+  "file": "back/v1-brick-alley.jpg",
+  "volume": 1,
+  "side": "back",
+  "title": "Gasse im Regen",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "back/v1-ferry-graveyard.jpg",
+  "volume": 1,
+  "side": "back",
+  "title": "Schiffsfriedhof",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "back/v1-window-moths.jpg",
+  "volume": 1,
+  "side": "back",
+  "title": "Falter an der Scheibe",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v2-parasitic-wasp.jpg",
+  "volume": 2,
+  "side": "front",
+  "title": "Schlupfwespe",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": true
+ },
+ {
+  "file": "front/v2-flooded-avenue.jpg",
+  "volume": 2,
+  "side": "front",
+  "title": "Überflutete Allee",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v2-silk-crane.jpg",
+  "volume": 2,
+  "side": "front",
+  "title": "Kran in Seide",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v2-fruit-larva.jpg",
+  "volume": 2,
+  "side": "front",
+  "title": "Frucht mit Larve",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v2-breach-wave.jpg",
+  "volume": 2,
+  "side": "front",
+  "title": "Deichbruch",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v2-paper-nest.jpg",
+  "volume": 2,
+  "side": "front",
+  "title": "Papiernest",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "back/v2-drowned-suburb.jpg",
+  "volume": 2,
+  "side": "back",
+  "title": "Versunkene Vorstadt",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": true
+ },
+ {
+  "file": "back/v2-debris-field.jpg",
+  "volume": 2,
+  "side": "back",
+  "title": "Treibgut",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "back/v2-broken-pier.jpg",
+  "volume": 2,
+  "side": "back",
+  "title": "Zerstörter Pier",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "back/v2-ticks-on-wire.jpg",
+  "volume": 2,
+  "side": "back",
+  "title": "Zecken am Draht",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v3-mosquito.jpg",
+  "volume": 3,
+  "side": "front",
+  "title": "Stechmücke",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": true
+ },
+ {
+  "file": "front/v3-fly-column.jpg",
+  "volume": 3,
+  "side": "front",
+  "title": "Fliegensäule",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v3-glass-storm.jpg",
+  "volume": 3,
+  "side": "front",
+  "title": "Glassturm",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v3-plague-bell.jpg",
+  "volume": 3,
+  "side": "front",
+  "title": "Glocke",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v3-fly-tree.jpg",
+  "volume": 3,
+  "side": "front",
+  "title": "Fliegenbaum",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v3-quarantine-gate.jpg",
+  "volume": 3,
+  "side": "front",
+  "title": "Sperrzone",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "back/v3-empty-ward.jpg",
+  "volume": 3,
+  "side": "back",
+  "title": "Verlassene Station",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": true
+ },
+ {
+  "file": "back/v3-shard-street.jpg",
+  "volume": 3,
+  "side": "back",
+  "title": "Scherbenstraße",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "back/v3-green-canal.jpg",
+  "volume": 3,
+  "side": "back",
+  "title": "Grüner Kanal",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "back/v3-flies-window.jpg",
+  "volume": 3,
+  "side": "back",
+  "title": "Fliegen am Fenster",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v4-locust.jpg",
+  "volume": 4,
+  "side": "front",
+  "title": "Wanderheuschrecke",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": true
+ },
+ {
+  "file": "front/v4-butterfly-river.jpg",
+  "volume": 4,
+  "side": "front",
+  "title": "Strom der Falter",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v4-suitcase.jpg",
+  "volume": 4,
+  "side": "front",
+  "title": "Koffer",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v4-rift.jpg",
+  "volume": 4,
+  "side": "front",
+  "title": "Der Riss",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v4-locust-highway.jpg",
+  "volume": 4,
+  "side": "front",
+  "title": "Schwarm über der Autobahn",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v4-old-station.jpg",
+  "volume": 4,
+  "side": "front",
+  "title": "Bahnhof",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "back/v4-pylon-butterflies.jpg",
+  "volume": 4,
+  "side": "back",
+  "title": "Falter auf Leitungen",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "back/v4-swarm-skyline.jpg",
+  "volume": 4,
+  "side": "back",
+  "title": "Schwarm vor der Skyline",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": true
+ },
+ {
+  "file": "back/v4-empty-road.jpg",
+  "volume": 4,
+  "side": "back",
+  "title": "Leere Straße",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "back/v4-marsh-rift.jpg",
+  "volume": 4,
+  "side": "back",
+  "title": "Licht im Moor",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v5-hanging-chrysalis.jpg",
+  "volume": 5,
+  "side": "front",
+  "title": "Die Puppe",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v5-split-pupa.jpg",
+  "volume": 5,
+  "side": "front",
+  "title": "Aufbrechende Puppe",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": true
+ },
+ {
+  "file": "front/v5-pupa-ceiling.jpg",
+  "volume": 5,
+  "side": "front",
+  "title": "Decke voller Puppen",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v5-storm-ruins.jpg",
+  "volume": 5,
+  "side": "front",
+  "title": "Sturm über Ruinen",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v5-silk-tower.jpg",
+  "volume": 5,
+  "side": "front",
+  "title": "Turm im Kokon",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v5-leaf-chrysalis.jpg",
+  "volume": 5,
+  "side": "front",
+  "title": "Puppe am Zweig",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "back/v5-rubble-lightning.jpg",
+  "volume": 5,
+  "side": "back",
+  "title": "Trümmerfeld",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": true
+ },
+ {
+  "file": "back/v5-cocoon-row.jpg",
+  "volume": 5,
+  "side": "back",
+  "title": "Kokons am Träger",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "back/v5-dust-city.jpg",
+  "volume": 5,
+  "side": "back",
+  "title": "Stadt im Staub",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "back/v5-cracked-ground.jpg",
+  "volume": 5,
+  "side": "back",
+  "title": "Riss im Boden",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v6-comb-cells.jpg",
+  "volume": 6,
+  "side": "front",
+  "title": "Wabenblock",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v6-moth-bars.jpg",
+  "volume": 6,
+  "side": "front",
+  "title": "Falter am Gitter",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v6-corridor.jpg",
+  "volume": 6,
+  "side": "front",
+  "title": "Gang",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v6-bee-concrete.jpg",
+  "volume": 6,
+  "side": "front",
+  "title": "Biene auf Beton",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": true
+ },
+ {
+  "file": "front/v6-sealed-queen.jpg",
+  "volume": 6,
+  "side": "front",
+  "title": "Versiegelte Zelle",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v6-watchtower.jpg",
+  "volume": 6,
+  "side": "front",
+  "title": "Wachturm",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "back/v6-cell-row.jpg",
+  "volume": 6,
+  "side": "back",
+  "title": "Zellentrakt",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": true
+ },
+ {
+  "file": "back/v6-dark-comb.jpg",
+  "volume": 6,
+  "side": "back",
+  "title": "Dunkle Wabe",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "back/v6-yard.jpg",
+  "volume": 6,
+  "side": "back",
+  "title": "Hof",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "back/v6-hive-city.jpg",
+  "volume": 6,
+  "side": "back",
+  "title": "Stadt als Stock",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v7-husk-field.jpg",
+  "volume": 7,
+  "side": "front",
+  "title": "Leere Panzer",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v7-golden-crack.jpg",
+  "volume": 7,
+  "side": "front",
+  "title": "Goldener Riss",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v7-last-moth.jpg",
+  "volume": 7,
+  "side": "front",
+  "title": "Der letzte Falter",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v7-frozen-city.jpg",
+  "volume": 7,
+  "side": "front",
+  "title": "Gefrorene Stadt",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v7-amber.jpg",
+  "volume": 7,
+  "side": "front",
+  "title": "Im Bernstein",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v7-scarab-sun.jpg",
+  "volume": 7,
+  "side": "front",
+  "title": "Skarabäus",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": true
+ },
+ {
+  "file": "back/v7-ash-plain.jpg",
+  "volume": 7,
+  "side": "back",
+  "title": "Aschefeld",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": true
+ },
+ {
+  "file": "back/v7-split-horizon.jpg",
+  "volume": 7,
+  "side": "back",
+  "title": "Geteilter Himmel",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "back/v7-frozen-harbour.jpg",
+  "volume": 7,
+  "side": "back",
+  "title": "Gefrorener Hafen",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "back/v7-fallen-swarm.jpg",
+  "volume": 7,
+  "side": "back",
+  "title": "Gefallener Schwarm",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v8-cicada-dawn.jpg",
+  "volume": 8,
+  "side": "front",
+  "title": "Frisch gehäutet",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": true
+ },
+ {
+  "file": "front/v8-dragonfly.jpg",
+  "volume": 8,
+  "side": "front",
+  "title": "Libelle",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v8-window-exuvia.jpg",
+  "volume": 8,
+  "side": "front",
+  "title": "Hülle am Fenster",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v8-swarm-sunrise.jpg",
+  "volume": 8,
+  "side": "front",
+  "title": "Schwarm im Morgenlicht",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v8-wing-macro.jpg",
+  "volume": 8,
+  "side": "front",
+  "title": "Junger Flügel",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v8-overgrown-street.jpg",
+  "volume": 8,
+  "side": "front",
+  "title": "Überwucherte Straße",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "back/v8-meadow-ruins.jpg",
+  "volume": 8,
+  "side": "back",
+  "title": "Wiese vor Ruinen",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "back/v8-lake-mayflies.jpg",
+  "volume": 8,
+  "side": "back",
+  "title": "Eintagsfliegen",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "back/v8-train-window.jpg",
+  "volume": 8,
+  "side": "back",
+  "title": "Zugfenster",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": true
+ },
+ {
+  "file": "back/v8-empty-shore.jpg",
+  "volume": 8,
+  "side": "back",
+  "title": "Stiller Strand",
+  "motif": "",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v1-lighthouse-keeper.jpg",
+  "volume": 1,
+  "side": "front",
+  "title": "Leuchtturmwärter",
+  "motif": "Mit eigener, frei erfundener Figur",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v1-night-tram.jpg",
+  "volume": 1,
+  "side": "front",
+  "title": "Letzte Straßenbahn",
+  "motif": "Mit eigener, frei erfundener Figur",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v2-ferrywoman.jpg",
+  "volume": 2,
+  "side": "front",
+  "title": "Fährfrau",
+  "motif": "Mit eigener, frei erfundener Figur",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v2-diver.jpg",
+  "volume": 2,
+  "side": "front",
+  "title": "Bergungstaucher",
+  "motif": "Mit eigener, frei erfundener Figur",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v3-night-nurse.jpg",
+  "volume": 3,
+  "side": "front",
+  "title": "Nachtschwester",
+  "motif": "Mit eigener, frei erfundener Figur",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v3-glazier.jpg",
+  "volume": 3,
+  "side": "front",
+  "title": "Glaser",
+  "motif": "Mit eigener, frei erfundener Figur",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v4-traveller.jpg",
+  "volume": 4,
+  "side": "front",
+  "title": "Reisender",
+  "motif": "Mit eigener, frei erfundener Figur",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v4-signal-woman.jpg",
+  "volume": 4,
+  "side": "front",
+  "title": "Stellwerkerin",
+  "motif": "Mit eigener, frei erfundener Figur",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v5-stonemason.jpg",
+  "volume": 5,
+  "side": "front",
+  "title": "Steinmetz",
+  "motif": "Mit eigener, frei erfundener Figur",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v5-storm-watcher.jpg",
+  "volume": 5,
+  "side": "front",
+  "title": "Im Sturm",
+  "motif": "Mit eigener, frei erfundener Figur",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v6-beekeeper.jpg",
+  "volume": 6,
+  "side": "front",
+  "title": "Imkerin",
+  "motif": "Mit eigener, frei erfundener Figur",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v6-caretaker.jpg",
+  "volume": 6,
+  "side": "front",
+  "title": "Hausmeister",
+  "motif": "Mit eigener, frei erfundener Figur",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v7-sweeper.jpg",
+  "volume": 7,
+  "side": "front",
+  "title": "Straßenfeger",
+  "motif": "Mit eigener, frei erfundener Figur",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v7-ice-fisher.jpg",
+  "volume": 7,
+  "side": "front",
+  "title": "Eisfischer",
+  "motif": "Mit eigener, frei erfundener Figur",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v8-gardener.jpg",
+  "volume": 8,
+  "side": "front",
+  "title": "Gärtnerin",
+  "motif": "Mit eigener, frei erfundener Figur",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v8-bus-stop.jpg",
+  "volume": 8,
+  "side": "front",
+  "title": "Am Morgen",
+  "motif": "Mit eigener, frei erfundener Figur",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v1-z-lamp-moths.jpg",
+  "volume": 1,
+  "side": "front",
+  "title": "Laterne am Hafen",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "front/v1-z-moth-street.jpg",
+  "volume": 1,
+  "side": "front",
+  "title": "Falter in der Gasse",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "front/v1-z-silk-railing.jpg",
+  "volume": 1,
+  "side": "front",
+  "title": "Netz über dem Hafen",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "front/v1-z-spider-thread.jpg",
+  "volume": 1,
+  "side": "front",
+  "title": "Spinne vor dem Mond",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "front/v2-z-drowned-tower.jpg",
+  "volume": 2,
+  "side": "front",
+  "title": "Versunkener Turm",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "front/v2-z-lantern-boat.jpg",
+  "volume": 2,
+  "side": "front",
+  "title": "Laternenboot",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "front/v2-z-paper-nest.jpg",
+  "volume": 2,
+  "side": "front",
+  "title": "Papiernest",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "front/v2-z-silk-crane.jpg",
+  "volume": 2,
+  "side": "front",
+  "title": "Kran in Seide",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "front/v3-z-black-tree.jpg",
+  "volume": 3,
+  "side": "front",
+  "title": "Schwarzer Baum",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "front/v3-z-glass-sky.jpg",
+  "volume": 3,
+  "side": "front",
+  "title": "Glashimmel",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "front/v3-z-mosquito-fog.jpg",
+  "volume": 3,
+  "side": "front",
+  "title": "Mückensäule",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "front/v3-z-plague-bell.jpg",
+  "volume": 3,
+  "side": "front",
+  "title": "Glocke",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "front/v4-z-butterfly-stream.jpg",
+  "volume": 4,
+  "side": "front",
+  "title": "Falterstrom",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "front/v4-z-locust-highway.jpg",
+  "volume": 4,
+  "side": "front",
+  "title": "Schwarm über der Straße",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "front/v4-z-rift-door.jpg",
+  "volume": 4,
+  "side": "front",
+  "title": "Lichttür",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "front/v4-z-station.jpg",
+  "volume": 4,
+  "side": "front",
+  "title": "Bahnhof",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "front/v4-z-suitcase.jpg",
+  "volume": 4,
+  "side": "front",
+  "title": "Koffer",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "front/v5-z-chrysalis-row.jpg",
+  "volume": 5,
+  "side": "front",
+  "title": "Decke voller Puppen",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "front/v5-z-dust-skyline.jpg",
+  "volume": 5,
+  "side": "front",
+  "title": "Gewitter über Ruinen",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "front/v5-z-hanging-chrysalis.jpg",
+  "volume": 5,
+  "side": "front",
+  "title": "Hängende Puppe",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "front/v5-z-splitting-pupa.jpg",
+  "volume": 5,
+  "side": "front",
+  "title": "Glühende Puppe",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "back/v1-z-alley-rain.jpg",
+  "volume": 1,
+  "side": "back",
+  "title": "Gasse im Regen",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "back/v1-z-wet-roofs.jpg",
+  "volume": 1,
+  "side": "back",
+  "title": "Nasse Dächer",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "back/v1-z-wire-cocoons.jpg",
+  "volume": 1,
+  "side": "back",
+  "title": "Kokons am Draht",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "back/v2-z-debris-shore.jpg",
+  "volume": 2,
+  "side": "back",
+  "title": "Treibgut",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "back/v2-z-flood-panorama.jpg",
+  "volume": 2,
+  "side": "back",
+  "title": "Überflutete Stadt",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "back/v2-z-pier-ruin.jpg",
+  "volume": 2,
+  "side": "back",
+  "title": "Pfähle im Nebel",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "back/v3-z-empty-ward.jpg",
+  "volume": 3,
+  "side": "back",
+  "title": "Verlassene Station",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "back/v3-z-shard-field.jpg",
+  "volume": 3,
+  "side": "back",
+  "title": "Scherbenfeld",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "back/v3-z-swarm-canal.jpg",
+  "volume": 3,
+  "side": "back",
+  "title": "Grüner Kanal",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "back/v4-z-fog-rift.jpg",
+  "volume": 4,
+  "side": "back",
+  "title": "Licht im Nebel",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "back/v4-z-pylons.jpg",
+  "volume": 4,
+  "side": "back",
+  "title": "Falter auf Leitungen",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ },
+ {
+  "file": "back/v4-z-swarm-skyline.jpg",
+  "volume": 4,
+  "side": "back",
+  "title": "Schwarm vor der Skyline",
+  "motif": "Lokal erzeugte Fassung, härterer Pinselstrich",
+  "model": "local open model, upscaled with 4xNomos8kSC",
+  "pick": false
+ }
+]

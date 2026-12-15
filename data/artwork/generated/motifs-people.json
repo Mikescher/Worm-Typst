@@ -1,0 +1,130 @@
+[
+ {
+  "slug": "v1-front-lighthouse-keeper",
+  "volume": 1,
+  "side": "front",
+  "title": "Leuchtturmwärter",
+  "motif": "An elderly lighthouse keeper with a white beard and a heavy wool coat stands on a wet gallery railing, moths circling his hand lamp, a harbour town below in rain.",
+  "people": true
+ },
+ {
+  "slug": "v1-front-night-tram",
+  "volume": 1,
+  "side": "front",
+  "title": "Letzte Straßenbahn",
+  "motif": "A middle-aged tram conductor in a dark uniform coat stands alone beside an empty lit tram at night, moths swirling in the headlight.",
+  "people": true
+ },
+ {
+  "slug": "v2-front-ferrywoman",
+  "volume": 2,
+  "side": "front",
+  "title": "Fährfrau",
+  "motif": "A broad-shouldered grey-haired ferrywoman in an oilskin coat poles a flat boat through a flooded street, seen from behind, a lantern at the bow.",
+  "people": true
+ },
+ {
+  "slug": "v2-front-diver",
+  "volume": 2,
+  "side": "front",
+  "title": "Bergungstaucher",
+  "motif": "A salvage diver in an old brass-helmet diving suit climbs out of dark floodwater onto a broken quay, wasps around a lamp.",
+  "people": true
+ },
+ {
+  "slug": "v3-front-night-nurse",
+  "volume": 3,
+  "side": "front",
+  "title": "Nachtschwester",
+  "motif": "An older nurse in a plain grey coat walks with a lantern along a row of empty iron beds, flies in the green window light.",
+  "people": true
+ },
+ {
+  "slug": "v3-front-glazier",
+  "volume": 3,
+  "side": "front",
+  "title": "Glaser",
+  "motif": "A bald glazier carries a tall pane of glass on his back through a street full of shards, green fog around him.",
+  "people": true
+ },
+ {
+  "slug": "v4-front-traveller",
+  "volume": 4,
+  "side": "front",
+  "title": "Reisender",
+  "motif": "A tall man with a long coat and an old suitcase walks away down an empty road, a stream of butterflies passing over him.",
+  "people": true
+ },
+ {
+  "slug": "v4-front-signal-woman",
+  "volume": 4,
+  "side": "front",
+  "title": "Stellwerkerin",
+  "motif": "A stocky railway signal woman with a short grey braid raises a lamp on an abandoned platform, locusts in the beam.",
+  "people": true
+ },
+ {
+  "slug": "v5-front-stonemason",
+  "volume": 5,
+  "side": "front",
+  "title": "Steinmetz",
+  "motif": "A dust-covered stonemason with a hammer kneels before a giant chrysalis in a ruined hall, amber light from its crack on his face.",
+  "people": true
+ },
+ {
+  "slug": "v5-front-storm-watcher",
+  "volume": 5,
+  "side": "front",
+  "title": "Im Sturm",
+  "motif": "A heavily built woman in a red-brown poncho stands on rubble with her back to us and looks at a vast lightning storm.",
+  "people": true
+ },
+ {
+  "slug": "v6-front-beekeeper",
+  "volume": 6,
+  "side": "front",
+  "title": "Imkerin",
+  "motif": "A beekeeper in a plain white suit with the veil thrown back, a dark-skinned woman of about sixty, holds a glowing honeycomb frame in a grey prison yard.",
+  "people": true
+ },
+ {
+  "slug": "v6-front-caretaker",
+  "volume": 6,
+  "side": "front",
+  "title": "Hausmeister",
+  "motif": "A thin old caretaker with a ring of keys stands at the end of a long empty cell corridor in a beam of light, bees above him.",
+  "people": true
+ },
+ {
+  "slug": "v7-front-sweeper",
+  "volume": 7,
+  "side": "front",
+  "title": "Straßenfeger",
+  "motif": "An old street sweeper with a broom stands in a street deep in ash and empty beetle shells, a thin golden crack in the sky.",
+  "people": true
+ },
+ {
+  "slug": "v7-front-ice-fisher",
+  "volume": 7,
+  "side": "front",
+  "title": "Eisfischer",
+  "motif": "A lone ice fisherman in furs sits on a frozen harbour between locked ships, a dragonfly frozen in the ice at his feet.",
+  "people": true
+ },
+ {
+  "slug": "v8-front-gardener",
+  "volume": 8,
+  "side": "front",
+  "title": "Gärtnerin",
+  "motif": "An old gardener woman with a straw hat stands in an overgrown ruined street at sunrise, mayflies around her, a seedling in her hands.",
+  "people": true
+ },
+ {
+  "slug": "v8-front-bus-stop",
+  "volume": 8,
+  "side": "front",
+  "title": "Am Morgen",
+  "motif": "A young red-bearded man with a rucksack waits at a country bus stop at first light, a pale cicada on the wooden post beside him.",
+  "people": true
+ }
+]

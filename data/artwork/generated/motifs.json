@@ -1,0 +1,562 @@
+[
+ {
+  "slug": "v1-front-moth-street",
+  "volume": 1,
+  "side": "front",
+  "title": "Falter über der Hafenstraße",
+  "motif": "One large ragged grey moth hovers over an empty rain-wet street between dark tenements, dozens of small moths rising around it, harbour cranes far behind."
+ },
+ {
+  "slug": "v1-front-egg-cluster",
+  "volume": 1,
+  "side": "front",
+  "title": "Gelege am Fenster",
+  "motif": "A cluster of translucent insect eggs on a rain-streaked window pane seen from inside, tiny curled larvae visible within, a blurred harbour city at dusk behind the glass."
+ },
+ {
+  "slug": "v1-front-rail-web",
+  "volume": 1,
+  "side": "front",
+  "title": "Netz am Geländer",
+  "motif": "A huge dew-covered orb web stretched between two rusty rooftop railings, one spider at its centre, a wet industrial harbour below."
+ },
+ {
+  "slug": "v1-front-fire-escape-cocoon",
+  "volume": 1,
+  "side": "front",
+  "title": "Kokon an der Feuertreppe",
+  "motif": "A pale silk cocoon the size of a suitcase hangs under an iron fire escape in a narrow brick alley, faintly lit from within."
+ },
+ {
+  "slug": "v1-front-beetle-puddle",
+  "volume": 1,
+  "side": "front",
+  "title": "Käfer am Rinnstein",
+  "motif": "Extreme low close-up of a black ground beetle at the edge of a rain puddle that reflects a whole city skyline upside down."
+ },
+ {
+  "slug": "v1-front-lamp-swarm",
+  "volume": 1,
+  "side": "front",
+  "title": "Schwarm um die Laterne",
+  "motif": "A single old street lamp on a wet quay, hundreds of flying insects forming a perfect sphere around its light, ship silhouettes in fog."
+ },
+ {
+  "slug": "v1-back-harbour-rooftops",
+  "volume": 1,
+  "side": "back",
+  "title": "Dächer am Hafen",
+  "motif": "Wet flat rooftops with antennas and water tanks above a grey harbour, a thin ribbon of insects crossing the sky."
+ },
+ {
+  "slug": "v1-back-brick-alley",
+  "volume": 1,
+  "side": "back",
+  "title": "Gasse im Regen",
+  "motif": "A narrow brick alley in heavy rain, strands of spider silk spanning it from wall to wall, one lit window."
+ },
+ {
+  "slug": "v1-back-ferry-graveyard",
+  "volume": 1,
+  "side": "back",
+  "title": "Schiffsfriedhof",
+  "motif": "Rusting half-sunk cargo ships in a shallow bay at dusk, small moths over the water."
+ },
+ {
+  "slug": "v1-back-window-moths",
+  "volume": 1,
+  "side": "back",
+  "title": "Falter an der Scheibe",
+  "motif": "Many small pale moths resting on the outside of a dark window, city lights blurred behind them."
+ },
+ {
+  "slug": "v2-front-parasitic-wasp",
+  "volume": 2,
+  "side": "front",
+  "title": "Schlupfwespe",
+  "motif": "A slender black parasitic wasp with a long ovipositor stands on a wet rusted steel beam, flooded docks blurred behind it."
+ },
+ {
+  "slug": "v2-front-flooded-avenue",
+  "volume": 2,
+  "side": "front",
+  "title": "Überflutete Allee",
+  "motif": "A flooded city avenue between tall dark buildings, a traffic light leaning out of the water, a small empty rowing boat with a lantern."
+ },
+ {
+  "slug": "v2-front-silk-crane",
+  "volume": 2,
+  "side": "front",
+  "title": "Kran in Seide",
+  "motif": "A giant dock crane wrapped in torn veils of pale silk, standing in floodwater under heavy clouds."
+ },
+ {
+  "slug": "v2-front-fruit-larva",
+  "volume": 2,
+  "side": "front",
+  "title": "Frucht mit Larve",
+  "motif": "A dark red apple on cracked wet stone with a hole eaten into it, a pale larva curled inside, drowned houses behind."
+ },
+ {
+  "slug": "v2-front-breach-wave",
+  "volume": 2,
+  "side": "front",
+  "title": "Deichbruch",
+  "motif": "A towering storm wave breaking through a concrete sea wall towards an empty street, seen from street level."
+ },
+ {
+  "slug": "v2-front-paper-nest",
+  "volume": 2,
+  "side": "front",
+  "title": "Papiernest",
+  "motif": "An enormous grey paper wasp nest grown inside a broken water tower, a few wasps at its entrance."
+ },
+ {
+  "slug": "v2-back-drowned-suburb",
+  "volume": 2,
+  "side": "back",
+  "title": "Versunkene Vorstadt",
+  "motif": "Rooftops of a drowned suburb in still grey water under a strip of bright sky."
+ },
+ {
+  "slug": "v2-back-debris-field",
+  "volume": 2,
+  "side": "back",
+  "title": "Treibgut",
+  "motif": "A street filled with storm debris, overturned cars and driftwood in shallow water."
+ },
+ {
+  "slug": "v2-back-broken-pier",
+  "volume": 2,
+  "side": "back",
+  "title": "Zerstörter Pier",
+  "motif": "Broken wooden pier posts in fog and flat water, a line of wasps above."
+ },
+ {
+  "slug": "v2-back-ticks-on-wire",
+  "volume": 2,
+  "side": "back",
+  "title": "Zecken am Draht",
+  "motif": "Macro view of a wet barbed wire with several swollen ticks clinging to it, flooded land behind."
+ },
+ {
+  "slug": "v3-front-mosquito",
+  "volume": 3,
+  "side": "front",
+  "title": "Stechmücke",
+  "motif": "A single mosquito in sharp side view resting on cracked glass, exactly six long legs, sickly green fog and towers behind."
+ },
+ {
+  "slug": "v3-front-fly-column",
+  "volume": 3,
+  "side": "front",
+  "title": "Fliegensäule",
+  "motif": "A black column of flies rises like smoke from the end of an empty street of old houses in green fog."
+ },
+ {
+  "slug": "v3-front-glass-storm",
+  "volume": 3,
+  "side": "front",
+  "title": "Glassturm",
+  "motif": "Thousands of glass shards hang motionless in the air between dark high-rises, light breaking in them."
+ },
+ {
+  "slug": "v3-front-plague-bell",
+  "volume": 3,
+  "side": "front",
+  "title": "Glocke",
+  "motif": "A cracked bronze bell in a stone arch covered with resting flies, a foggy town far below."
+ },
+ {
+  "slug": "v3-front-fly-tree",
+  "volume": 3,
+  "side": "front",
+  "title": "Fliegenbaum",
+  "motif": "A bare black tree in an empty square, what look like its leaves are thousands of resting flies, green sky."
+ },
+ {
+  "slug": "v3-front-quarantine-gate",
+  "volume": 3,
+  "side": "front",
+  "title": "Sperrzone",
+  "motif": "A tall chain-link barrier with torn plastic sheeting across an empty road, one warning lamp, mosquitoes in green haze."
+ },
+ {
+  "slug": "v3-back-empty-ward",
+  "volume": 3,
+  "side": "back",
+  "title": "Verlassene Station",
+  "motif": "An abandoned hospital ward with iron beds and tall windows full of green light, flies in the air."
+ },
+ {
+  "slug": "v3-back-shard-street",
+  "volume": 3,
+  "side": "back",
+  "title": "Scherbenstraße",
+  "motif": "A street completely covered in broken glass, dark facades on both sides."
+ },
+ {
+  "slug": "v3-back-green-canal",
+  "volume": 3,
+  "side": "back",
+  "title": "Grüner Kanal",
+  "motif": "A still canal between old brick houses under a sickly green sky, dead insects on the water."
+ },
+ {
+  "slug": "v3-back-flies-window",
+  "volume": 3,
+  "side": "back",
+  "title": "Fliegen am Fenster",
+  "motif": "A dusty window full of flies, a foggy city beyond."
+ },
+ {
+  "slug": "v4-front-locust",
+  "volume": 4,
+  "side": "front",
+  "title": "Wanderheuschrecke",
+  "motif": "A large desert locust in sharp side view on a broken concrete edge, six legs, a ruined city and a distant swarm behind it."
+ },
+ {
+  "slug": "v4-front-butterfly-river",
+  "volume": 4,
+  "side": "front",
+  "title": "Strom der Falter",
+  "motif": "A river of monarch butterflies flows through a canyon of ruined high-rises towards a pale light."
+ },
+ {
+  "slug": "v4-front-suitcase",
+  "volume": 4,
+  "side": "front",
+  "title": "Koffer",
+  "motif": "An old open suitcase on an empty wet road, a column of butterflies rising out of it into storm clouds."
+ },
+ {
+  "slug": "v4-front-rift",
+  "volume": 4,
+  "side": "front",
+  "title": "Der Riss",
+  "motif": "A tall narrow rift of white light stands in a grey marsh, insects streaming through it."
+ },
+ {
+  "slug": "v4-front-locust-highway",
+  "volume": 4,
+  "side": "front",
+  "title": "Schwarm über der Autobahn",
+  "motif": "A highway full of abandoned cars under a gigantic dark locust swarm."
+ },
+ {
+  "slug": "v4-front-old-station",
+  "volume": 4,
+  "side": "front",
+  "title": "Bahnhof",
+  "motif": "A derelict glass-roofed railway station, butterflies drifting along the empty platform towards the light."
+ },
+ {
+  "slug": "v4-back-pylon-butterflies",
+  "volume": 4,
+  "side": "back",
+  "title": "Falter auf Leitungen",
+  "motif": "Hundreds of butterflies resting on power lines between pylons on an empty plain."
+ },
+ {
+  "slug": "v4-back-swarm-skyline",
+  "volume": 4,
+  "side": "back",
+  "title": "Schwarm vor der Skyline",
+  "motif": "A long ribbon-shaped swarm passes in front of a broken skyline."
+ },
+ {
+  "slug": "v4-back-empty-road",
+  "volume": 4,
+  "side": "back",
+  "title": "Leere Straße",
+  "motif": "A straight empty road through a grey plain, abandoned luggage at its side, butterflies low above the asphalt."
+ },
+ {
+  "slug": "v4-back-marsh-rift",
+  "volume": 4,
+  "side": "back",
+  "title": "Licht im Moor",
+  "motif": "A distant vertical slit of light on the horizon of a dark marsh."
+ },
+ {
+  "slug": "v5-front-hanging-chrysalis",
+  "volume": 5,
+  "side": "front",
+  "title": "Die Puppe",
+  "motif": "A giant dark chrysalis hangs from bent steel bars in a collapsed building, lightning over a ruined city behind it."
+ },
+ {
+  "slug": "v5-front-split-pupa",
+  "volume": 5,
+  "side": "front",
+  "title": "Aufbrechende Puppe",
+  "motif": "Close view of a black glossy pupa splitting open along its back, amber light glowing inside, storm clouds behind."
+ },
+ {
+  "slug": "v5-front-pupa-ceiling",
+  "volume": 5,
+  "side": "front",
+  "title": "Decke voller Puppen",
+  "motif": "Hundreds of dark chrysalises hang from the ceiling of a ruined concrete hall, only one of them glows."
+ },
+ {
+  "slug": "v5-front-storm-ruins",
+  "volume": 5,
+  "side": "front",
+  "title": "Sturm über Ruinen",
+  "motif": "A vast thunderstorm over a field of rubble and broken towers, lightning striking the ground, dust glowing."
+ },
+ {
+  "slug": "v5-front-silk-tower",
+  "volume": 5,
+  "side": "front",
+  "title": "Turm im Kokon",
+  "motif": "A skyscraper completely wrapped in pale silk like a cocoon, lightning behind it, broken streets below."
+ },
+ {
+  "slug": "v5-front-leaf-chrysalis",
+  "volume": 5,
+  "side": "front",
+  "title": "Puppe am Zweig",
+  "motif": "A delicate grey chrysalis on a burnt twig in the foreground, a devastated city in dust far behind."
+ },
+ {
+  "slug": "v5-back-rubble-lightning",
+  "volume": 5,
+  "side": "back",
+  "title": "Trümmerfeld",
+  "motif": "A wide field of rubble under branching lightning, small fires in the distance."
+ },
+ {
+  "slug": "v5-back-cocoon-row",
+  "volume": 5,
+  "side": "back",
+  "title": "Kokons am Träger",
+  "motif": "A row of cocoons along a broken steel girder, storm light behind."
+ },
+ {
+  "slug": "v5-back-dust-city",
+  "volume": 5,
+  "side": "back",
+  "title": "Stadt im Staub",
+  "motif": "A city half hidden by a wall of dust, seen across a wide river."
+ },
+ {
+  "slug": "v5-back-cracked-ground",
+  "volume": 5,
+  "side": "back",
+  "title": "Riss im Boden",
+  "motif": "A long crack through an empty square with amber light deep inside, storm clouds above."
+ },
+ {
+  "slug": "v6-front-comb-cells",
+  "volume": 6,
+  "side": "front",
+  "title": "Wabenblock",
+  "motif": "A gigantic honeycomb whose cells turn into rows of prison cells with bars, seen from below, one cell is lit."
+ },
+ {
+  "slug": "v6-front-moth-bars",
+  "volume": 6,
+  "side": "front",
+  "title": "Falter am Gitter",
+  "motif": "A pale moth on the iron bars of a small high window, cold light behind it, dark concrete walls."
+ },
+ {
+  "slug": "v6-front-corridor",
+  "volume": 6,
+  "side": "front",
+  "title": "Gang",
+  "motif": "A long empty concrete cell corridor, one beam of light falling through the ceiling, a few bees in it."
+ },
+ {
+  "slug": "v6-front-bee-concrete",
+  "volume": 6,
+  "side": "front",
+  "title": "Biene auf Beton",
+  "motif": "A single honeybee in sharp close-up on rough wet concrete, six legs, blurred barred windows behind it."
+ },
+ {
+  "slug": "v6-front-sealed-queen",
+  "volume": 6,
+  "side": "front",
+  "title": "Versiegelte Zelle",
+  "motif": "One large sealed queen cell in a dark grey honeycomb, faint amber light through its wax."
+ },
+ {
+  "slug": "v6-front-watchtower",
+  "volume": 6,
+  "side": "front",
+  "title": "Wachturm",
+  "motif": "A lone watchtower above high concrete walls in fog, a swarm of bees circling its lamp."
+ },
+ {
+  "slug": "v6-back-cell-row",
+  "volume": 6,
+  "side": "back",
+  "title": "Zellentrakt",
+  "motif": "A wide view of an empty two-storey cell block with open doors, pale skylight."
+ },
+ {
+  "slug": "v6-back-dark-comb",
+  "volume": 6,
+  "side": "back",
+  "title": "Dunkle Wabe",
+  "motif": "Macro landscape of an empty grey honeycomb, one cell filled with glowing honey."
+ },
+ {
+  "slug": "v6-back-yard",
+  "volume": 6,
+  "side": "back",
+  "title": "Hof",
+  "motif": "An empty walled yard in rain, a single dandelion growing through the concrete with a bee on it."
+ },
+ {
+  "slug": "v6-back-hive-city",
+  "volume": 6,
+  "side": "back",
+  "title": "Stadt als Stock",
+  "motif": "A dense city at night whose blocks form hexagons, seen from above through clouds."
+ },
+ {
+  "slug": "v7-front-husk-field",
+  "volume": 7,
+  "side": "front",
+  "title": "Leere Panzer",
+  "motif": "Thousands of empty beetle shells on cracked pale earth, one living scarab in the foreground, a dead city on the horizon."
+ },
+ {
+  "slug": "v7-front-golden-crack",
+  "volume": 7,
+  "side": "front",
+  "title": "Goldener Riss",
+  "motif": "A jagged golden crack runs across the whole grey sky above ruined towers, ash falling."
+ },
+ {
+  "slug": "v7-front-last-moth",
+  "volume": 7,
+  "side": "front",
+  "title": "Der letzte Falter",
+  "motif": "A single moth in a narrow ray of light inside a vast ruined hall, ash drifting down."
+ },
+ {
+  "slug": "v7-front-frozen-city",
+  "volume": 7,
+  "side": "front",
+  "title": "Gefrorene Stadt",
+  "motif": "A frozen city street with tall icicles and ash-grey snow, a frozen dragonfly in clear ice in the foreground."
+ },
+ {
+  "slug": "v7-front-amber",
+  "volume": 7,
+  "side": "front",
+  "title": "Im Bernstein",
+  "motif": "A beetle enclosed in a large drop of amber on dark rock, a burning horizon reflected in it."
+ },
+ {
+  "slug": "v7-front-scarab-sun",
+  "volume": 7,
+  "side": "front",
+  "title": "Skarabäus",
+  "motif": "A black scarab pushes a sphere of grey ash up a dune, a pale eclipsed sun behind it."
+ },
+ {
+  "slug": "v7-back-ash-plain",
+  "volume": 7,
+  "side": "back",
+  "title": "Aschefeld",
+  "motif": "A wide plain of ash with the tips of buried buildings, dead insects scattered on it."
+ },
+ {
+  "slug": "v7-back-split-horizon",
+  "volume": 7,
+  "side": "back",
+  "title": "Geteilter Himmel",
+  "motif": "A coastline under a sky split by one thin golden line, the sea perfectly still."
+ },
+ {
+  "slug": "v7-back-frozen-harbour",
+  "volume": 7,
+  "side": "back",
+  "title": "Gefrorener Hafen",
+  "motif": "Ships locked in ice in a silent harbour, grey snow falling."
+ },
+ {
+  "slug": "v7-back-fallen-swarm",
+  "volume": 7,
+  "side": "back",
+  "title": "Gefallener Schwarm",
+  "motif": "A road covered with fallen insects after a swarm has died, ruins on both sides."
+ },
+ {
+  "slug": "v8-front-cicada-dawn",
+  "volume": 8,
+  "side": "front",
+  "title": "Frisch gehäutet",
+  "motif": "A freshly moulted pale cicada, still soft and almost translucent, clings to a bare twig above its own empty brown shell while its crumpled wings unfold. Behind it, far below, a ruined city lies in mist at first light."
+ },
+ {
+  "slug": "v8-front-dragonfly",
+  "volume": 8,
+  "side": "front",
+  "title": "Libelle",
+  "motif": "A newly emerged pale dragonfly beside its empty larval shell on a reed, wings still milky, a calm lake and broken towers in the dawn."
+ },
+ {
+  "slug": "v8-front-window-exuvia",
+  "volume": 8,
+  "side": "front",
+  "title": "Hülle am Fenster",
+  "motif": "An empty translucent insect shell on a wooden window sill, quiet morning light, a green field outside."
+ },
+ {
+  "slug": "v8-front-swarm-sunrise",
+  "volume": 8,
+  "side": "front",
+  "title": "Schwarm im Morgenlicht",
+  "motif": "A huge swarm dissolves into single insects in front of a pale sunrise above an overgrown ruined city."
+ },
+ {
+  "slug": "v8-front-wing-macro",
+  "volume": 8,
+  "side": "front",
+  "title": "Junger Flügel",
+  "motif": "Close view of a soft unfolding insect wing with fine veins, drops of dew, dawn light shining through it."
+ },
+ {
+  "slug": "v8-front-overgrown-street",
+  "volume": 8,
+  "side": "front",
+  "title": "Überwucherte Straße",
+  "motif": "An overgrown quiet street with grass between the stones, mayflies dancing in the first sunlight."
+ },
+ {
+  "slug": "v8-back-meadow-ruins",
+  "volume": 8,
+  "side": "back",
+  "title": "Wiese vor Ruinen",
+  "motif": "A meadow at dawn with many empty cicada shells on the grass stems, distant ruins in mist."
+ },
+ {
+  "slug": "v8-back-lake-mayflies",
+  "volume": 8,
+  "side": "back",
+  "title": "Eintagsfliegen",
+  "motif": "Mayflies above a still lake at sunrise, the outline of a sunken city bridge behind."
+ },
+ {
+  "slug": "v8-back-train-window",
+  "volume": 8,
+  "side": "back",
+  "title": "Zugfenster",
+  "motif": "View from an empty train compartment through a rain-dotted window to a pale morning landscape, a small moth on the glass."
+ },
+ {
+  "slug": "v8-back-empty-shore",
+  "volume": 8,
+  "side": "back",
+  "title": "Stiller Strand",
+  "motif": "A quiet shore at first light, footprints ending in the sand, a few insects in the air."
+ }
+]
