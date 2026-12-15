@@ -1,0 +1,534 @@
+{
+  "2": [
+    {
+      "quote": "Why, exactly, do you need my trust?",
+      "by": "Taylor",
+      "file": "content/chapters/013-insinuation-2.6.typ",
+      "line": 54,
+      "context": "Taylor fragt das beim ersten geplanten Treffen mit den Undersiders, obwohl sie selbst diejenige ist, die sich unter falschen Vorzeichen einschleicht.",
+      "spoiler": "none",
+      "pick": true
+    },
+    {
+      "quote": "I thought we would make a token show of trust.",
+      "by": "Grue",
+      "file": "content/chapters/013-insinuation-2.6.typ",
+      "line": 50,
+      "context": "Grue begründet, warum das Team Taylor gegenüber die Masken abnimmt; das Vertrauen ist von Anfang an nur eine Geste, auf beiden Seiten.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "If you want things to get better, Taylor, you have to start somewhere.",
+      "by": "Mr. Gladly",
+      "file": "content/chapters/010-insinuation-2.3.typ",
+      "line": 108,
+      "context": "Der Lehrer rät Taylor, ihre Peinigerinnen zu melden; sie fängt tatsächlich irgendwo an, nur ganz anders als er meint.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "I can’t bring people back from the dead, and once you’ve gone that far…",
+      "by": "Amy",
+      "file": "content/chapters/017-interlude-2.typ",
+      "line": 212,
+      "context": "Amy warnt ihre Schwester Glory Girl nach einem zu hart geführten Verhör; die Grenze, die sie beschreibt, zieht sich durch das ganze Buch.",
+      "spoiler": "none",
+      "pick": false
+    }
+  ],
+  "3": [
+    {
+      "quote": "Think of it as a game.",
+      "by": "Lisa",
+      "file": "content/chapters/023-agitation-3.6.typ",
+      "line": 4,
+      "context": "Lisa erklärt Taylor auf der Fahrt zum Banküberfall, warum Helden und Schurken sich an ungeschriebene Regeln halten; im Verlauf des Arcs wird aus dem Spiel Ernst.",
+      "spoiler": "none",
+      "pick": true
+    },
+    {
+      "quote": "I was a good guy then, I’m a good guy now.",
+      "by": "Taylor",
+      "file": "content/chapters/022-agitation-3.5.typ",
+      "line": 16,
+      "context": "Taylor beteuert das Armsmaster gegenüber kurz vor dem Banküberfall, und der Satz klingt nach jedem Kapitel etwas weniger überzeugend.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "You made your bed. You have to lie in it.",
+      "by": "Armsmaster",
+      "file": "content/chapters/022-agitation-3.5.typ",
+      "line": 108,
+      "context": "Armsmaster lässt Taylor mit ihrem Undercover-Plan allein; der Satz gilt später genauso für ihn selbst.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "I never wanted these powers. I never wanted powers, period.",
+      "by": "Panacea",
+      "file": "content/chapters/030-interlude-3.typ",
+      "line": 256,
+      "context": "Panacea gesteht Gallant im Interlude, wie sehr ihre Heilkraft sie belastet.",
+      "spoiler": "none",
+      "pick": false
+    }
+  ],
+  "4": [
+    {
+      "quote": "When you got your powers, were you having a good day?",
+      "by": "Alec",
+      "file": "content/chapters/033-shell-4.3.typ",
+      "line": 4,
+      "context": "Alec bringt Taylor mit dieser beiläufigen Frage darauf, woher Kräfte kommen; erst das Kapitel zeigt, wie bitter sie gemeint ist.",
+      "spoiler": "none",
+      "pick": true
+    },
+    {
+      "quote": "What you want and what you need are two different things.",
+      "by": "Lisa",
+      "file": "content/chapters/032-shell-4.2.typ",
+      "line": 58,
+      "context": "Lisa sagt das beim Kleiderkauf durch den Vorhang der Umkleide, meint aber Taylors Verschlossenheit und nicht das Kleid.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "I can deal with real life, if I can leave it behind for this.",
+      "by": "Taylor",
+      "file": "content/chapters/033-shell-4.3.typ",
+      "line": 164,
+      "context": "Taylor erklärt den anderen, warum sie Schurkin ist, und merkt beim Reden, dass es stimmt.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "True fear is a blend of certainty and the unpredictable.",
+      "by": "Bakuda",
+      "file": "content/chapters/039-shell-4.8.typ",
+      "line": 132,
+      "context": "Bakuda doziert vor den umstellten Undersiders darüber, wie sie ihre Leute beherrscht.",
+      "spoiler": "none",
+      "pick": false
+    }
+  ],
+  "5": [
+    {
+      "quote": "We’re not the enemy.",
+      "by": "The principal",
+      "file": "content/chapters/047-hive-5.4.typ",
+      "line": 220,
+      "context": "Die Schulleiterin sagt das zu Taylor, nachdem die Schule sie im Gespräch über das Mobbing im Stich gelassen hat; im selben Arc verbünden sich ausgerechnet verfeindete Schurken.",
+      "spoiler": "none",
+      "pick": true
+    },
+    {
+      "quote": "I think she liked me because I am a monster.",
+      "by": "Gregor",
+      "file": "content/chapters/054-interlude-5.typ",
+      "line": 158,
+      "context": "Gregor wirft im Interlude die Telefonnummer einer Verehrerin weg, weil er nicht glaubt, dass sie ihn selbst meint.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "Peace is always preferable, but I can’t let an insult like this slide.",
+      "by": "Kaiser",
+      "file": "content/chapters/045-hive-5.2.typ",
+      "line": 54,
+      "context": "Kaiser droht am Verhandlungstisch höflich mit Vergeltung, obwohl gerade erst ein Waffenstillstand vereinbart wurde.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "Bad luck, but you deal with the cards you’re dealt.",
+      "by": "Newter",
+      "file": "content/chapters/053-hive-5.10.typ",
+      "line": 102,
+      "context": "Newter spricht über Kräfte, die Körper oder Geist beschädigen, und Taylor denkt dabei erschrocken an sich selbst.",
+      "spoiler": "none",
+      "pick": false
+    }
+  ],
+  "6": [
+    {
+      "quote": "I control destinies. I decide outcomes.",
+      "by": "Coil",
+      "file": "content/chapters/062-tangle-6.8.typ",
+      "line": 34,
+      "context": "Coil beschreibt Skitter so seine Kraft nach einer Reihe von Münzwürfen; der Satz passt zum Titel, weil alle Fäden bei ihm zusammenlaufen.",
+      "spoiler": "none",
+      "pick": true
+    },
+    {
+      "quote": "I feel like I don’t know you anymore, little owl.",
+      "by": "Danny",
+      "file": "content/chapters/063-tangle-6.9.typ",
+      "line": 284,
+      "context": "Taylors Vater spricht sie im Streit zu Hause mit dem alten Kosenamen ihrer Mutter an.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "Maybe that’s a good thing. Because I sure didn’t like who I was before.",
+      "by": "Taylor",
+      "file": "content/chapters/063-tangle-6.9.typ",
+      "line": 286,
+      "context": "Taylors Antwort an ihren Vater, der sie nicht wiedererkennt; er erwidert leise, dass er die alte Taylor mochte.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "I will not claim to be a good person – I assure you I am not.",
+      "by": "Coil",
+      "file": "content/chapters/062-tangle-6.8.typ",
+      "line": 178,
+      "context": "Coil wirbt für seine Pläne mit der Stadt und ist dabei ehrlicher, als Taylor in diesem Moment begreift.",
+      "spoiler": "none",
+      "pick": false
+    }
+  ],
+  "7": [
+    {
+      "quote": "It’s complicated because people make it complicated.",
+      "by": "Bitch",
+      "file": "content/chapters/068-buzz-7.4.typ",
+      "line": 88,
+      "context": "Bitch gibt Taylor unverblümten Rat in Liebesdingen; als Motto passt der Satz auf alles, was im Arc zwischen den Teammitgliedern schiefgeht.",
+      "spoiler": "none",
+      "pick": true
+    },
+    {
+      "quote": "Do we walk away? Will we be able to?",
+      "by": "Taylor",
+      "file": "content/chapters/065-buzz-7.1.typ",
+      "line": 168,
+      "context": "Taylor äußert vor der Abstimmung über Coils Angebot Zweifel; das Ende des Arcs gibt auf beide Fragen eine Antwort.",
+      "spoiler": "mild",
+      "pick": false
+    },
+    {
+      "quote": "It’s that I really, really hate losing.",
+      "by": "Sophia",
+      "file": "content/chapters/070-buzz-7.6.typ",
+      "line": 80,
+      "context": "Sophia erklärt Taylor während eines Übergriffs in der Buchhandlung, was sie antreibt.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "It’s too bad dogs can’t have trigger events.",
+      "by": "Bitch",
+      "file": "content/chapters/067-buzz-7.3.typ",
+      "line": 86,
+      "context": "Bitch denkt beim Spielen mit den Hunden laut nach; dahinter steckt, dass Kräfte aus den schlimmsten Momenten eines Lebens entstehen.",
+      "spoiler": "none",
+      "pick": false
+    }
+  ],
+  "8": [
+    {
+      "quote": "Your efforts and, if you choose to make them, your sacrifices, will be remembered.",
+      "by": "Legend",
+      "file": "content/chapters/079-extermination-8.2.typ",
+      "line": 44,
+      "context": "Legend schließt so den Appell an die versammelten Capes vor Leviathans Ankunft; nach der Schlacht liest sich das Versprechen ganz anders.",
+      "spoiler": "none",
+      "pick": true
+    },
+    {
+      "quote": "Are you a villain?",
+      "by": "A nurse",
+      "file": "content/chapters/083-extermination-8.5.typ",
+      "line": 482,
+      "context": "Eine Krankenschwester fragt das die verletzte Skitter bei der Aufnahme, und deren Antwort lautet, es sei kompliziert.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "The only authority you have is the authority people give you.",
+      "by": "Grue",
+      "file": "content/chapters/085-extermination-8.7.typ",
+      "line": 118,
+      "context": "Grue weist Armsmaster im Streit nach der Schlacht zurecht, bevor sich zeigt, wie recht er hat.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "We’re alive. That’s a win in my book.",
+      "by": "Lisa",
+      "file": "content/chapters/086-extermination-8.8.typ",
+      "line": 142,
+      "context": "Lisa antwortet mit Blick auf die zerstörte Stadt auf Taylors Zweifel, ob sie gewonnen haben; verrät, dass beide überleben.",
+      "spoiler": "mild",
+      "pick": false
+    }
+  ],
+  "9": [
+    {
+      "quote": "We’re the ones with the power.",
+      "by": "Shadow Stalker",
+      "file": "content/chapters/089-sentinel-9.2.typ",
+      "line": 212,
+      "context": "Shadow Stalker rechtfertigt vor Flechette ihre Selbstjustiz auf Patrouille; am Ende des Arcs kehrt sich der Satz gegen sie.",
+      "spoiler": "none",
+      "pick": true
+    },
+    {
+      "quote": "I can’t believe that. We’ve got to have hope.",
+      "by": "Weld",
+      "file": "content/chapters/088-sentinel-9.1.typ",
+      "line": 306,
+      "context": "Weld versucht am ersten Tag als Anführer, die erschöpften Wards aufzurichten, und erntet dafür Spott.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "It doesn’t make you any weaker if you let it happen.",
+      "by": "Weld",
+      "file": "content/chapters/092-sentinel-9.5.typ",
+      "line": 304,
+      "context": "Weld erlaubt Vista zu weinen, die nach den Verlusten des Teams doppelt so stark sein will.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "You think you could keep from using that power of yours? Be normal?",
+      "by": "Kid Win",
+      "file": "content/chapters/091-sentinel-9.4.typ",
+      "line": 338,
+      "context": "Kid Win wirbt Chariot für die Wards an und spricht dabei auch über sich selbst.",
+      "spoiler": "none",
+      "pick": false
+    }
+  ],
+  "10": [
+    {
+      "quote": "All I want is for things to go back to the way they were.",
+      "by": "Taylor",
+      "file": "content/chapters/095-parasite-10.2.typ",
+      "line": 134,
+      "context": "Taylor steht nach der Enthüllung ihres Verrats wieder vor den Undersiders und merkt gleich darauf, dass es diese gute Zeit nie wirklich gab.",
+      "spoiler": "none",
+      "pick": true
+    },
+    {
+      "quote": "If they disappeared, then that is using fear.",
+      "by": "Lung",
+      "file": "content/chapters/101-interlude-10.5-bonus.typ",
+      "line": 125,
+      "context": "Lung widerspricht Marquis beim Tee im Birdcage, der behauptet, nicht durch Angst geherrscht zu haben.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "I’ll be your damn friend.",
+      "by": "Taylor",
+      "file": "content/chapters/099-parasite-10.6.typ",
+      "line": 126,
+      "context": "Taylor bietet Bitch nach einem handfesten Streit wütend die Freundschaft an; deutet an, wie der Konflikt der beiden weitergeht.",
+      "spoiler": "mild",
+      "pick": false
+    },
+    {
+      "quote": "You won’t even know when it’s coming.",
+      "by": "Regent",
+      "file": "content/chapters/099-parasite-10.6.typ",
+      "line": 166,
+      "context": "Regent droht Shadow Stalker damit, sie jederzeit wieder übernehmen zu können; passt genau zum Titel, deutet aber den Kern des Arcs an.",
+      "spoiler": "mild",
+      "pick": false
+    }
+  ],
+  "11": [
+    {
+      "quote": "You can always come home. Any time, any reason.",
+      "by": "Danny",
+      "file": "content/chapters/102-infestation-11.1.typ",
+      "line": 256,
+      "context": "Taylors Vater sagt das leise am Telefon, während sie gerade ihr eigenes Territorium übernimmt und eben nicht nach Hause kommt.",
+      "spoiler": "none",
+      "pick": true
+    },
+    {
+      "quote": "I’m not offended, I am a villain. But I’m also a person under this mask.",
+      "by": "Skitter",
+      "file": "content/chapters/104-infestation-11.3.typ",
+      "line": 232,
+      "context": "Skitter beruhigt Sierra, die sich über ihre häusliche Art wundert, und nennt sich dabei ganz selbstverständlich Schurkin.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "Your kind always has an agenda.",
+      "by": "Battery",
+      "file": "content/chapters/103-infestation-11.2.typ",
+      "line": 192,
+      "context": "Battery glaubt Skitter bei der Verteilung der Hilfsgüter nicht, dass sie ohne Hintergedanken handelt.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "Whatever’s holding you back, we can fix it. Or we can break it, depending.",
+      "by": "Bonesaw",
+      "file": "content/chapters/117-interlude-11h.typ",
+      "line": 320,
+      "context": "Bonesaw will Amy fröhlich zum Beitritt überreden; verrät, dass sie jemanden anwerben möchte.",
+      "spoiler": "mild",
+      "pick": false
+    }
+  ],
+  "12": [
+    {
+      "quote": "Long story short, once upon a time, I wanted to be one of the good guys.",
+      "by": "Skitter",
+      "file": "content/chapters/125-plague-12.8.typ",
+      "line": 94,
+      "context": "Skitter erklärt Sierra ihre Vergangenheit; der Satz ist das direkte Echo auf das Motto von Arc 1.",
+      "spoiler": "none",
+      "pick": true
+    },
+    {
+      "quote": "Everything costs something, here.",
+      "by": "Jamie",
+      "file": "content/chapters/127-interlude-12-donation-bonus.typ",
+      "line": 502,
+      "context": "Jamie, die sich Kräfte gekauft hat, stellt das trocken fest, als man ihr auch für weitere Hilfe einen Preis nennt.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "It’s okay to let them win from time to time.",
+      "by": "Jack",
+      "file": "content/chapters/126-interlude-12.typ",
+      "line": 110,
+      "context": "Jack Slash tröstet sein Team über eine Niederlage hinweg, und der nächste Satz zeigt, wie grausam das gemeint ist.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "When I looked at her with my power, before, I called her the Worm.",
+      "by": "Cherish",
+      "file": "content/chapters/121-plague-12.4.typ",
+      "line": 18,
+      "context": "Cherish beschreibt Skitter vor den Slaughterhouse Nine; der Satz nimmt die Titelanspielung des Buchs vorweg.",
+      "spoiler": "mild",
+      "pick": false
+    }
+  ],
+  "13": [
+    {
+      "quote": "You’re going to have to face your greatest fear.",
+      "by": "Burnscar",
+      "file": "content/chapters/132-snare-13.4.typ",
+      "line": 30,
+      "context": "Burnscar stellt Bitch ihre Prüfung; im weiteren Verlauf des Arcs gilt der Satz für fast jeden im Team.",
+      "spoiler": "none",
+      "pick": true
+    },
+    {
+      "quote": "That’s a good enough reason to think you’ve won.",
+      "by": "Brian",
+      "file": "content/chapters/128-snare-13.1.typ",
+      "line": 50,
+      "context": "Brian meint, es reiche, wenn der Feind sich für geschlagen hält; Taylor widerspricht nur in Gedanken.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "You are not my friend.",
+      "by": "Bitch",
+      "file": "content/chapters/133-snare-13.5.typ",
+      "line": 86,
+      "context": "Bitch weist Taylor zwischen den Bränden im Territorium zurück, ohne sie dabei anzusehen.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "Maybe because doing the right thing is hard.",
+      "by": "Skitter",
+      "file": "content/chapters/129-snare-13.2.typ",
+      "line": 274,
+      "context": "Skitter antwortet Amy, die sich wundert, dass sie beide als Schurkinnen geendet sind.",
+      "spoiler": "none",
+      "pick": false
+    }
+  ],
+  "14": [
+    {
+      "quote": "How sad, that you see monsters where none exist.",
+      "by": "Director Piggot",
+      "file": "content/chapters/143-prey-14.4.typ",
+      "line": 144,
+      "context": "Piggot weist am Telefon den Verdacht der Undersiders zurück, sie nehme deren Tod in Kauf; mitten in der Jagd auf echte Monster klingt das doppelt falsch.",
+      "spoiler": "none",
+      "pick": true
+    },
+    {
+      "quote": "We’re all monsters, deep down inside.",
+      "by": "Jack",
+      "file": "content/chapters/149-prey-14.10.typ",
+      "line": 174,
+      "context": "Jack Slash redet auf Amy ein, um ihr ihre selbst gesetzten Regeln auszureden.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "It’s hard to find, but there’s always a way.",
+      "by": "Skitter",
+      "file": "content/chapters/142-prey-14.3.typ",
+      "line": 44,
+      "context": "Skitter macht Amy nach deren Flucht vor Siberian Mut, dass man sich auch gegen das Unbesiegbare wehren kann.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "If you’re right, you’re prepared. If you’re wrong, you’re pleasantly surprised.",
+      "by": "Grue",
+      "file": "content/chapters/147-prey-14.8.typ",
+      "line": 42,
+      "context": "Grue rät, vom Schlimmsten auszugehen, kurz bevor das Schlimmste in anderer Form eintritt als gedacht.",
+      "spoiler": "none",
+      "pick": false
+    }
+  ],
+  "15": [
+    {
+      "quote": "You can become the mask you wear on a day-to-day basis.",
+      "by": "Victor",
+      "file": "content/chapters/156-colony-15.3.typ",
+      "line": 84,
+      "context": "Victor verteidigt gegenüber Tattletale seine Beziehung zu Othala, und Skitter stört an dem Satz etwas, das sie nicht benennen kann.",
+      "spoiler": "none",
+      "pick": true
+    },
+    {
+      "quote": "Everyone contributes, everyone benefits.",
+      "by": "Skitter",
+      "file": "content/chapters/161-colony-15.7.typ",
+      "line": 130,
+      "context": "Skitter erklärt dem aufsässigen Bryce die Regel, nach der ihr Territorium funktioniert, ganz wie eine Insektenkolonie.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "When do we start being a family again?",
+      "by": "Sierra",
+      "file": "content/chapters/161-colony-15.7.typ",
+      "line": 184,
+      "context": "Sierra fragt das nach einem Streit mit ihrem Bruder Bryce, und Taylor weiß, dass sie die Falsche für diese Antwort ist.",
+      "spoiler": "none",
+      "pick": false
+    },
+    {
+      "quote": "But maybe I’ll come home?",
+      "by": "Taylor",
+      "file": "content/chapters/165-colony-15.10.typ",
+      "line": 456,
+      "context": "Taylor macht ihrem Vater beim Abschied ein vages Versprechen; schließt an sein Angebot aus Arc 11 an und deutet eine Annäherung an.",
+      "spoiler": "mild",
+      "pick": false
+    }
+  ]
+}
