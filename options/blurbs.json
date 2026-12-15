@@ -1,0 +1,200 @@
+{
+  "official": [
+    {
+      "text": "An introverted teenage girl with an unconventional superpower, Taylor goes out in costume to find escape from a deeply unhappy and frustrated civilian life. Her first attempt at taking down a supervillain sees her mistaken for one, thrusting her into the midst of the local ‘cape’ scene’s politics, unwritten rules, and ambiguous morals. As she risks life and limb, Taylor faces the dilemma of having to do the wrong things for the right reasons.",
+      "source": "https://parahumans.wordpress.com/about/",
+      "note": "Offizieller Text des Autors zum Gesamtwerk, identisch mit dem jetzigen blurb in book.toml. Die Website hat keine Texte zu einzelnen Arcs oder Bänden; Inhaltsverzeichnis und die geprüften Arc-Seiten (1 und 17) enthalten nur Titel, Links und die Kapitel selbst."
+    },
+    {
+      "text": "After enduring a brutal and bloody bullying scandal, Taylor finally has the power to fight back: With her newly triggered ability to control insects, she could prove everyone wrong and become a hero… or kill anyone who stands in her way. In a world of superpowered gang members, fanatical cults, and ruthless serial killers, Taylor must navigate the dangerous politics and unwritten rules of the local “cape” scene, where the line between hero and villain is anything but clear. For Taylor, perhaps, least of all. Will she risk everything to save others, or use her power to exact revenge on those who’ve wronged her?",
+      "source": "https://bleedingcool.com/comics/worm-most-popular-web-serial-ever-in-print-for-free-comic-book-day/",
+      "note": "Ankündigungstext zur Comic-Adaption bei IDW (2027), auch bei Gizmodo zitiert. Verlagstext zum Comic, nicht vom Autor gezeichnet und nicht für den Roman geschrieben; nur für Band I denkbar."
+    }
+  ],
+  "volumes": {
+    "1": [
+      {
+        "id": "1a",
+        "direction": "a: classic back-cover copy",
+        "text": "Taylor Hebert is fifteen, has no friends left at school and can control every bug for blocks around. She has spent three months making a costume. On her first night as a superhero she helps to bring down a notorious gang leader, and the wrong people thank her: a crew of teenage supervillains who take her for one of their own. When they offer her a place on the team, Taylor sees her chance. She will join them, learn their secrets and hand them over.",
+        "note": "Stellt Taylor, ihre Kraft und den Undercover-Plan vor; setzt nichts voraus, verrät aber das Angebot der Undersiders aus Arc 2.",
+        "pick": false
+      },
+      {
+        "id": "1b",
+        "direction": "b: short and atmospheric",
+        "text": "In Brockton Bay the tourists keep to the Boardwalk. A few streets inland the gangs have the Docks, and one of their leaders can set the air on fire. Taylor Hebert goes there at midnight on a Sunday in a homemade costume. She is fifteen. She has told nobody that she has a power, or that it only works on bugs. She would like to do one good thing before school starts again. The first people to thank her for it are criminals.",
+        "note": "Bleibt ganz in der ersten Nacht; setzt nichts voraus und verrät nur die Verwechslung, die auch der offizielle Text nennt.",
+        "pick": false
+      },
+      {
+        "id": "1c",
+        "direction": "c: one question or dilemma",
+        "text": "“I’m a good guy,” says Taylor Hebert, fifteen, on the first night she wears her costume. “You don’t look like one,” says the famous hero who finds her on the roof. He is not alone in thinking so. A band of teenage villains has just thanked her for her help, and soon they will ask her to join. Taylor means to say yes and betray them. The plan is sound until she has to admit that they treat her better than anyone at school does.",
+        "note": "Beginnt mit dem Wortwechsel zwischen Taylor und Armsmaster (1.6) und stellt die Frage nach der Loyalität; setzt nichts voraus, verrät das Angebot aus Arc 2.",
+        "pick": true
+      }
+    ],
+    "2": [
+      {
+        "id": "2a",
+        "direction": "a: classic back-cover copy",
+        "text": "Taylor joined the Undersiders to betray them and stayed because they had become her friends. Then she learned that one of their robberies had covered the kidnapping of a twelve-year-old girl, and she packed her bag. She is on the stairs when the sirens start. Leviathan, who has put whole islands under the sea, is coming to Brockton Bay. Heroes and villains will meet him under a truce. Skitter takes her seat among them without a team.",
+        "note": "Schließt direkt an das Ende von Band I an; setzt Dinahs Entführung und Taylors Bruch mit dem Team voraus, verrät nur den Angriff in 8.1.",
+        "pick": false
+      },
+      {
+        "id": "2b",
+        "direction": "b: short and atmospheric",
+        "text": "The storm comes in across the bay, and something is swimming underneath it. Every cape who could get here is sitting in one lobby, heroes and neo-Nazis alike. They have been told what a good day looks like: one in four of them dead. Skitter sits alone. Her old team is a few chairs away, and two of them will not look at her. There is a child locked up beneath this city because of a job they all did. First, though, the wave.",
+        "note": "Momentaufnahme kurz vor dem Kampf gegen Leviathan (8.1/8.2); setzt den Bruch mit den Undersiders und Dinahs Gefangenschaft voraus.",
+        "pick": false
+      },
+      {
+        "id": "2c",
+        "direction": "c: one question or dilemma",
+        "text": "“…one in four of the people in this room will probably be dead before this day is done.” That is Legend, who leads the Protectorate, describing a good day against Leviathan. Skitter is listening. This morning she walked out on the Undersiders over a kidnapped girl whom they had all, without knowing it, helped to deliver. Nobody would blame her for leaving the city too. She stays. If she lives, there is a child to rescue, and her friends may have to stop her.",
+        "note": "Beginnt mit Legends Ansprache (8.1) und stellt Freundschaft gegen Schuld; setzt das Ende von Band I voraus und verrät keinen Ausgang.",
+        "pick": true
+      }
+    ],
+    "3": [
+      {
+        "id": "3a",
+        "direction": "a: classic back-cover copy",
+        "text": "The floodwater has not drained from the streets, the heroes are stretched thin, and Brockton Bay’s villains have begun to divide the city among themselves. Skitter takes the old Boardwalk. She clears out the rats and hands out supplies, because a well-run territory may persuade her employer to let his young prisoner go. Then the Slaughterhouse Nine arrive. They are one member short. They have chosen their candidates from among people Skitter knows, and nobody is allowed to decline.",
+        "note": "Zeigt Skitter als Herrin eines Reviers und die Ankunft der Neun; setzt Leviathan, Coils Plan und die Nominierungen aus den Interludes von Arc 11 voraus.",
+        "pick": false
+      },
+      {
+        "id": "3b",
+        "direction": "b: short and atmospheric",
+        "text": "Hundreds of dead rats are leaving a house on the backs of cockroaches. The family that lives there stands across the street and does not know whether to say thank you. These are Skitter’s streets now. She pays her staff well and sends round supplies. The rats, she says, will not come back for as long as she is in charge. It is the kind of promise she can keep. Eight strangers have come to the city, and they are looking for a ninth.",
+        "note": "Nimmt die Rattenszene aus 12.1 als Bild für Skitters Herrschaft; setzt ihre Rolle als Schurkin voraus, die Neun bleiben namenlos.",
+        "pick": false
+      },
+      {
+        "id": "3c",
+        "direction": "c: one question or dilemma",
+        "text": "“There’s always going to be consequences,” Skitter tells the two girls who work for her. She should know. She serves a man who keeps a child in a cell, and serves him well, because that is her best hope of getting the child out. The child can see the future. She has named Jack Slash as the one who ends the world, and Jack Slash is in Brockton Bay. Skitter cannot stop him alone. She has to decide whom she can bear to stand beside.",
+        "note": "Beginnt mit Skitters Satz aus 12.1 und fragt nach dem Preis nützlicher Bündnisse; setzt Dinahs Prophezeiung aus Arc 10 voraus.",
+        "pick": true
+      }
+    ],
+    "4": [
+      {
+        "id": "4a",
+        "direction": "a: classic back-cover copy",
+        "text": "The Slaughterhouse Nine have left Brockton Bay, and in Skitter’s streets people are pulling down the burnt houses. She gives her friends new costumes of spider silk and asks them whether they would turn against Coil. He pays them. He knows her real name. He keeps Dinah Alcott locked up for the sake of her power, which is exhausted for now. In a week and a half it will be back, and after that nobody will be able to take him by surprise.",
+        "note": "Legt Plan und Frist aus 15.1 offen; setzt den Abzug der Neun und Dinahs Gefangenschaft voraus, verrät nichts über Coils Identität oder den Ausgang.",
+        "pick": false
+      },
+      {
+        "id": "4b",
+        "direction": "b: short and atmospheric",
+        "text": "A week and a half, roughly. For that long the girl in Coil’s cell will be unable to see the future, and he will have to guess like everyone else. Skitter has ruins to clear and people to feed. She has sewn a present for each of her friends, and she has a favor to ask that could get them killed. The city may be condemned before they are ready. Coil may know already. He is very good at knowing things.",
+        "note": "Lakonische Fassung derselben Frist; setzt Coil und Dinah voraus, deutet Gefahr nur an.",
+        "pick": false
+      },
+      {
+        "id": "4c",
+        "direction": "c: one question or dilemma",
+        "text": "“…how keen are you guys on continuing to work for Coil?” Skitter asks her team. His money is rebuilding her streets. He also keeps a twelve-year-old girl drugged in a cell so that she will tell him the future. To free Dinah, Skitter would have to risk everyone who has come to depend on her, in a city that has barely survived the Slaughterhouse Nine. Coil has studied her and knows where she is weak. So far he has had no reason to use it.",
+        "note": "Beginnt mit Skitters Frage ans Team (15.1) und wägt Dinah gegen das Revier ab; setzt Band I bis III voraus, verrät keinen Ausgang.",
+        "pick": true
+      }
+    ],
+    "5": [
+      {
+        "id": "5a",
+        "direction": "a: classic back-cover copy",
+        "text": "Coil is dead, and Dinah Alcott is going home. Skitter has a cracked rib and has lost her sight, and she finds her way with the senses of her swarm. She would like to sleep. But under the city there is a vault with two steel doors, and something has come out through both. The girl who was kept there is called Noelle. She heard what was done to the man who had promised to cure her, and she is angry.",
+        "note": "Schließt an das Ende von Band IV an; setzt Coils Tod, Dinahs Befreiung und Skitters Erblindung voraus, verrät nichts über Noelles Kräfte.",
+        "pick": false
+      },
+      {
+        "id": "5b",
+        "direction": "b: short and atmospheric",
+        "text": "There were two vault doors, one behind the other. The nearer is folded almost in half. The air that comes out smells of sweat and rotten meat, and a teenage girl has been living in there. Skitter cannot see any of it. She is blind, and her insects tell her where the edges are. The child beside her, who can see the odds, says they probably have until dawn. Somebody asks whether the city would agree to turn on the air raid sirens.",
+        "note": "Bleibt in der Szene vor dem leeren Tresor (Ende Arc 16, 18.1); setzt Skitters Blindheit und Dinahs Befreiung voraus, nennt Noelle nicht.",
+        "pick": false
+      },
+      {
+        "id": "5c",
+        "direction": "c: one question or dilemma",
+        "text": "“I’m not that kind of villain,” Skitter tells the girl she has just rescued. Dinah had asked whether she would kill a great many people if she had to. It is a reasonable question from a child who knows who shot Coil. Dinah can work out the odds of almost anything, and something is loose in Brockton Bay that may be beyond heroes and villains together. Skitter could use a gift like that. So could Coil. Taking Dinah home means facing Noelle without it.",
+        "note": "Beginnt mit Skitters Antwort an Dinah (18.1) und prüft, ob sie anders ist als Coil; setzt voraus, dass sie ihn erschossen hat.",
+        "pick": true
+      }
+    ],
+    "6": [
+      {
+        "id": "6a",
+        "direction": "a: classic back-cover copy",
+        "text": "The heroes came for Skitter in a school cafeteria, and now the whole country knows her face. Taylor Hebert cannot go to the movies or sit at her father’s table. Her team still holds Brockton Bay, but new gangs are testing the borders, and the PRT has sent a director who means to wear her down, if necessary by way of her father. Her friends advise patience. Taylor has no ordinary life left to protect, and for once she would like to strike first.",
+        "note": "Zeigt die Lage nach der Enttarnung (21.1); setzt das Ende von Band V voraus und verrät nichts über Taylors spätere Entscheidung.",
+        "pick": false
+      },
+      {
+        "id": "6b",
+        "direction": "b: short and atmospheric",
+        "text": "Twenty-five floors up, in a tower with no glass in its windows, the rulers of Brockton Bay are holding a meeting. One of them has had her face on every news channel. She still has a city. She has a giant beetle to ride and someone who holds her hand across the table. She said goodbye to her father from six blocks away, through a butterfly. To her this has always been a game with rules. The new director calls it a war.",
+        "note": "Stimmungsbild aus 21.1 mit Rückblick auf den Abschied vom Vater (20.5); setzt die Enttarnung voraus.",
+        "pick": false
+      },
+      {
+        "id": "6c",
+        "direction": "c: one question or dilemma",
+        "text": "“They couldn’t beat Skitter, so they beat Taylor.” She says it herself, soon after the heroes exposed her at a high school. What is left is the villain, feared and well organized, whose streets are safer than they were. When she tells the new PRT director that her side is winning, he says the world is worse off for it. Taylor has no answer. Dinah’s end of the world is less than two years away, and somebody will have to be left to meet it.",
+        "note": "Beginnt mit Taylors Satz aus 21.1 und fragt, was ihre Siege kosten; setzt Enttarnung und Prophezeiung voraus, der Schluss deutet ihren Zweifel an.",
+        "pick": true
+      }
+    ],
+    "7": [
+      {
+        "id": "7a",
+        "direction": "a: classic back-cover copy",
+        "text": "Taylor Hebert is a hero now. As Weaver she belongs to the Chicago Wards, on probation, with a tracking device and a Chief Director who is waiting for her first mistake. An Endbringer is dead, for the first time ever, and people have started to hope. Taylor keeps counting. Within two years Jack Slash is supposed to set off the end of the world. She will need heroes and villains on the same side, and she may not leave the building alone.",
+        "note": "Beschreibt Weavers Bewährung in Chicago (25.1); setzt Seitenwechsel, Behemoths Tod und die Prophezeiung voraus.",
+        "pick": false
+      },
+      {
+        "id": "7b",
+        "direction": "b: short and atmospheric",
+        "text": "Chicago, seven in the morning. Two young heroes are out running, and one of them thinks he is going to be sick. Jack Slash has given Theo two years to become someone worth fighting, with a thousand lives as the stake. Weaver has fought Jack before. What she remembers is trying not to get killed. She used to rule a city, and now she needs an escort to go outside. She lets Theo walk for one block. Then they run again.",
+        "note": "Nimmt den Morgenlauf aus 25.2 als Bild für die Vorbereitung; setzt Weaver, Theo und Jacks Frist aus Arc 11 voraus.",
+        "pick": false
+      },
+      {
+        "id": "7c",
+        "direction": "c: one question or dilemma",
+        "text": "“I’m not all good, not all bad. I’m just… getting by,” Weaver tells the officials who would rather see her locked up. They let her stay, for now. As a villain she broke rules to protect people. As a hero she is expected to keep them, even those written to keep her quiet. The world is due to end within two years, with Jack Slash to set it off. If stopping him means breaking her word, others who vouched for her will pay.",
+        "note": "Beginnt mit Weavers Selbstauskunft (25.1) und stellt Regeltreue gegen Notwendigkeit; setzt den Seitenwechsel voraus, verrät nicht, was Jack auslöst.",
+        "pick": true
+      }
+    ],
+    "8": [
+      {
+        "id": "8a",
+        "direction": "a: classic back-cover copy",
+        "text": "Half the people of Taylor’s Earth are gone. The others have scattered through portals into other worlds, and Scion is moving from one to the next. The strongest heroes alive have fought him and lost. Taylor wakes days later in a makeshift hospital, in a body that has partly been rebuilt, and learns that the survivors have begun to fight each other. Tattletale has a list of the feuds. Rachel has the dogs. It is enough to begin with.",
+        "note": "Lagebericht nach der Niederlage aus Band VII (28.1); setzt voraus, dass Scion der Feind ist, und nennt ihn beim Namen.",
+        "pick": false
+      },
+      {
+        "id": "8b",
+        "direction": "b: short and atmospheric",
+        "text": "There is still a hospital, and it smells of new wood. Outside there are tents on dying grass. In a room full of screens and notes, three women are laughing because the alternative is crying. The end of the world has come as promised. It has taken half of everyone, and it is not finished. Taylor has washed her hair and put on a warm jacket. She asks Tattletale whether there is any hope. Tattletale, who has an answer for everything, trails off.",
+        "note": "Stiller Moment aus 28.1; setzt den Weltuntergang voraus, nennt Scion aber nicht und ist damit die spoilerärmste Fassung.",
+        "pick": false
+      },
+      {
+        "id": "8c",
+        "direction": "c: one question or dilemma",
+        "text": "“We’re whiling away the time until the world ends?” asks Canary, a singer who cannot stand the sight of blood. Nobody else in the room means to give up. Half of humanity is dead, the best of the heroes are beaten, and the survivors have turned on one another. Taylor wants them on one side, convicts and murderers included, though plenty of them have reason to hate her. She has decided to hold nothing back. She has not yet asked what that includes.",
+        "note": "Beginnt mit Canarys Frage (28.1) und fragt, wie weit Taylor gehen wird; setzt die Niederlage aus Band VII voraus, nennt Scion nicht, der Schlusssatz ist eine leise Vorausdeutung.",
+        "pick": true
+      }
+    ]
+  }
+}
