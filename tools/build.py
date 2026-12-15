@@ -6,6 +6,7 @@
   tools/build.py cover [VOL...]     out/worm-N-cover.pdf (builds missing interiors first)
   tools/build.py all [VOL...]       interior + cover
   tools/build.py pages              page count and spine width per volume
+  tools/build.py spines             out/spines-preview.png: all spines side by side
 """
 
 import json
@@ -95,6 +96,32 @@ def build_cover(cfg, printer, vol, all_pages):
     )
 
 
+def spines_preview(cfg, printer, all_pages, ppi=100):
+    widths = {v: spine_width(printer, p) for v, p in all_pages.items()}
+    edge = printer["bleed"] + printer.get("wrap", 0.0)
+    panel = printer["trim-width"] + printer.get("board-extra-width", 0.0)
+    px = ppi / 25.4
+    parts = []
+    for v in sorted(widths):
+        png = OUT / f"spine-{v}.png"
+        inputs = {"volume": v, "spines": json.dumps({str(k): w for k, w in widths.items()})}
+        typst("template/cover.typ", png, inputs, extra=["--ppi", str(ppi)])
+        x, w = round((edge + panel) * px), round(widths[v] * px)
+        cropped = OUT / f"spine-{v}-crop.png"
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(png), "-vf", f"crop={w}:ih:{x}:0", str(cropped)], check=True)
+        png.unlink()
+        parts.append(cropped)
+    args = ["ffmpeg", "-loglevel", "error", "-y"]
+    for p in parts:
+        args += ["-i", str(p)]
+    gap = "".join(f"[{i}]pad=iw+6:ih:3:0:white[p{i}];" for i in range(len(parts)))
+    args += ["-filter_complex", gap + "".join(f"[p{i}]" for i in range(len(parts))) + f"hstack=inputs={len(parts)}", str(OUT / "spines-preview.png")]
+    subprocess.run(args, check=True)
+    for p in parts:
+        p.unlink()
+    print(OUT / "spines-preview.png")
+
+
 def main():
     args = sys.argv[1:]
     if not args:
@@ -120,6 +147,8 @@ def main():
         pages = volume_pages(all_vols)
         for v in vols:
             build_cover(cfg, printer, v, pages)
+    elif cmd == "spines":
+        spines_preview(cfg, printer, volume_pages(all_vols))
     elif cmd == "pages":
         pages = volume_pages(all_vols, build_missing=False)
         for v in vols:

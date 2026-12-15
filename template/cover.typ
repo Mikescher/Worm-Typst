@@ -5,6 +5,8 @@
 // starts at the summed spine widths of volumes 1..N-1. That is why every
 // volume's spine width is needed, not just this one's.
 
+#import "skyline.typ": skyline
+
 #let cfg = toml("/book.toml")
 #let printers = toml("/printers.toml")
 #let design = toml("/cover.toml")
@@ -49,15 +51,26 @@
 #set text(font: "EB Garamond")
 
 // ---------------------------------------------------------------- helpers
-#let art(path, width: auto, height: auto, fit: "cover", label: "") = {
+// Scales the image to cover width x height; focus (0..1, 0..1) picks which
+// part stays visible when the aspect ratios differ or zoom > 1 crops further.
+#let art(path, width: auto, height: auto, focus: (0.5, 0.5), zoom: 1.0, label: "") = {
   if path == "" or path == none {
-    rect(width: width, height: height, fill: luma(200), stroke: none, align(center + horizon, text(
+    return rect(width: width, height: height, fill: luma(200), stroke: none, align(center + horizon, text(
       fill: luma(90),
       size: 10pt,
       "missing art: " + label,
     )))
-  } else {
-    image("/" + path, width: width, height: height, fit: fit)
+  }
+  context {
+    let natural = measure(image("/" + path))
+    let scale = calc.max(width / natural.width, height / natural.height) * zoom
+    let w = natural.width * scale
+    let h = natural.height * scale
+    box(width: width, height: height, clip: true, place(top + left, dx: -(w - width) * focus.at(0), dy: -(h - height) * focus.at(1), image(
+      "/" + path,
+      width: w,
+      height: h,
+    )))
   }
 }
 
@@ -90,7 +103,9 @@
   let pano = design.panorama
   let h = panel-h
   // skyline along the bottom of all spines
-  if pano.skyline != "" {
+  if pano.skyline == "procedural" {
+    place(bottom + left, dy: edge, skyline(panorama-width, mm(pano.skyline-height) + edge, seed: pano.skyline-seed))
+  } else if pano.skyline != "" {
     place(bottom + left, dy: edge, image("/" + pano.skyline, width: panorama-width, height: mm(pano.skyline-height) + edge, fit: "cover"))
   }
   // character art on the last spines
@@ -154,7 +169,7 @@
   let y = edge + mm(f.art-inset-top)
   let h = panel-h - mm(f.art-inset-top) - mm(f.art-inset-bottom)
   place(top + left, dx: x, dy: y, box(width: w, height: h, clip: true, {
-    art(vol.front-art, width: w, height: h, label: "front " + str(vol-no))
+    art(vol.front-art, width: w, height: h, focus: vol.at("front-focus", default: (0.5, 0.5)), zoom: vol.at("front-zoom", default: 1.0), label: "front " + str(vol-no))
     place(bottom, fade(h * f.fade))
   }))
   context {
@@ -179,6 +194,8 @@
     vol.back-art,
     width: w,
     height: art-h,
+    focus: vol.at("back-focus", default: (0.5, 0.5)),
+    zoom: vol.at("back-zoom", default: 1.0),
     label: "back " + str(vol-no),
   )))
   let first = vol.arcs.at(0)

@@ -1,16 +1,17 @@
 # Cover design. Lengths in mm, measured from the trim edges of each panel.
 # Paths relative to the repository root; empty = placeholder.
 
-background = ""     # paper/cloud texture behind everything
-symbol = ""         # Worm symbol on the back cover
+background = "data/artwork/textures/texture-grey-watercolor-02-pexels.jpg"
+symbol = "data/artwork/symbol/worm-bug-symbol-black-2000.png"
 paper-color = "#f4f4f4"
 
 [panorama]
 # elements spanning all spines (see template/cover.typ)
 overlap = 6.0               # how far the spine art reaches onto the boards
-skyline = ""
+skyline = "procedural"     # "procedural" or an image path
+skyline-seed = 7
 skyline-height = 26.0
-character = ""              # character art on the last spines
+character = "data/artwork/sgcassidy/taylor-hebert-vector.png"
 character-from = 6          # first volume whose spine shows the character
 character-dx = -8.0
 character-dy = 40.0
@@ -21,7 +22,7 @@ title-color = "#1e1e24"
 title-from = 1              # "WORM" spans these volumes' spines
 title-to = 5
 title-inset = 4.0
-title-y = 70.0
+title-y = 82.0
 byline-scale = 0.27
 byline-gap = 5.0
 number-font = "Rubik Dirt"
@@ -42,10 +43,10 @@ title-bottom = 30.0         # distance of the title's top from the bottom trim e
 [back]
 art-inset-x = 9.0
 art-inset-top = 9.0
-art-height = 85.0
+art-height = 88.0
 symbol-gap = 6.0
 symbol-size = 12.0
 text-inset-x = 14.0
 text-font = "Patrick Hand SC"
-text-size = 13.0
+text-size = 15.0
 text-color = "#1e1e24"

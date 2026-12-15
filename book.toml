@@ -5,6 +5,7 @@ author-short = "Wildbow"
 url = "https://parahumans.wordpress.com/"
 typeset-by = "Mike Schwörer"
 typeset-url = "https://mikescher.com"
+symbol = "data/artwork/symbol/worm-bug-symbol-black-2000.png"
 blurb = "An introverted teenage girl with an unconventional superpower, Taylor goes out in costume to find escape from a deeply unhappy and frustrated civilian life. Her first attempt at taking down a supervillain sees her mistaken for one, thrusting her into the midst of the local ‘cape’ scene’s politics, unwritten rules, and ambiguous morals. As she risks life and limb, Taylor faces the dilemma of having to do the wrong things for the right reasons."
 
 [layout]
@@ -19,37 +20,42 @@ running-headers = true
 
 # Volume split and cover art follow kkzinho's 8-volume print.
 # Paths are relative to the repository root; an empty path renders a placeholder.
+# Optional per side: front-/back-focus = [x, y] (0..1, which part stays visible when
+# cropping) and front-/back-zoom (> 1 crops further).
 
 [[volume]]
 number = 1
 title = "Gestation"
 arcs = [1, 7]
-front-art = ""
-back-art = ""
+front-art = "data/artwork/ariirf/skitter.jpg"
+back-art = "data/artwork/zearoe/gestation-1-01-washroom.jpg"
 art-credits = "ariirf and zearoe"
 
 [[volume]]
 number = 2
 title = "Parasite"
 arcs = [8, 11]
-front-art = ""
-back-art = ""
+front-art = "data/artwork/TisItheGreatNoodle/glory-girl.jpg"
+back-art = "data/artwork/GrahamasaurusRex/glory-girl-wip.png"
 art-credits = "TisItheGreatNoodle and GrahamasaurusRex"
 
 [[volume]]
 number = 3
 title = "Plague"
 arcs = [12, 14]
-front-art = ""
-back-art = ""
+front-art = "data/artwork/aerryi/green-eyes.png"
+back-art = "data/artwork/CyrixDrawsStuff/ward-cast-poster.jpg"
+back-zoom = 1.16  # crops the letterbox bars
 art-credits = "aerryi and CyrixDrawsStuff"
 
 [[volume]]
 number = 4
 title = "Migration"
 arcs = [15, 17]
-front-art = ""
-back-art = ""
+front-art = "data/artwork/TisItheGreatNoodle/sveta-redraw.jpg"
+back-art = "data/artwork/AffectionateView1094/snare-arc13-claw-machine.jpg"
+back-zoom = 1.3   # hides the "Arc 13 Snare" banner, as in kkzinho's print
+back-focus = [0.6, 1.0]
 art-credits = "TisItheGreatNoodle and AffectionateView1094"
 
 [[volume]]
@@ -57,15 +63,15 @@ number = 5
 title = "Chrysalis"
 arcs = [18, 20]
 front-art = "data/worm___endbringer_behemoth_by_sandara-d9n1huj.jpg"
-back-art = ""
+back-art = "data/artwork/Erwidze/brockton-bay-before.jpg"
 art-credits = "sandara and Erwidze"
 
 [[volume]]
 number = 6
 title = "Cell"
 arcs = [21, 24]
-front-art = ""
-back-art = ""
+front-art = "data/artwork/TisItheGreatNoodle/shatterbird.jpg"
+back-art = "data/artwork/zearoe/gestation-1-3-rooftop.jpg"
 art-credits = "TisItheGreatNoodle and zearoe"
 
 [[volume]]
@@ -73,13 +79,13 @@ number = 7
 title = "Extinction"
 arcs = [25, 27]
 front-art = "data/worm___the_simurgh_by_sandara-d9nzjkl.jpg"
-back-art = ""
+back-art = "data/artwork/v-wind/the-simurgh-2025.jpg"
 art-credits = "sandara and v_wind"
 
 [[volume]]
 number = 8
 title = "Epilogue"
 arcs = [28, 31]
-front-art = ""
-back-art = ""
+front-art = "data/worm___taylor_by_sandara-d9kb143.jpg"
+back-art = "data/artwork/spaghettiandart/taylor-butterflies-wings.jpg"
 art-credits = "sandara and spaghettiandart"
