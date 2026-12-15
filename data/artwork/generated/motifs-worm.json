@@ -1,0 +1,322 @@
+[
+ {
+  "slug": "v1-front-w-skitter-rooftop",
+  "volume": 1,
+  "side": "front",
+  "title": "Skitter auf dem Dach",
+  "motif": "Skitter, a tall, thin teenage supervillain in a full-body black and dark grey spider-silk costume with mottled dark chitin armour panels on chest, shoulders and joints, a full face mask with dull yellow lenses and mandible-like jaw plates, long curly black hair falling out behind the mask, crouches on the edge of a wet rooftop at night above a harbour city, a cloud of moths and flies gathering around her hands.",
+  "people": "character"
+ },
+ {
+  "slug": "v1-front-w-taylor-swarm",
+  "volume": 1,
+  "side": "front",
+  "title": "Taylor und der Schwarm",
+  "motif": "Taylor, a tall, thin teenage girl with long curly black hair, glasses and a wide mouth, in a plain loose dark hoodie and jeans, stands with her back half turned in an empty rainy street, thousands of insects rising behind her in the faint shape of a second, larger figure.",
+  "people": "character"
+ },
+ {
+  "slug": "v1-front-w-lung",
+  "volume": 1,
+  "side": "front",
+  "title": "Lung",
+  "motif": "Skitter, a tall, thin teenage supervillain in a full-body black and dark grey spider-silk costume with mottled dark chitin armour panels on chest, shoulders and joints, a full face mask with dull yellow lenses and mandible-like jaw plates, long curly black hair falling out behind the mask, small in the foreground and seen from behind, faces Lung, a huge half-transformed man covered in silver metal scales with a metal dragon mask, burning on a dark rooftop.",
+  "people": "character"
+ },
+ {
+  "slug": "v1-front-w-undersiders-dogs",
+  "volume": 1,
+  "side": "front",
+  "title": "Die Undersiders",
+  "motif": "Three riders in the rain on monstrous dogs the size of small horses with split hide, exposed muscle and ridges and hooks of bone: Skitter, a tall, thin teenage supervillain in a full-body black and dark grey spider-silk costume with mottled dark chitin armour panels on chest, shoulders and joints, a full face mask with dull yellow lenses and mandible-like jaw plates, long curly black hair falling out behind the mask; Grue, a tall broad man in black motorcycle leathers with a skull-shaped visor helmet, thick black smoke-like darkness pouring off him; and Tattletale, a blonde young woman in a full lavender and black costume with a stylised eye across the chest and a narrow black mask around the eyes. They stand on a flat roof above a dark street.",
+  "people": "character"
+ },
+ {
+  "slug": "v1-back-w-dogs-street",
+  "volume": 1,
+  "side": "back",
+  "title": "Hunde in der Gasse",
+  "motif": "Three monstrous dogs the size of small horses with split hide, exposed muscle and ridges and hooks of bone walk down a rain-wet brick street towards us, Bitch, a stocky young woman with short auburn hair, a heavy jacket with a fur collar and a cheap plastic dog mask between them.",
+  "people": "character"
+ },
+ {
+  "slug": "v2-front-w-leviathan",
+  "volume": 2,
+  "side": "front",
+  "title": "Leviathan",
+  "motif": "Leviathan, a thirty-foot hunched scaled monster with huge shoulders, long arms and claws, an endlessly long tail and a flat face without nose or mouth, only four glowing green eyes, three on one side and one on the other, stands in a flooded street in torrential rain, a towering wave behind him, broken houses to both sides.",
+  "people": "character"
+ },
+ {
+  "slug": "v2-front-w-skitter-flood",
+  "volume": 2,
+  "side": "front",
+  "title": "Skitter in der Flut",
+  "motif": "Skitter, a tall, thin teenage supervillain in a full-body black and dark grey spider-silk costume with mottled dark chitin armour panels on chest, shoulders and joints, a full face mask with dull yellow lenses and mandible-like jaw plates, long curly black hair falling out behind the mask, stands knee-deep in floodwater in a ruined street holding a long halberd, the huge dim silhouette of Leviathan, a thirty-foot hunched scaled monster with huge shoulders, long arms and claws, an endlessly long tail and a flat face without nose or mouth, only four glowing green eyes, three on one side and one on the other in the rain behind her.",
+  "people": "character"
+ },
+ {
+  "slug": "v2-front-w-armsmaster",
+  "volume": 2,
+  "side": "front",
+  "title": "Armsmaster",
+  "motif": "Armsmaster, a man in dark blue and silver power armour with a V-shaped visor and a short beard, holds a high-tech halberd in pouring rain, four green eyes glowing in the mist behind him.",
+  "people": "character"
+ },
+ {
+  "slug": "v2-front-w-dinah",
+  "volume": 2,
+  "side": "front",
+  "title": "Dinah",
+  "motif": "A small brown-haired girl of twelve in a plain white dress and cardigan sits on a chair in a bare concrete room, countless faint threads of light spreading from her; Skitter, a tall, thin teenage supervillain in a full-body black and dark grey spider-silk costume with mottled dark chitin armour panels on chest, shoulders and joints, a full face mask with dull yellow lenses and mandible-like jaw plates, long curly black hair falling out behind the mask, stands in the doorway.",
+  "people": "character"
+ },
+ {
+  "slug": "v2-back-w-leviathan-wave",
+  "volume": 2,
+  "side": "back",
+  "title": "Leviathan vor der Küste",
+  "motif": "Wide view of a drowned coastal city, the distant dark silhouette of Leviathan, a thirty-foot hunched scaled monster with huge shoulders, long arms and claws, an endlessly long tail and a flat face without nose or mouth, only four glowing green eyes, three on one side and one on the other, wading between the towers.",
+  "people": "character"
+ },
+ {
+  "slug": "v3-front-w-mannequin",
+  "volume": 3,
+  "side": "front",
+  "title": "Mannequin",
+  "motif": "Mannequin, a very tall artificial figure whose body is in separate smooth white ceramic segments joined by chains and ball joints, with a blank faceless white head, stands at the end of a dark green-lit alley, blades folded out of his forearms.",
+  "people": "character"
+ },
+ {
+  "slug": "v3-front-w-skitter-mannequin",
+  "volume": 3,
+  "side": "front",
+  "title": "Skitter gegen Mannequin",
+  "motif": "Skitter, a tall, thin teenage supervillain in a full-body black and dark grey spider-silk costume with mottled dark chitin armour panels on chest, shoulders and joints, a full face mask with dull yellow lenses and mandible-like jaw plates, long curly black hair falling out behind the mask, stands in a dark factory hall, strands of spider silk stretched everywhere, tangled in them a tall faceless figure of white ceramic segments and chains.",
+  "people": "character"
+ },
+ {
+  "slug": "v3-front-w-shatterbird",
+  "volume": 3,
+  "side": "front",
+  "title": "Shatterbird",
+  "motif": "Shatterbird, a brown-skinned woman in a long flowing dress and helmet made entirely of overlapping coloured glass shards, hovers above a dark city while thousands of glass splinters rise around her.",
+  "people": "character"
+ },
+ {
+  "slug": "v3-front-w-jack-slash",
+  "volume": 3,
+  "side": "front",
+  "title": "Jack Slash",
+  "motif": "Jack Slash, a lean handsome man with a neatly trimmed beard, open dark shirt and belt of knives, leans against a wall in a foggy green street turning a straight razor in his hand, eight dim silhouettes behind him.",
+  "people": "character"
+ },
+ {
+  "slug": "v3-back-w-the-nine",
+  "volume": 3,
+  "side": "back",
+  "title": "Die Nine",
+  "motif": "Nine very different dark silhouettes stand in a row on an empty foggy street under a sickly green sky, one very tall and jointed like a doll, one huge and hunched, one small as a child.",
+  "people": "character"
+ },
+ {
+  "slug": "v4-front-w-atlas",
+  "volume": 4,
+  "side": "front",
+  "title": "Skitter auf Atlas",
+  "motif": "Skitter, a tall, thin teenage supervillain in a full-body black and dark grey spider-silk costume with mottled dark chitin armour panels on chest, shoulders and joints, a full face mask with dull yellow lenses and mandible-like jaw plates, long curly black hair falling out behind the mask, rides on Atlas, a giant black beetle larger than a man with a ragged shell, one curved horn and two scythe-like mantis forelimbs, flying through heavy clouds above a broken city, a swarm trailing behind them.",
+  "people": "character"
+ },
+ {
+  "slug": "v4-front-w-simurgh",
+  "volume": 4,
+  "side": "front",
+  "title": "Simurgh",
+  "motif": "the Simurgh, a fifteen-foot pale doll-faced figure wrapped completely in countless asymmetrical white feathered wings, long platinum hair, hovers silently over a snow-covered city in winter, broken buildings and debris floating around her.",
+  "people": "character"
+ },
+ {
+  "slug": "v4-front-w-skitter-territory",
+  "volume": 4,
+  "side": "front",
+  "title": "Skitters Viertel",
+  "motif": "Skitter, a tall, thin teenage supervillain in a full-body black and dark grey spider-silk costume with mottled dark chitin armour panels on chest, shoulders and joints, a full face mask with dull yellow lenses and mandible-like jaw plates, long curly black hair falling out behind the mask, sits on a plain high-backed chair in a dim warehouse lined with terrariums, butterflies and beetles on the armrests, Atlas, a giant black beetle larger than a man with a ragged shell, one curved horn and two scythe-like mantis forelimbs, behind her in the dark.",
+  "people": "character"
+ },
+ {
+  "slug": "v4-front-w-travelers",
+  "volume": 4,
+  "side": "front",
+  "title": "Die Travelers",
+  "motif": "A group of five ordinary young people in winter coats with rucksacks stands in a snowy ruined street and looks up at a pale winged shape in the clouds.",
+  "people": "character"
+ },
+ {
+  "slug": "v4-back-w-simurgh-city",
+  "volume": 4,
+  "side": "back",
+  "title": "Simurgh über der Stadt",
+  "motif": "Wide view over a snowy city at dusk, the Simurgh, a fifteen-foot pale doll-faced figure wrapped completely in countless asymmetrical white feathered wings, long platinum hair, tiny and bright high above the skyline.",
+  "people": "character"
+ },
+ {
+  "slug": "v5-front-w-echidna",
+  "volume": 5,
+  "side": "front",
+  "title": "Echidna",
+  "motif": "A colossal monster of dark flesh with many mismatched legs, claws and three giant mutated dog-like heads climbs over ruined houses in a thunderstorm; a tiny human silhouette rises from its back.",
+  "people": "character"
+ },
+ {
+  "slug": "v5-front-w-skitter-echidna",
+  "volume": 5,
+  "side": "front",
+  "title": "Skitter und das Monster",
+  "motif": "Skitter, a tall, thin teenage supervillain in a full-body black and dark grey spider-silk costume with mottled dark chitin armour panels on chest, shoulders and joints, a full face mask with dull yellow lenses and mandible-like jaw plates, long curly black hair falling out behind the mask, stands small on rubble and seen from behind, before her the gigantic shadow of a many-legged, many-headed beast in lightning.",
+  "people": "character"
+ },
+ {
+  "slug": "v5-front-w-skitter-cape",
+  "volume": 5,
+  "side": "front",
+  "title": "Skitter im Sturm",
+  "motif": "Skitter, a tall, thin teenage supervillain in a full-body black and dark grey spider-silk costume with mottled dark chitin armour panels on chest, shoulders and joints, a full face mask with dull yellow lenses and mandible-like jaw plates, long curly black hair falling out behind the mask, stands on a broken tower in a storm, a ragged dark cape and a dense swarm blowing around her, seen from below.",
+  "people": "character"
+ },
+ {
+  "slug": "v5-front-w-grue",
+  "volume": 5,
+  "side": "front",
+  "title": "Grue",
+  "motif": "Grue, a tall broad man in black motorcycle leathers with a skull-shaped visor helmet, thick black smoke-like darkness pouring off him, stands in a ruined street, the darkness filling half the picture like ink in water.",
+  "people": "character"
+ },
+ {
+  "slug": "v5-back-w-echidna-ruins",
+  "volume": 5,
+  "side": "back",
+  "title": "Im Trümmerfeld",
+  "motif": "Wide rubble field in a thunderstorm, the giant silhouette of a many-legged beast with several heads, small costumed silhouettes in a line facing it.",
+  "people": "character"
+ },
+ {
+  "slug": "v6-front-w-unmasked",
+  "volume": 6,
+  "side": "front",
+  "title": "Ohne Maske",
+  "motif": "Taylor, a tall, thin teenage girl with long curly black hair, glasses and a wide mouth, in a plain loose dark hoodie and jeans, sits at a bare metal table in a grey interrogation room with her hands cuffed in front of her, a single bee on the table, a black mask with yellow lenses lying beside it.",
+  "people": "character"
+ },
+ {
+  "slug": "v6-front-w-weaver",
+  "volume": 6,
+  "side": "front",
+  "title": "Weaver",
+  "motif": "Weaver, a tall, thin young woman in a full-body pale grey and white silk costume with electric-blue accents and light armour panels, a full face mask with blue lenses, long curly black hair, stands in a concrete prison yard with her arms at her sides, white butterflies around her.",
+  "people": "character"
+ },
+ {
+  "slug": "v6-front-w-behemoth",
+  "volume": 6,
+  "side": "front",
+  "title": "Behemoth",
+  "motif": "Behemoth, a forty-five-foot hulking horned giant of dark rock-like hide with obsidian claws and one single glowing red eye, wades through smoke and lightning over a burning city, small flying silhouettes around him.",
+  "people": "character"
+ },
+ {
+  "slug": "v6-front-w-mask-choice",
+  "volume": 6,
+  "side": "front",
+  "title": "Zwei Masken",
+  "motif": "Taylor, a tall, thin teenage girl with long curly black hair, glasses and a wide mouth, in a plain loose dark hoodie and jeans, stands between two masks hanging on a wall, one black with yellow lenses, one pale grey with blue lenses, cold light from a barred window.",
+  "people": "character"
+ },
+ {
+  "slug": "v6-back-w-behemoth-city",
+  "volume": 6,
+  "side": "back",
+  "title": "Behemoth über der Stadt",
+  "motif": "Wide view of a city in smoke, Behemoth, a forty-five-foot hulking horned giant of dark rock-like hide with obsidian claws and one single glowing red eye, as a huge dark shape between lightning bolts.",
+  "people": "character"
+ },
+ {
+  "slug": "v7-front-w-scion",
+  "volume": 7,
+  "side": "front",
+  "title": "Scion",
+  "motif": "Scion, a man with golden skin, short golden beard and long golden hair in a plain stained white bodysuit and cape, expressionless, hovers motionless above a grey sea in the evening, a thin golden glow behind him, ash drifting.",
+  "people": "character"
+ },
+ {
+  "slug": "v7-front-w-weaver-flight",
+  "volume": 7,
+  "side": "front",
+  "title": "Weaver im Flug",
+  "motif": "Weaver, a tall, thin young woman in a full-body pale grey and white silk costume with electric-blue accents and light armour panels, a full face mask with blue lenses, long curly black hair, flies with a slim mechanical wing pack above a dead city, a trail of insects behind her.",
+  "people": "character"
+ },
+ {
+  "slug": "v7-front-w-golden-morning",
+  "volume": 7,
+  "side": "front",
+  "title": "Goldener Morgen",
+  "motif": "Scion, a man with golden skin, short golden beard and long golden hair in a plain stained white bodysuit and cape, expressionless, small and bright high in the sky, sends a beam of golden light down on a coastline, the land breaking open.",
+  "people": "character"
+ },
+ {
+  "slug": "v7-front-w-weaver-jack",
+  "volume": 7,
+  "side": "front",
+  "title": "Weaver vor den Klonen",
+  "motif": "Weaver, a tall, thin young woman in a full-body pale grey and white silk costume with electric-blue accents and light armour panels, a full face mask with blue lenses, long curly black hair, stands in the fog on an empty road with her back to us; dozens of dark silhouettes with blades wait ahead of her.",
+  "people": "character"
+ },
+ {
+  "slug": "v7-back-w-scion-sea",
+  "volume": 7,
+  "side": "back",
+  "title": "Scion über dem Meer",
+  "motif": "Wide calm grey ocean, Scion, a man with golden skin, short golden beard and long golden hair in a plain stained white bodysuit and cape, expressionless, tiny above the horizon.",
+  "people": "character"
+ },
+ {
+  "slug": "v8-front-w-khepri",
+  "volume": 8,
+  "side": "front",
+  "title": "Khepri",
+  "motif": "Weaver, a tall, thin young woman in a full-body pale grey and white silk costume with electric-blue accents and light armour panels, a full face mask with blue lenses, long curly black hair, her costume torn and the right sleeve pinned empty at the shoulder, stands with lowered head while hundreds of tiny glowing doorways open in the dark sky around her.",
+  "people": "character"
+ },
+ {
+  "slug": "v8-front-w-doors",
+  "volume": 8,
+  "side": "front",
+  "title": "Die Türen",
+  "motif": "Thousands of small rectangular glowing doorways float in a dark stormy sky, costumed silhouettes step out of them; far below stands one lone thin figure with long curly black hair.",
+  "people": "character"
+ },
+ {
+  "slug": "v8-front-w-taylor-after",
+  "volume": 8,
+  "side": "front",
+  "title": "Danach",
+  "motif": "Taylor, a tall, thin young woman with long curly black hair and glasses, in a plain coat whose right sleeve hangs empty, stands at a quiet street corner at first light and looks at a single moth on her left hand.",
+  "people": "character"
+ },
+ {
+  "slug": "v8-front-w-last-stand",
+  "volume": 8,
+  "side": "front",
+  "title": "Letztes Gefecht",
+  "motif": "A long line of hundreds of costumed silhouettes on a ridge at dawn faces Scion, a man with golden skin, short golden beard and long golden hair in a plain stained white bodysuit and cape, expressionless, who hovers far away in a golden glow.",
+  "people": "character"
+ },
+ {
+  "slug": "v8-back-w-empty-mask",
+  "volume": 8,
+  "side": "back",
+  "title": "Die leere Maske",
+  "motif": "A cracked pale grey mask with blue lenses lies in the grass at dawn, a freshly moulted pale cicada sitting on it, ruins in the mist.",
+  "people": "character"
+ }
+]

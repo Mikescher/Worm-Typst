@@ -1,5 +1,365 @@
 [
  {
+  "file": "front/v1-w-skitter-rooftop.jpg",
+  "volume": 1,
+  "side": "front",
+  "title": "Skitter auf dem Dach",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v1-w-taylor-swarm.jpg",
+  "volume": 1,
+  "side": "front",
+  "title": "Taylor und der Schwarm",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v1-w-lung.jpg",
+  "volume": 1,
+  "side": "front",
+  "title": "Lung",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v1-w-undersiders-dogs.jpg",
+  "volume": 1,
+  "side": "front",
+  "title": "Die Undersiders",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "back/v1-w-dogs-street.jpg",
+  "volume": 1,
+  "side": "back",
+  "title": "Hunde in der Gasse",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v2-w-leviathan.jpg",
+  "volume": 2,
+  "side": "front",
+  "title": "Leviathan",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v2-w-skitter-flood.jpg",
+  "volume": 2,
+  "side": "front",
+  "title": "Skitter in der Flut",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v2-w-armsmaster.jpg",
+  "volume": 2,
+  "side": "front",
+  "title": "Armsmaster",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v2-w-dinah.jpg",
+  "volume": 2,
+  "side": "front",
+  "title": "Dinah",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "back/v2-w-leviathan-wave.jpg",
+  "volume": 2,
+  "side": "back",
+  "title": "Leviathan vor der Küste",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v3-w-mannequin.jpg",
+  "volume": 3,
+  "side": "front",
+  "title": "Mannequin",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v3-w-skitter-mannequin.jpg",
+  "volume": 3,
+  "side": "front",
+  "title": "Skitter gegen Mannequin",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v3-w-shatterbird.jpg",
+  "volume": 3,
+  "side": "front",
+  "title": "Shatterbird",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v3-w-jack-slash.jpg",
+  "volume": 3,
+  "side": "front",
+  "title": "Jack Slash",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "back/v3-w-the-nine.jpg",
+  "volume": 3,
+  "side": "back",
+  "title": "Die Nine",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v4-w-atlas.jpg",
+  "volume": 4,
+  "side": "front",
+  "title": "Skitter auf Atlas",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v4-w-simurgh.jpg",
+  "volume": 4,
+  "side": "front",
+  "title": "Simurgh",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v4-w-skitter-territory.jpg",
+  "volume": 4,
+  "side": "front",
+  "title": "Skitters Viertel",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v4-w-travelers.jpg",
+  "volume": 4,
+  "side": "front",
+  "title": "Die Travelers",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "back/v4-w-simurgh-city.jpg",
+  "volume": 4,
+  "side": "back",
+  "title": "Simurgh über der Stadt",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v5-w-echidna.jpg",
+  "volume": 5,
+  "side": "front",
+  "title": "Echidna",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v5-w-skitter-echidna.jpg",
+  "volume": 5,
+  "side": "front",
+  "title": "Skitter und das Monster",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v5-w-skitter-cape.jpg",
+  "volume": 5,
+  "side": "front",
+  "title": "Skitter im Sturm",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v5-w-grue.jpg",
+  "volume": 5,
+  "side": "front",
+  "title": "Grue",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "back/v5-w-echidna-ruins.jpg",
+  "volume": 5,
+  "side": "back",
+  "title": "Im Trümmerfeld",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v6-w-unmasked.jpg",
+  "volume": 6,
+  "side": "front",
+  "title": "Ohne Maske",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v6-w-weaver.jpg",
+  "volume": 6,
+  "side": "front",
+  "title": "Weaver",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v6-w-behemoth.jpg",
+  "volume": 6,
+  "side": "front",
+  "title": "Behemoth",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v6-w-mask-choice.jpg",
+  "volume": 6,
+  "side": "front",
+  "title": "Zwei Masken",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "back/v6-w-behemoth-city.jpg",
+  "volume": 6,
+  "side": "back",
+  "title": "Behemoth über der Stadt",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v7-w-scion.jpg",
+  "volume": 7,
+  "side": "front",
+  "title": "Scion",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v7-w-weaver-flight.jpg",
+  "volume": 7,
+  "side": "front",
+  "title": "Weaver im Flug",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v7-w-golden-morning.jpg",
+  "volume": 7,
+  "side": "front",
+  "title": "Goldener Morgen",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v7-w-weaver-jack.jpg",
+  "volume": 7,
+  "side": "front",
+  "title": "Weaver vor den Klonen",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "back/v7-w-scion-sea.jpg",
+  "volume": 7,
+  "side": "back",
+  "title": "Scion über dem Meer",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v8-w-khepri.jpg",
+  "volume": 8,
+  "side": "front",
+  "title": "Khepri",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v8-w-doors.jpg",
+  "volume": 8,
+  "side": "front",
+  "title": "Die Türen",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v8-w-taylor-after.jpg",
+  "volume": 8,
+  "side": "front",
+  "title": "Danach",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "front/v8-w-last-stand.jpg",
+  "volume": 8,
+  "side": "front",
+  "title": "Letztes Gefecht",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
+  "file": "back/v8-w-empty-mask.jpg",
+  "volume": 8,
+  "side": "back",
+  "title": "Die leere Maske",
+  "motif": "Mit Figuren aus Worm",
+  "model": "gpt-image-2.6-sunburst",
+  "pick": false
+ },
+ {
   "file": "front/v1-moth-street.jpg",
   "volume": 1,
   "side": "front",
@@ -724,7 +1084,7 @@
   "volume": 1,
   "side": "front",
   "title": "Leuchtturmwärter",
-  "motif": "Mit eigener, frei erfundener Figur",
+  "motif": "Mit frei erfundener Figur",
   "model": "gpt-image-2.6-sunburst",
   "pick": false
  },
@@ -733,7 +1093,7 @@
   "volume": 1,
   "side": "front",
   "title": "Letzte Straßenbahn",
-  "motif": "Mit eigener, frei erfundener Figur",
+  "motif": "Mit frei erfundener Figur",
   "model": "gpt-image-2.6-sunburst",
   "pick": false
  },
@@ -742,7 +1102,7 @@
   "volume": 2,
   "side": "front",
   "title": "Fährfrau",
-  "motif": "Mit eigener, frei erfundener Figur",
+  "motif": "Mit frei erfundener Figur",
   "model": "gpt-image-2.6-sunburst",
   "pick": false
  },
@@ -751,7 +1111,7 @@
   "volume": 2,
   "side": "front",
   "title": "Bergungstaucher",
-  "motif": "Mit eigener, frei erfundener Figur",
+  "motif": "Mit frei erfundener Figur",
   "model": "gpt-image-2.6-sunburst",
   "pick": false
  },
@@ -760,7 +1120,7 @@
   "volume": 3,
   "side": "front",
   "title": "Nachtschwester",
-  "motif": "Mit eigener, frei erfundener Figur",
+  "motif": "Mit frei erfundener Figur",
   "model": "gpt-image-2.6-sunburst",
   "pick": false
  },
@@ -769,7 +1129,7 @@
   "volume": 3,
   "side": "front",
   "title": "Glaser",
-  "motif": "Mit eigener, frei erfundener Figur",
+  "motif": "Mit frei erfundener Figur",
   "model": "gpt-image-2.6-sunburst",
   "pick": false
  },
@@ -778,7 +1138,7 @@
   "volume": 4,
   "side": "front",
   "title": "Reisender",
-  "motif": "Mit eigener, frei erfundener Figur",
+  "motif": "Mit frei erfundener Figur",
   "model": "gpt-image-2.6-sunburst",
   "pick": false
  },
@@ -787,7 +1147,7 @@
   "volume": 4,
   "side": "front",
   "title": "Stellwerkerin",
-  "motif": "Mit eigener, frei erfundener Figur",
+  "motif": "Mit frei erfundener Figur",
   "model": "gpt-image-2.6-sunburst",
   "pick": false
  },
@@ -796,7 +1156,7 @@
   "volume": 5,
   "side": "front",
   "title": "Steinmetz",
-  "motif": "Mit eigener, frei erfundener Figur",
+  "motif": "Mit frei erfundener Figur",
   "model": "gpt-image-2.6-sunburst",
   "pick": false
  },
@@ -805,7 +1165,7 @@
   "volume": 5,
   "side": "front",
   "title": "Im Sturm",
-  "motif": "Mit eigener, frei erfundener Figur",
+  "motif": "Mit frei erfundener Figur",
   "model": "gpt-image-2.6-sunburst",
   "pick": false
  },
@@ -814,7 +1174,7 @@
   "volume": 6,
   "side": "front",
   "title": "Imkerin",
-  "motif": "Mit eigener, frei erfundener Figur",
+  "motif": "Mit frei erfundener Figur",
   "model": "gpt-image-2.6-sunburst",
   "pick": false
  },
@@ -823,7 +1183,7 @@
   "volume": 6,
   "side": "front",
   "title": "Hausmeister",
-  "motif": "Mit eigener, frei erfundener Figur",
+  "motif": "Mit frei erfundener Figur",
   "model": "gpt-image-2.6-sunburst",
   "pick": false
  },
@@ -832,7 +1192,7 @@
   "volume": 7,
   "side": "front",
   "title": "Straßenfeger",
-  "motif": "Mit eigener, frei erfundener Figur",
+  "motif": "Mit frei erfundener Figur",
   "model": "gpt-image-2.6-sunburst",
   "pick": false
  },
@@ -841,7 +1201,7 @@
   "volume": 7,
   "side": "front",
   "title": "Eisfischer",
-  "motif": "Mit eigener, frei erfundener Figur",
+  "motif": "Mit frei erfundener Figur",
   "model": "gpt-image-2.6-sunburst",
   "pick": false
  },
@@ -850,7 +1210,7 @@
   "volume": 8,
   "side": "front",
   "title": "Gärtnerin",
-  "motif": "Mit eigener, frei erfundener Figur",
+  "motif": "Mit frei erfundener Figur",
   "model": "gpt-image-2.6-sunburst",
   "pick": false
  },
@@ -859,7 +1219,7 @@
   "volume": 8,
   "side": "front",
   "title": "Am Morgen",
-  "motif": "Mit eigener, frei erfundener Figur",
+  "motif": "Mit frei erfundener Figur",
   "model": "gpt-image-2.6-sunburst",
   "pick": false
  },

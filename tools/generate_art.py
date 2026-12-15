@@ -4,8 +4,8 @@
   tools/generate_art.py motifs.json OUTDIR [SLUG...]
 
 motifs.json: list of {"slug", "side": "front"|"back", "motif",
-"people": optional bool}. Finished files
-are skipped, so a rerun only buys what is missing. The key comes from
+"people": optional, a key of PEOPLE}. Finished
+files are skipped, so a rerun only buys what is missing. The key comes from
 OPENAI_API_KEY or the git-ignored out/openai.key.
 """
 
@@ -34,6 +34,7 @@ STYLE = (
 PEOPLE = {
     False: "No people.",
     True: "The person is an original, ordinary adult in plain everyday or work clothes: no mask, no costume, no powers.",
+    "character": "Every figure is fully clothed or armoured and looks exactly as described, serious and not glamorous.",
 }
 LAYOUT = {
     "front": "Portrait. The main subject sits in the upper two thirds; the bottom quarter is calm, pale mist.",
