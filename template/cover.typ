@@ -117,27 +117,36 @@
       width: char-w + mm(pano.character-extra-width),
     ))
   }
-  // big title across the first spines
-  let t-from = spine-offset(pano.title-from) + mm(pano.title-inset)
-  let t-to = spine-offset(pano.title-to + 1) - mm(pano.title-inset)
-  let t-w = t-to - t-from
+  // Title and byline are sized so that the spine edges hit chosen glyph
+  // positions: an edge through the middle of a title letter, and an edge in
+  // the gap between two byline letters.
   context {
-    let probe = measure(text(font: pano.title-font, weight: pano.title-weight, size: 100pt, upper(cfg.book.title)))
-    let size = 100pt * (t-w / probe.width)
-    place(top + left, dx: t-from, dy: mm(pano.title-y), block(width: t-w)[
-      #set par(leading: 0pt, spacing: 0pt)
-      #text(font: pano.title-font, weight: pano.title-weight, size: size, fill: rgb(pano.title-color), top-edge: "cap-height", bottom-edge: "baseline", upper(cfg.book.title))
-      #v(mm(pano.byline-gap))
-      #align(right, text(
-        font: pano.title-font,
-        weight: pano.title-weight,
-        size: size * pano.byline-scale,
-        fill: rgb(pano.title-color),
-        top-edge: "cap-height",
-        bottom-edge: "baseline",
-        upper("By " + cfg.book.author-short),
-      ))
-    ])
+    let lettering(size, body) = text(
+      font: pano.title-font,
+      weight: pano.title-weight,
+      size: size,
+      fill: rgb(pano.title-color),
+      top-edge: "cap-height",
+      bottom-edge: "baseline",
+      upper(body),
+    )
+    let width(body) = measure(lettering(100pt, body)).width
+    let clusters = cfg.book.title.clusters()
+    let n = pano.title-split-letter
+
+    let title-x = spine-offset(pano.title-from) + mm(pano.title-inset)
+    let to-middle = (width(clusters.slice(0, n - 1).join()) + width(clusters.slice(0, n).join())) / 2
+    let title-size = 100pt * ((spine-offset(pano.title-split-before) - title-x) / to-middle)
+    let title = lettering(title-size, cfg.book.title)
+    place(top + left, dx: title-x, dy: mm(pano.title-y), title)
+
+    let name = cfg.book.author-short
+    let name-x = spine-offset(pano.byline-from) + mm(pano.byline-inset)
+    let to-gap = width(name.clusters().slice(0, pano.byline-split-after).join())
+    let name-size = 100pt * ((spine-offset(pano.byline-from + 1) - name-x) / to-gap)
+    let by-width = measure(lettering(name-size, "By ")).width
+    let byline-y = mm(pano.title-y) + measure(title).height + mm(pano.byline-gap)
+    place(top + left, dx: name-x - by-width, dy: byline-y, lettering(name-size, "By " + name))
   }
   // volume numbers, centred on each spine
   for v in cfg.volume {
