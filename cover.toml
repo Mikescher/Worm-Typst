@@ -7,7 +7,7 @@ paper-color = "#f4f4f4"
 
 [panorama]
 # elements spanning all spines (see template/cover.typ)
-overlap = 3.0               # how far the spine art reaches past the hinges
+overlap = 6.0               # how far the spine art reaches onto the boards
 skyline = ""
 skyline-height = 26.0
 character = ""              # character art on the last spines

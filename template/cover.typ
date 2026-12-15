@@ -30,20 +30,18 @@
 // ---------------------------------------------------------------- geometry
 #let bleed = mm(printer.bleed)
 #let wrap = mm(printer.at("wrap", default: 0.0))
-#let hinge = mm(printer.at("hinge", default: 0.0))
-#let trim-w = mm(printer.trim-width)
-#let trim-h = mm(printer.trim-height)
+#let groove = mm(printer.at("hinge-groove", default: 0.0))
+// front and back panels are the boards, which overhang the text block
+#let panel-w = mm(printer.trim-width + printer.at("board-extra-width", default: 0.0))
+#let panel-h = mm(printer.trim-height + printer.at("board-extra-height", default: 0.0))
 #let edge = bleed + wrap
 #let spine = spine-w(vol-no)
 
-#let total-w = 2 * (edge + trim-w + hinge) + spine
-#let total-h = trim-h + 2 * edge
+#let total-w = 2 * (edge + panel-w) + spine
+#let total-h = panel-h + 2 * edge
 #let back-x = edge
-#let spine-x = edge + trim-w + hinge
-#let front-x = spine-x + spine + hinge
-// visible spine panel including the hinge grooves
-#let spine-panel-x = spine-x - hinge
-#let spine-panel-w = spine + 2 * hinge
+#let spine-x = edge + panel-w
+#let front-x = spine-x + spine
 
 #let show-guides = sys.inputs.at("guides", default: "false") == "true"
 
@@ -90,7 +88,7 @@
 // (x = 0 is the left edge of volume 1's spine, y = 0 the top trim edge).
 #let panorama() = {
   let pano = design.panorama
-  let h = trim-h
+  let h = panel-h
   // skyline along the bottom of all spines
   if pano.skyline != "" {
     place(bottom + left, dy: edge, image("/" + pano.skyline, width: panorama-width, height: mm(pano.skyline-height) + edge, fit: "cover"))
@@ -137,12 +135,12 @@
 
 #let spine-slice() = {
   let overlap = mm(design.panorama.overlap)
-  let x0 = spine-panel-x - overlap
-  let w = spine-panel-w + 2 * overlap
+  let x0 = spine-x - overlap
+  let w = spine + 2 * overlap
   place(top + left, dx: x0, dy: 0pt, box(width: w, height: total-h, clip: true, {
-    place(top + left, dx: -(spine-offset(vol-no) - hinge - overlap), dy: edge, box(
+    place(top + left, dx: -(spine-offset(vol-no) - overlap), dy: edge, box(
       width: panorama-width,
-      height: trim-h,
+      height: panel-h,
       panorama(),
     ))
   }))
@@ -152,19 +150,19 @@
 #let front() = {
   let f = design.front
   let x = front-x + mm(f.art-inset-x)
-  let w = trim-w - mm(f.art-inset-x) - mm(f.art-inset-x)
+  let w = panel-w - mm(f.art-inset-x) - mm(f.art-inset-x)
   let y = edge + mm(f.art-inset-top)
-  let h = trim-h - mm(f.art-inset-top) - mm(f.art-inset-bottom)
+  let h = panel-h - mm(f.art-inset-top) - mm(f.art-inset-bottom)
   place(top + left, dx: x, dy: y, box(width: w, height: h, clip: true, {
     art(vol.front-art, width: w, height: h, label: "front " + str(vol-no))
     place(bottom, fade(h * f.fade))
   }))
   context {
     let title = upper(vol.title)
-    let max-w = trim-w * f.title-max-width
+    let max-w = panel-w * f.title-max-width
     let probe = measure(text(font: f.title-font, size: mm(f.title-size), title))
     let size = if probe.width > max-w { mm(f.title-size) * (max-w / probe.width) } else { mm(f.title-size) }
-    place(top + left, dx: front-x, dy: edge + trim-h - mm(f.title-bottom), box(width: trim-w, align(
+    place(top + left, dx: front-x, dy: edge + panel-h - mm(f.title-bottom), box(width: panel-w, align(
       center,
       text(font: f.title-font, size: size, fill: rgb(f.title-color), title),
     )))
@@ -175,7 +173,7 @@
 #let back() = {
   let b = design.back
   let x = back-x + mm(b.art-inset-x)
-  let w = trim-w - 2 * mm(b.art-inset-x)
+  let w = panel-w - 2 * mm(b.art-inset-x)
   let art-h = mm(b.art-height)
   place(top + left, dx: x, dy: edge + mm(b.art-inset-top), box(width: w, height: art-h, clip: true, art(
     vol.back-art,
@@ -186,7 +184,7 @@
   let first = vol.arcs.at(0)
   let last = vol.arcs.at(1)
   place(top + left, dx: back-x + mm(b.text-inset-x), dy: edge + mm(b.art-inset-top) + art-h + mm(b.symbol-gap), box(
-    width: trim-w - 2 * mm(b.text-inset-x),
+    width: panel-w - 2 * mm(b.text-inset-x),
   )[
     #set align(center)
     #set par(justify: false, leading: 0.55em)
@@ -209,7 +207,9 @@
   let s = 0.3pt + red
   let v-line(x) = place(top + left, dx: x, line(start: (0pt, 0pt), end: (0pt, total-h), stroke: s))
   let h-line(y) = place(top + left, dy: y, line(start: (0pt, 0pt), end: (total-w, 0pt), stroke: s))
-  for x in (edge, spine-x - hinge, spine-x, spine-x + spine, front-x, total-w - edge) { v-line(x) }
+  for x in (edge, spine-x, front-x, total-w - edge) { v-line(x) }
+  let s3 = (paint: green, thickness: 0.3pt, dash: "dashed")
+  for x in (spine-x - groove, front-x + groove) { place(top + left, dx: x, line(start: (0pt, 0pt), end: (0pt, total-h), stroke: s3)) }
   for y in (edge, total-h - edge) { h-line(y) }
   let s2 = 0.3pt + blue
   for x in (bleed, total-w - bleed) { place(top + left, dx: x, line(start: (0pt, 0pt), end: (0pt, total-h), stroke: s2)) }

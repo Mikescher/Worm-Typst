@@ -1,22 +1,100 @@
-# Print-on-demand profiles. Lengths in mm.
+# Print-on-demand profiles. Lengths in mm. Sources: docs/printing-research.md
+#
+# Cover document, left to right:
+#   edge | back board | spine | front board | edge      with edge = wrap + bleed
+# board = trim + board-extra (hardcover boards overhang the text block).
+# The visible design of front and back is laid out on the board.
+#
 # spine width = pages * spine-per-page + spine-extra, unless spine-table is given
-# (rows of [max-pages, width]; first row whose max-pages >= page count wins).
-# Values marked "unverified" still need checking against the printer's own
-# cover calculator before ordering.
+# (rows of [max-pages, width]; the first row with max-pages >= page count wins).
+# Page counts are padded with blank pages to a multiple of page-multiple first.
 
 ["lulu-casewrap-us-trade"]
 name = "Lulu Hardcover Casewrap, US Trade 6×9 in"
 trim-width = 152.4
 trim-height = 228.6
-bleed = 3.175
-# board wrap around the cover edges (unverified)
-wrap = 19.05
-# area left and right of the spine that folds into the hinge (unverified)
-hinge = 0.0
-spine-per-page = 0.0572  # unverified
-spine-extra = 6.35      # unverified
-inside-margin = 22.0
-outside-margin = 14.0
+board-extra-width = 6.35   # 0.25 in
+board-extra-height = 12.7  # 0.5 in
+wrap = 15.875              # 0.625 in turn-in, includes the bleed
+bleed = 0.0
+hinge-groove = 6.35        # fold in the board, 0.25 in outside each spine edge
+page-multiple = 2
+max-pages = 800
+cover-format = "pdf"
+inside-margin = 27.0
+outside-margin = 15.0
 top-margin = 17.0
 bottom-margin = 20.0
+spine-table = [
+  [84, 6.35], [140, 12.7], [168, 15.875], [194, 17.4625], [222, 19.05],
+  [250, 20.6375], [278, 22.225], [306, 23.8125], [334, 25.4], [360, 26.9875],
+  [388, 28.575], [416, 30.1625], [444, 31.75], [472, 33.3375], [500, 34.925],
+  [528, 36.5125], [556, 38.1], [582, 39.6875], [610, 41.275], [638, 42.8625],
+  [666, 44.45], [694, 46.0375], [722, 47.625], [750, 49.2125], [778, 50.8],
+  [799, 52.3875], [800, 53.975],
+]
+
+["lulu-casewrap-a5"]
+name = "Lulu Hardcover Casewrap, A5"
+trim-width = 148.0
+trim-height = 210.0
+board-extra-width = 6.35
+board-extra-height = 12.7
+wrap = 15.875
+bleed = 0.0
+hinge-groove = 6.35
+page-multiple = 2
 max-pages = 800
+cover-format = "pdf"
+inside-margin = 26.0
+outside-margin = 14.0
+top-margin = 16.0
+bottom-margin = 19.0
+spine-table = [
+  [84, 6.35], [140, 12.7], [168, 15.875], [194, 17.4625], [222, 19.05],
+  [250, 20.6375], [278, 22.225], [306, 23.8125], [334, 25.4], [360, 26.9875],
+  [388, 28.575], [416, 30.1625], [444, 31.75], [472, 33.3375], [500, 34.925],
+  [528, 36.5125], [556, 38.1], [582, 39.6875], [610, 41.275], [638, 42.8625],
+  [666, 44.45], [694, 46.0375], [722, 47.625], [750, 49.2125], [778, 50.8],
+  [799, 52.3875], [800, 53.975],
+]
+
+# epubli wants the cover as a JPG (>= 300 dpi) and prints a ~36x13 mm
+# production barcode on the back.
+["epubli-hardcover-a5"]
+name = "epubli Hardcover, DIN A5, cream paper"
+trim-width = 148.0
+trim-height = 210.0
+board-extra-width = 9.0
+board-extra-height = 18.0
+wrap = 11.0
+bleed = 0.0
+hinge-groove = 8.0         # not documented by epubli
+page-multiple = 4
+max-pages = 980
+cover-format = "png"
+inside-margin = 26.0
+outside-margin = 14.0
+top-margin = 16.0
+bottom-margin = 19.0
+spine-per-page = 0.0585
+spine-extra = 4.0
+
+["epubli-hardcover-sachbuch"]
+name = "epubli Hardcover, 13.5×20.5 cm, cream paper"
+trim-width = 135.0
+trim-height = 205.0
+board-extra-width = 9.0
+board-extra-height = 18.0
+wrap = 11.0
+bleed = 0.0
+hinge-groove = 8.0
+page-multiple = 4
+max-pages = 980
+cover-format = "png"
+inside-margin = 24.0
+outside-margin = 13.0
+top-margin = 15.0
+bottom-margin = 18.0
+spine-per-page = 0.0585
+spine-extra = 4.0

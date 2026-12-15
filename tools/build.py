@@ -27,8 +27,8 @@ def load_cfg():
     return cfg, printers[cfg["layout"]["printer"]]
 
 
-def typst(entry, output, inputs):
-    cmd = ["typst", "compile", "--root", str(ROOT), "--font-path", str(ROOT / "fonts"), "--ignore-system-fonts"]
+def typst(entry, output, inputs, extra=()):
+    cmd = ["typst", "compile", "--root", str(ROOT), "--font-path", str(ROOT / "fonts"), "--ignore-system-fonts", *extra]
     for k, v in inputs.items():
         cmd += ["--input", f"{k}={v}"]
     cmd += [str(ROOT / entry), str(output)]
@@ -82,10 +82,16 @@ def build_cover(cfg, printer, vol, all_pages):
     # the spine panorama needs every volume's spine width, not just this one
     widths = {v: spine_width(printer, p) for v, p in all_pages.items()}
     print(f"cover {vol} (spine {widths[vol]:.2f} mm) ...", flush=True)
-    typst(
-        "template/cover.typ",
-        OUT / f"worm-{vol}-cover.pdf",
-        {"volume": vol, "spines": json.dumps({str(k): round(w, 3) for k, w in widths.items()})},
+    inputs = {"volume": vol, "spines": json.dumps({str(k): round(w, 3) for k, w in widths.items()})}
+    if printer.get("cover-format", "pdf") == "pdf":
+        typst("template/cover.typ", OUT / f"worm-{vol}-cover.pdf", inputs)
+        return
+    # raster upload (epubli): 300 dpi JPG
+    png = OUT / f"worm-{vol}-cover.png"
+    typst("template/cover.typ", png, inputs, extra=["--ppi", "300"])
+    subprocess.run(
+        ["ffmpeg", "-loglevel", "error", "-y", "-i", str(png), "-q:v", "1", str(OUT / f"worm-{vol}-cover.jpg")],
+        check=True,
     )
 
 

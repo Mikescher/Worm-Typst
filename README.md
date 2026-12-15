@@ -1,0 +1,76 @@
+Worm (Typst)
+============
+
+A print version of [Worm](https://parahumans.wordpress.com/) by John C. "Wildbow" McCrae
+in eight hardcover volumes, typeset with [Typst](https://typst.app/). Layout and cover
+design follow [kkzinho's fan print](data/reference/kkzinho/README.md).
+
+For personal use only – not for sale or distribution.
+
+## Layout
+
+| Path                     | Content                                                          |
+|--------------------------|------------------------------------------------------------------|
+| `html/`                  | one HTML file per chapter (source of the text)                   |
+| `raw/`                   | the original EPUB/HTML/XML the chapter files were split from     |
+| `content/chapters/`      | chapter text as Typst, generated from `html/`                    |
+| `content/structure.json` | arcs and chapters, generated from `html/`                        |
+| `content/epigraphs.toml` | quote on each arc's title page                                   |
+| `book.toml`              | book metadata, layout options, volume split and cover art        |
+| `cover.toml`             | cover design parameters (fonts, sizes, positions)                |
+| `printers.toml`          | trim size, margins, bleed and spine width per print service      |
+| `template/`              | Typst templates: `interior.typ`, `cover.typ`, `markup.typ`       |
+| `tools/`                 | `html2typ.py` (converter) and `build.py`                         |
+| `fonts/`                 | fonts used (all SIL OFL)                                         |
+| `data/`                  | artwork, textures and reference material                         |
+
+## Build
+
+Needs `typst` (≥ 0.14) and Python ≥ 3.11.
+
+~~~
+tools/build.py interior        # out/worm-N-interior.pdf for all volumes
+tools/build.py cover           # out/worm-N-cover.pdf (needs all interiors for the spine widths)
+tools/build.py all 3           # interior and cover of volume 3
+tools/build.py pages           # page counts and spine widths
+~~~
+
+`tools/build.py convert` regenerates `content/` from `html/` and overwrites manual
+edits there – fix typos in `content/chapters/` only once the converter is final.
+
+To check the cover geometry, render it with guide lines:
+
+~~~
+typst compile --root . --font-path fonts --input volume=1 --input guides=true \
+  --input spines='{"1":40.5,"2":35.4,...}' template/cover.typ cover.png
+~~~
+
+## Volumes
+
+| Book | Arcs  | Title      |
+|------|-------|------------|
+| I    | 1–7   | Gestation  |
+| II   | 8–11  | Parasite   |
+| III  | 12–14 | Plague     |
+| IV   | 15–17 | Migration  |
+| V    | 18–20 | Chrysalis  |
+| VI   | 21–24 | Cell       |
+| VII  | 25–27 | Extinction |
+| VIII | 28–31 | Epilogue   |
+
+## Printing
+
+See [docs/printing-research.md](docs/printing-research.md) for the comparison of Lulu,
+epubli and others. The profile in `book.toml` (`layout.printer`) selects trim size,
+margins and cover geometry from `printers.toml`:
+
+| Profile                     | Trim         | Cover upload | Spine                       |
+|-----------------------------|--------------|--------------|-----------------------------|
+| `lulu-casewrap-us-trade`    | 6×9 in       | PDF          | 1/16 in step table          |
+| `lulu-casewrap-a5`          | A5           | PDF          | 1/16 in step table          |
+| `epubli-hardcover-a5`       | A5           | JPG, 300 dpi | 0.0585 mm/page + 4 mm       |
+| `epubli-hardcover-sachbuch` | 13.5×20.5 cm | JPG, 300 dpi | 0.0585 mm/page + 4 mm       |
+
+Lulu's cover-template service returns the exact cover size for a page count, e.g.
+`https://api.lulu.com/cover/api/v1/template/?binding_type=CW&mode=full&interior_width=6&interior_height=9&num_pages=616&pages_per_inch=444&target=print&theme=lulu2`
+– compare its MediaBox with `out/worm-N-cover.pdf` before ordering.

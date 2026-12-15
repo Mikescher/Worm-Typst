@@ -191,3 +191,12 @@
   }
   [#metadata(arc.number) <part-end>]
 }
+
+// pad to the page multiple the printer requires
+#[#metadata(none) <content-end>]
+#context {
+  let m = printer.at("page-multiple", default: 1)
+  let last = locate(<content-end>).page()
+  let missing = calc.rem(m - calc.rem(last, m), m)
+  for _ in range(missing) { page(header: none, footer: none)[] }
+}
