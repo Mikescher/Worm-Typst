@@ -41,7 +41,12 @@ title-font = "Rubik Dirt"
 title-size = 16.0          # cap, shrinks to title-max-width
 title-max-width = 0.8
 title-color = "#1e1e24"
-title-bottom = 30.0         # distance of the title's top from the bottom trim edge
+title-bottom = 35.0         # distance of the title's top from the bottom trim edge
+author-font = "Archivo"
+author-weight = 400
+author-size = 3.6
+author-tracking = 0.12
+author-bottom = 18.0        # distance of the author line's top from the bottom trim edge
 
 [back]
 art-inset-x = 9.0

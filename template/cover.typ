@@ -190,6 +190,17 @@
       center,
       text(font: f.title-font, size: size, fill: rgb(f.title-color), title),
     )))
+    place(top + left, dx: front-x, dy: edge + panel-h - mm(f.author-bottom), box(width: panel-w, align(
+      center,
+      text(
+        font: f.author-font,
+        weight: f.author-weight,
+        size: mm(f.author-size),
+        tracking: f.author-tracking * 1em,
+        fill: rgb(f.title-color),
+        upper(cfg.book.author),
+      ),
+    )))
   }
 }
 
