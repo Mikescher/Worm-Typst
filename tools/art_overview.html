@@ -50,8 +50,8 @@ figcaption,.cap{font-size:14px;color:var(--mute);margin-top:6px}
 .opt{display:flex;flex-direction:column;background:var(--bg);border-radius:6px;overflow:hidden;border:3px solid transparent;font-size:14px;line-height:1.4}
 .opt.sel{border-color:var(--acc)}
 .band>.wrap>.opts .opt,.arc .opt{background:var(--card)}
-.ph{background:var(--ph);display:grid;place-items:center;aspect-ratio:var(--r,3/4);overflow:hidden;cursor:zoom-in}
-.ph img{width:100%;height:100%;object-fit:contain}
+.ph{position:relative;background:var(--ph);aspect-ratio:var(--r,3/4);overflow:hidden;cursor:zoom-in}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
 .sym .ph,.div .ph{background:#fff}
 .sym .ph img{padding:14%}
 .div .ph img{padding:6%}
@@ -159,7 +159,7 @@ function volume(d, v) {
   const blurbs = d.blurbs.volumes[n] || [];
   return `<article class="vol" id="band-${n}"><div class="vhead"><h3>${roman(n)} · ${esc(v.title)}</h3><span>Arcs ${v.arcs[0]}–${v.arcs[1]} · ${d.pages[n]} Seiten · Rücken ${d.spineWidths[n].toLocaleString('de', {maximumFractionDigits: 1})} mm</span></div>
     <div class="pair ${v.suggestion ? '' : 'one'}"><figure data-zoom>${img('cover-current-' + n, 'Umschlag Band ' + n)}<figcaption>Jetziger Stand</figcaption></figure>
-    ${v.suggestion ? `<figure data-zoom>${img('cover-suggestion-' + n, 'Vorschlag Band ' + n)}<figcaption>Aus der neuen Reihe, mit Symbol und Klappentext</figcaption></figure>` : ''}</div>
+    ${v.suggestion ? `<figure data-zoom>${img('cover-suggestion-' + n, 'Vorschlag Band ' + n)}<figcaption>Mein Vorschlag${d.generated.some(g => g.volume === n) ? ' mit Bildern aus der neuen Reihe,' : ' mit'} eigenem Symbol und Klappentext</figcaption></figure>` : ''}</div>
     ${side('front')}${side('back')}
     ${syms.length ? `<h4>Symbol</h4><div class="opts sym" style="--w:130px;--r:1/1">${syms.map(s => opt(`band-${n}-symbol`, s.path, art(s, '', s.title, s.note, s.pick), s.pick)).join('')}${opt(`band-${n}-symbol`, 'bisheriges Symbol', art({img: d.book.symbol}, '', 'Bisheriges Symbol', '', false))}</div>` : ''}
     ${blurbs.length ? `<h4>Klappentext</h4><div class="opts blurb" style="--w:290px">${blurbs.map(b => opt(`band-${n}-klappentext`, b.id, `<div class="tx">${b.pick ? '<div><span class="tag pick">Favorit</span></div>' : ''}<p>${esc(b.text)}</p><div class="m">${esc(b.note)}</div></div>`, b.pick)).join('')}${opt(`band-${n}-klappentext`, 'bisheriger Text', `<div class="tx"><p>${esc(d.book.blurb)}</p><div class="m">Bisheriger, offizieller Text für die ganze Reihe</div></div>`)}</div>` : ''}

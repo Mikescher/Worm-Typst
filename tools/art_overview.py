@@ -77,7 +77,7 @@ def collect():
 
     def add(path: Path, **kw):
         key = str(path.resolve())
-        if key in items or not path.exists():
+        if key in items or not path.is_file():
             return
         items[key] = {"path": str(path.resolve().relative_to(ROOT)), **kw}
 
