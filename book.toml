@@ -20,8 +20,8 @@ paragraph-style = "spaced"
 toc-depth = 1
 running-headers = true
 # image between scenes; empty = ■
-divider = ""
-divider-width = "33%"
+divider = "data/artwork/divider/d1-kaefer.svg"
+divider-width = "35mm"
 
 # Volume split and cover art follow kkzinho's 8-volume print.
 # Paths are relative to the repository root; an empty path renders a placeholder.

@@ -93,12 +93,13 @@
 }
 
 // ---------------------------------------------------------------- front matter
-#let symbol-image(width) = {
+// sized by height: the emblems differ in width
+#let symbol-image(height) = {
   let symbol = vol.at("symbol", default: cfg.book.symbol)
   if symbol != "" {
-    image("/" + symbol, width: width)
+    image("/" + symbol, height: height)
   } else {
-    text(size: width * 0.8, "■")
+    text(size: height * 0.6, "■")
   }
 }
 
@@ -176,7 +177,7 @@
         #text(size: 11pt)[– #ep.by]
       ]
       #v(1fr)
-      #symbol-image(18mm)
+      #symbol-image(24mm)
       #v(0.6fr)
     ]
   ]
