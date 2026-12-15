@@ -58,7 +58,7 @@ typst compile --root . --font-path fonts --input volume=1 --input guides=true \
 | V    | 18–20 | Chrysalis  |
 | VI   | 21–24 | Cell       |
 | VII  | 25–27 | Extinction |
-| VIII | 28–31 | Epilogue   |
+| VIII | 28–31 | Teneral    |
 
 ## Printing
 
