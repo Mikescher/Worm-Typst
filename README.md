@@ -33,6 +33,8 @@ tools/build.py interior        # out/worm-N-interior.pdf for all volumes
 tools/build.py cover           # out/worm-N-cover.pdf (needs all interiors for the spine widths)
 tools/build.py all 3           # interior and cover of volume 3
 tools/build.py pages           # page counts and spine widths
+tools/build.py spines          # out/spines-preview.png, all spines side by side
+tools/build.py check           # effective dpi of the cover art
 ~~~
 
 `tools/build.py convert` regenerates `content/` from `html/` and overwrites manual

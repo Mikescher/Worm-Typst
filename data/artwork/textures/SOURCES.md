@@ -10,7 +10,5 @@
 | texture-grey-watercolor-02-pexels.jpg | Very light grey watercolor blotches on white paper (portrait) | https://www.pexels.com/photo/abstract-painting-on-white-canvas-9176032/ | https://images.pexels.com/photos/9176032/pexels-photo-9176032.jpeg | Kseniya Lapteva | Pexels License | 4768 x 6936 |
 | texture-grey-concrete-ambientcg-concrete034.jpg | Light grey mottled smooth concrete, seamless tile (colour map of Concrete034) | https://ambientcg.com/view?id=Concrete034 | https://ambientcg.com/get?file=Concrete034_4K-JPG.zip | ambientCG (Lennart Demes) | CC0 | 4096 x 2048 |
 
-Only the two watercolor textures are kept in the repository (the cover uses
-`texture-grey-watercolor-02-pexels.jpg`). The skyline on the spines is drawn by
-`template/skyline.typ`, so the skyline photos and the concrete texture listed above
-were not kept; download them from the links above if needed.
+The spines currently use the procedural skyline from `template/skyline.typ`
+(`cover.toml`: `skyline = "procedural"`); the photos above are kept as alternatives.

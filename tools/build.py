@@ -7,6 +7,7 @@
   tools/build.py all [VOL...]       interior + cover
   tools/build.py pages              page count and spine width per volume
   tools/build.py spines             out/spines-preview.png: all spines side by side
+  tools/build.py check              effective resolution of the cover art
 """
 
 import json
@@ -122,6 +123,40 @@ def spines_preview(cfg, printer, all_pages, ppi=100):
     print(OUT / "spines-preview.png")
 
 
+def image_size(path: Path):
+    out = subprocess.run(
+        ["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", str(path)],
+        capture_output=True, text=True, check=True,
+    ).stdout.strip()
+    w, h = out.split(",")[:2]
+    return int(w), int(h)
+
+
+def check_art(cfg, printer):
+    """Print the effective dpi of every cover image (300 is ideal, < 200 visibly soft)."""
+    with open(ROOT / "cover.toml", "rb") as f:
+        design = tomllib.load(f)
+    panel_w = printer["trim-width"] + printer.get("board-extra-width", 0.0)
+    panel_h = printer["trim-height"] + printer.get("board-extra-height", 0.0)
+    fr, bk = design["front"], design["back"]
+    boxes = {
+        "front": (panel_w - 2 * fr["art-inset-x"], panel_h - fr["art-inset-top"] - fr["art-inset-bottom"]),
+        "back": (panel_w - 2 * bk["art-inset-x"], bk["art-height"]),
+    }
+    for v in cfg["volume"]:
+        for side, (bw, bh) in boxes.items():
+            path = v.get(f"{side}-art", "")
+            if not path:
+                print(f"volume {v['number']} {side}: missing")
+                continue
+            w, h = image_size(ROOT / path)
+            zoom = v.get(f"{side}-zoom", 1.0)
+            scale_mm_per_px = max(bw / w, bh / h) * zoom
+            dpi = 25.4 / scale_mm_per_px
+            flag = "" if dpi >= 250 else ("  <- soft" if dpi >= 150 else "  <- LOW")
+            print(f"volume {v['number']} {side}: {w}x{h} px -> {dpi:4.0f} dpi  {path}{flag}")
+
+
 def main():
     args = sys.argv[1:]
     if not args:
@@ -149,6 +184,8 @@ def main():
             build_cover(cfg, printer, v, pages)
     elif cmd == "spines":
         spines_preview(cfg, printer, volume_pages(all_vols))
+    elif cmd == "check":
+        check_art(cfg, printer)
     elif cmd == "pages":
         pages = volume_pages(all_vols, build_missing=False)
         for v in vols:
