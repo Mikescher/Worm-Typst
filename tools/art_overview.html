@@ -151,6 +151,7 @@ function volume(d, v) {
     const credit = d.items.find(i => i.path === v[s].path);
     return `<h4>${de}: aktuelles Bild und Fan-Art</h4><div class="opts" style="--w:${s === 'front' ? 160 : 230}px;--r:${s === 'front' ? '63/100' : '16/10'}">
       ${opt(g, v[s].path, art(v[s], s, 'Aktuell', credit?.artist || v.credits, false), true)}
+      ${d.upscaled.filter(u => u.path !== v[s].path && stem(u.path).split('--')[0] === stem(v[s].path).split('--')[0]).map(u => opt(g, u.path, art(u, s, 'Härtere Fassung', 'Gleiches Bild, schärfer nachgezeichnete Kanten', false))).join('')}
       ${alts.map(i => opt(g, i.path, art({img: i.thumb, dpi: s === 'front' ? i.dpiFront : i.dpiBack}, s, i.title, i.artist, false))).join('')}</div>
       ${gen.length ? `<h4>${de}: neu generierte Reihe</h4><div class="opts" style="--w:${s === 'front' ? 160 : 230}px;--r:${s === 'front' ? '63/100' : '16/10'}">${gen.map(x => opt(g, x.path, art(x, s, x.title, x.note, x.pick))).join('')}</div>` : ''}`;
   };
