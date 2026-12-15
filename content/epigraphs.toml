@@ -1,0 +1,6 @@
+# Quote shown on each arc's title page. Arcs without an entry get no quote.
+# Keys are arc numbers.
+
+[1]
+quote = "I was going to be a superhero."
+by = "Taylor"

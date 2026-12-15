@@ -1,0 +1,126 @@
+#!/usr/bin/env python3
+"""Build the print PDFs.
+
+  tools/build.py convert            html/ -> content/ (overwrites manual edits!)
+  tools/build.py interior [VOL...]  out/worm-N-interior.pdf
+  tools/build.py cover [VOL...]     out/worm-N-cover.pdf (builds missing interiors first)
+  tools/build.py all [VOL...]       interior + cover
+  tools/build.py pages              page count and spine width per volume
+"""
+
+import json
+import re
+import subprocess
+import sys
+import tomllib
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "out"
+
+
+def load_cfg():
+    with open(ROOT / "book.toml", "rb") as f:
+        cfg = tomllib.load(f)
+    with open(ROOT / "printers.toml", "rb") as f:
+        printers = tomllib.load(f)
+    return cfg, printers[cfg["layout"]["printer"]]
+
+
+def typst(entry, output, inputs):
+    cmd = ["typst", "compile", "--root", str(ROOT), "--font-path", str(ROOT / "fonts"), "--ignore-system-fonts"]
+    for k, v in inputs.items():
+        cmd += ["--input", f"{k}={v}"]
+    cmd += [str(ROOT / entry), str(output)]
+    subprocess.run(cmd, check=True)
+
+
+def page_count(pdf: Path) -> int:
+    data = pdf.read_bytes()
+    counts = [int(x) for x in re.findall(rb"/Type\s*/Pages\b.*?/Count\s+(\d+)", data, re.S)]
+    if not counts:
+        counts = [int(x) for x in re.findall(rb"/Count\s+(\d+)", data)]
+    if not counts:
+        raise RuntimeError(f"cannot read page count of {pdf}")
+    return max(counts)
+
+
+def spine_width(printer, pages: int) -> float:
+    """Spine width in mm for a given page count."""
+    table = printer.get("spine-table")
+    if table:
+        for max_pages, width in table:
+            if pages <= max_pages:
+                return float(width)
+        raise ValueError(f"{pages} pages exceed the spine table")
+    return pages * printer["spine-per-page"] + printer.get("spine-extra", 0.0)
+
+
+def interior_pdf(vol):
+    return OUT / f"worm-{vol}-interior.pdf"
+
+
+def build_interior(vol):
+    OUT.mkdir(exist_ok=True)
+    out = interior_pdf(vol)
+    print(f"interior {vol} ...", flush=True)
+    typst("template/interior.typ", out, {"volume": vol})
+    return page_count(out)
+
+
+def volume_pages(volumes, build_missing=True):
+    pages = {}
+    for v in volumes:
+        pdf = interior_pdf(v)
+        if not pdf.exists() and build_missing:
+            build_interior(v)
+        pages[v] = page_count(pdf)
+    return pages
+
+
+def build_cover(cfg, printer, vol, all_pages):
+    # the spine panorama needs every volume's spine width, not just this one
+    widths = {v: spine_width(printer, p) for v, p in all_pages.items()}
+    print(f"cover {vol} (spine {widths[vol]:.2f} mm) ...", flush=True)
+    typst(
+        "template/cover.typ",
+        OUT / f"worm-{vol}-cover.pdf",
+        {"volume": vol, "spines": json.dumps({str(k): round(w, 3) for k, w in widths.items()})},
+    )
+
+
+def main():
+    args = sys.argv[1:]
+    if not args:
+        sys.exit(__doc__)
+    cmd, vols = args[0], [int(a) for a in args[1:]]
+    cfg, printer = load_cfg()
+    all_vols = [v["number"] for v in cfg["volume"]]
+    vols = vols or all_vols
+
+    if cmd == "convert":
+        subprocess.run([sys.executable, str(ROOT / "tools" / "html2typ.py")], check=True)
+    elif cmd in ("interior", "all"):
+        for v in vols:
+            n = build_interior(v)
+            print(f"  {n} pages")
+            if n > printer.get("max-pages", 10**6):
+                print(f"  WARNING: more than {printer['max-pages']} pages")
+        if cmd == "all":
+            pages = volume_pages(all_vols)
+            for v in vols:
+                build_cover(cfg, printer, v, pages)
+    elif cmd == "cover":
+        pages = volume_pages(all_vols)
+        for v in vols:
+            build_cover(cfg, printer, v, pages)
+    elif cmd == "pages":
+        pages = volume_pages(all_vols, build_missing=False)
+        for v in vols:
+            print(f"volume {v}: {pages[v]} pages, spine {spine_width(printer, pages[v]):.2f} mm")
+    else:
+        sys.exit(__doc__)
+
+
+if __name__ == "__main__":
+    main()

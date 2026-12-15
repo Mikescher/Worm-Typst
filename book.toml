@@ -1,0 +1,85 @@
+[book]
+title = "Worm"
+author = "John C. “Wildbow” McCrae"
+author-short = "Wildbow"
+url = "https://parahumans.wordpress.com/"
+typeset-by = "Mike Schwörer"
+typeset-url = "https://mikescher.com"
+blurb = "An introverted teenage girl with an unconventional superpower, Taylor goes out in costume to find escape from a deeply unhappy and frustrated civilian life. Her first attempt at taking down a supervillain sees her mistaken for one, thrusting her into the midst of the local ‘cape’ scene’s politics, unwritten rules, and ambiguous morals. As she risks life and limb, Taylor faces the dilemma of having to do the wrong things for the right reasons."
+
+[layout]
+# printer profile from printers.toml, decides trim size, bleed and spine width
+printer = "lulu-casewrap-us-trade"
+font-size = "10.5pt"
+# "spaced" (blank line between paragraphs, like kkzinho's print) or "indented"
+paragraph-style = "spaced"
+# 1 = arcs only (like kkzinho's print), 2 = arcs and chapters
+toc-depth = 1
+running-headers = true
+
+# Volume split and cover art follow kkzinho's 8-volume print.
+# Paths are relative to the repository root; an empty path renders a placeholder.
+
+[[volume]]
+number = 1
+title = "Gestation"
+arcs = [1, 7]
+front-art = ""
+back-art = ""
+art-credits = "ariirf and zearoe"
+
+[[volume]]
+number = 2
+title = "Parasite"
+arcs = [8, 11]
+front-art = ""
+back-art = ""
+art-credits = "TisItheGreatNoodle and GrahamasaurusRex"
+
+[[volume]]
+number = 3
+title = "Plague"
+arcs = [12, 14]
+front-art = ""
+back-art = ""
+art-credits = "aerryi and CyrixDrawsStuff"
+
+[[volume]]
+number = 4
+title = "Migration"
+arcs = [15, 17]
+front-art = ""
+back-art = ""
+art-credits = "TisItheGreatNoodle and AffectionateView1094"
+
+[[volume]]
+number = 5
+title = "Chrysalis"
+arcs = [18, 20]
+front-art = "data/worm___endbringer_behemoth_by_sandara-d9n1huj.jpg"
+back-art = ""
+art-credits = "sandara and Erwidze"
+
+[[volume]]
+number = 6
+title = "Cell"
+arcs = [21, 24]
+front-art = ""
+back-art = ""
+art-credits = "TisItheGreatNoodle and zearoe"
+
+[[volume]]
+number = 7
+title = "Extinction"
+arcs = [25, 27]
+front-art = "data/worm___the_simurgh_by_sandara-d9nzjkl.jpg"
+back-art = ""
+art-credits = "sandara and v_wind"
+
+[[volume]]
+number = 8
+title = "Epilogue"
+arcs = [28, 31]
+front-art = ""
+back-art = ""
+art-credits = "sandara and spaghettiandart"

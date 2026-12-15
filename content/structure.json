@@ -1,0 +1,2349 @@
+{
+  "arcs": [
+    {
+      "number": 1,
+      "name": "Gestation",
+      "chapters": [
+        {
+          "index": 1,
+          "title": "Gestation 1.1",
+          "file": "chapters/001-gestation-1.1.typ",
+          "interlude": false,
+          "words": 2920
+        },
+        {
+          "index": 2,
+          "title": "Gestation 1.2",
+          "file": "chapters/002-gestation-1.2.typ",
+          "interlude": false,
+          "words": 2243
+        },
+        {
+          "index": 3,
+          "title": "Gestation 1.3",
+          "file": "chapters/003-gestation-1.3.typ",
+          "interlude": false,
+          "words": 1941
+        },
+        {
+          "index": 4,
+          "title": "Gestation 1.4",
+          "file": "chapters/004-gestation-1.4.typ",
+          "interlude": false,
+          "words": 2165
+        },
+        {
+          "index": 5,
+          "title": "Gestation 1.5",
+          "file": "chapters/005-gestation-1.5.typ",
+          "interlude": false,
+          "words": 2726
+        },
+        {
+          "index": 6,
+          "title": "Gestation 1.6",
+          "file": "chapters/006-gestation-1.6.typ",
+          "interlude": false,
+          "words": 2349
+        },
+        {
+          "index": 7,
+          "title": "Interlude 1",
+          "file": "chapters/007-interlude-1.typ",
+          "interlude": true,
+          "words": 3123
+        }
+      ],
+      "words": 17467
+    },
+    {
+      "number": 2,
+      "name": "Insinuation",
+      "chapters": [
+        {
+          "index": 8,
+          "title": "Insinuation 2.1",
+          "file": "chapters/008-insinuation-2.1.typ",
+          "interlude": false,
+          "words": 1383
+        },
+        {
+          "index": 9,
+          "title": "Insinuation 2.2",
+          "file": "chapters/009-insinuation-2.2.typ",
+          "interlude": false,
+          "words": 2740
+        },
+        {
+          "index": 10,
+          "title": "Insinuation 2.3",
+          "file": "chapters/010-insinuation-2.3.typ",
+          "interlude": false,
+          "words": 2240
+        },
+        {
+          "index": 11,
+          "title": "Insinuation 2.4",
+          "file": "chapters/011-insinuation-2.4.typ",
+          "interlude": false,
+          "words": 2196
+        },
+        {
+          "index": 12,
+          "title": "Insinuation 2.5",
+          "file": "chapters/012-insinuation-2.5.typ",
+          "interlude": false,
+          "words": 2042
+        },
+        {
+          "index": 13,
+          "title": "Insinuation 2.6",
+          "file": "chapters/013-insinuation-2.6.typ",
+          "interlude": false,
+          "words": 2978
+        },
+        {
+          "index": 14,
+          "title": "Insinuation 2.7",
+          "file": "chapters/014-insinuation-2.7.typ",
+          "interlude": false,
+          "words": 3560
+        },
+        {
+          "index": 15,
+          "title": "Insinuation 2.8",
+          "file": "chapters/015-insinuation-2.8.typ",
+          "interlude": false,
+          "words": 2672
+        },
+        {
+          "index": 16,
+          "title": "Insinuation 2.9",
+          "file": "chapters/016-insinuation-2.9.typ",
+          "interlude": false,
+          "words": 1936
+        },
+        {
+          "index": 17,
+          "title": "Interlude 2",
+          "file": "chapters/017-interlude-2.typ",
+          "interlude": true,
+          "words": 3673
+        }
+      ],
+      "words": 25420
+    },
+    {
+      "number": 3,
+      "name": "Agitation",
+      "chapters": [
+        {
+          "index": 18,
+          "title": "Agitation 3.1",
+          "file": "chapters/018-agitation-3.1.typ",
+          "interlude": false,
+          "words": 3576
+        },
+        {
+          "index": 19,
+          "title": "Agitation 3.2",
+          "file": "chapters/019-agitation-3.2.typ",
+          "interlude": false,
+          "words": 2931
+        },
+        {
+          "index": 20,
+          "title": "Agitation 3.3",
+          "file": "chapters/020-agitation-3.3.typ",
+          "interlude": false,
+          "words": 4151
+        },
+        {
+          "index": 21,
+          "title": "Agitation 3.4",
+          "file": "chapters/021-agitation-3.4.typ",
+          "interlude": false,
+          "words": 2992
+        },
+        {
+          "index": 22,
+          "title": "Agitation 3.5",
+          "file": "chapters/022-agitation-3.5.typ",
+          "interlude": false,
+          "words": 1961
+        },
+        {
+          "index": 23,
+          "title": "Agitation 3.6",
+          "file": "chapters/023-agitation-3.6.typ",
+          "interlude": false,
+          "words": 1874
+        },
+        {
+          "index": 24,
+          "title": "Agitation 3.7",
+          "file": "chapters/024-agitation-3.7.typ",
+          "interlude": false,
+          "words": 2512
+        },
+        {
+          "index": 25,
+          "title": "Agitation 3.8",
+          "file": "chapters/025-agitation-3.8.typ",
+          "interlude": false,
+          "words": 2805
+        },
+        {
+          "index": 26,
+          "title": "Agitation 3.9",
+          "file": "chapters/026-agitation-3.9.typ",
+          "interlude": false,
+          "words": 2378
+        },
+        {
+          "index": 27,
+          "title": "Agitation 3.10",
+          "file": "chapters/027-agitation-3.10.typ",
+          "interlude": false,
+          "words": 2352
+        },
+        {
+          "index": 28,
+          "title": "Agitation 3.11",
+          "file": "chapters/028-agitation-3.11.typ",
+          "interlude": false,
+          "words": 2822
+        },
+        {
+          "index": 29,
+          "title": "Agitation 3.12",
+          "file": "chapters/029-agitation-3.12.typ",
+          "interlude": false,
+          "words": 2768
+        },
+        {
+          "index": 30,
+          "title": "Interlude 3",
+          "file": "chapters/030-interlude-3.typ",
+          "interlude": true,
+          "words": 4784
+        }
+      ],
+      "words": 37906
+    },
+    {
+      "number": 4,
+      "name": "Shell",
+      "chapters": [
+        {
+          "index": 31,
+          "title": "Shell 4.1",
+          "file": "chapters/031-shell-4.1.typ",
+          "interlude": false,
+          "words": 2520
+        },
+        {
+          "index": 32,
+          "title": "Shell 4.2",
+          "file": "chapters/032-shell-4.2.typ",
+          "interlude": false,
+          "words": 2404
+        },
+        {
+          "index": 33,
+          "title": "Shell 4.3",
+          "file": "chapters/033-shell-4.3.typ",
+          "interlude": false,
+          "words": 3066
+        },
+        {
+          "index": 34,
+          "title": "Shell 4.4",
+          "file": "chapters/034-shell-4.4.typ",
+          "interlude": false,
+          "words": 3521
+        },
+        {
+          "index": 35,
+          "title": "Shell 4.5",
+          "file": "chapters/035-shell-4.5.typ",
+          "interlude": false,
+          "words": 2165
+        },
+        {
+          "index": 36,
+          "title": "Shell 4.6",
+          "file": "chapters/036-shell-4.6.typ",
+          "interlude": false,
+          "words": 2463
+        },
+        {
+          "index": 37,
+          "title": "Interlude 3½ (Bonus)",
+          "file": "chapters/037-interlude-3-bonus.typ",
+          "interlude": true,
+          "words": 4079
+        },
+        {
+          "index": 38,
+          "title": "Shell 4.7",
+          "file": "chapters/038-shell-4.7.typ",
+          "interlude": false,
+          "words": 2868
+        },
+        {
+          "index": 39,
+          "title": "Shell 4.8",
+          "file": "chapters/039-shell-4.8.typ",
+          "interlude": false,
+          "words": 2432
+        },
+        {
+          "index": 40,
+          "title": "Shell 4.9",
+          "file": "chapters/040-shell-4.9.typ",
+          "interlude": false,
+          "words": 2259
+        },
+        {
+          "index": 41,
+          "title": "Shell 4.10",
+          "file": "chapters/041-shell-4.10.typ",
+          "interlude": false,
+          "words": 2751
+        },
+        {
+          "index": 42,
+          "title": "Shell 4.11",
+          "file": "chapters/042-shell-4.11.typ",
+          "interlude": false,
+          "words": 4292
+        },
+        {
+          "index": 43,
+          "title": "Interlude 4",
+          "file": "chapters/043-interlude-4.typ",
+          "interlude": true,
+          "words": 2786
+        }
+      ],
+      "words": 37606
+    },
+    {
+      "number": 5,
+      "name": "Hive",
+      "chapters": [
+        {
+          "index": 44,
+          "title": "Hive 5.1",
+          "file": "chapters/044-hive-5.1.typ",
+          "interlude": false,
+          "words": 3750
+        },
+        {
+          "index": 45,
+          "title": "Hive 5.2",
+          "file": "chapters/045-hive-5.2.typ",
+          "interlude": false,
+          "words": 2948
+        },
+        {
+          "index": 46,
+          "title": "Hive 5.3",
+          "file": "chapters/046-hive-5.3.typ",
+          "interlude": false,
+          "words": 2892
+        },
+        {
+          "index": 47,
+          "title": "Hive 5.4",
+          "file": "chapters/047-hive-5.4.typ",
+          "interlude": false,
+          "words": 4201
+        },
+        {
+          "index": 48,
+          "title": "Hive 5.5",
+          "file": "chapters/048-hive-5.5.typ",
+          "interlude": false,
+          "words": 2517
+        },
+        {
+          "index": 49,
+          "title": "Hive 5.6",
+          "file": "chapters/049-hive-5.6.typ",
+          "interlude": false,
+          "words": 2394
+        },
+        {
+          "index": 50,
+          "title": "Hive 5.7",
+          "file": "chapters/050-hive-5.7.typ",
+          "interlude": false,
+          "words": 2240
+        },
+        {
+          "index": 51,
+          "title": "Hive 5.8",
+          "file": "chapters/051-hive-5.8.typ",
+          "interlude": false,
+          "words": 2623
+        },
+        {
+          "index": 52,
+          "title": "Hive 5.9",
+          "file": "chapters/052-hive-5.9.typ",
+          "interlude": false,
+          "words": 4665
+        },
+        {
+          "index": 53,
+          "title": "Hive 5.10",
+          "file": "chapters/053-hive-5.10.typ",
+          "interlude": false,
+          "words": 4110
+        },
+        {
+          "index": 54,
+          "title": "Interlude 5",
+          "file": "chapters/054-interlude-5.typ",
+          "interlude": true,
+          "words": 5197
+        }
+      ],
+      "words": 37537
+    },
+    {
+      "number": 6,
+      "name": "Tangle",
+      "chapters": [
+        {
+          "index": 55,
+          "title": "Tangle 6.1",
+          "file": "chapters/055-tangle-6.1.typ",
+          "interlude": false,
+          "words": 2927
+        },
+        {
+          "index": 56,
+          "title": "Tangle 6.2",
+          "file": "chapters/056-tangle-6.2.typ",
+          "interlude": false,
+          "words": 3343
+        },
+        {
+          "index": 57,
+          "title": "Tangle 6.3",
+          "file": "chapters/057-tangle-6.3.typ",
+          "interlude": false,
+          "words": 4335
+        },
+        {
+          "index": 58,
+          "title": "Tangle 6.4",
+          "file": "chapters/058-tangle-6.4.typ",
+          "interlude": false,
+          "words": 2606
+        },
+        {
+          "index": 59,
+          "title": "Tangle 6.5",
+          "file": "chapters/059-tangle-6.5.typ",
+          "interlude": false,
+          "words": 4143
+        },
+        {
+          "index": 60,
+          "title": "Tangle 6.6",
+          "file": "chapters/060-tangle-6.6.typ",
+          "interlude": false,
+          "words": 6151
+        },
+        {
+          "index": 61,
+          "title": "Tangle 6.7",
+          "file": "chapters/061-tangle-6.7.typ",
+          "interlude": false,
+          "words": 4109
+        },
+        {
+          "index": 62,
+          "title": "Tangle 6.8",
+          "file": "chapters/062-tangle-6.8.typ",
+          "interlude": false,
+          "words": 4044
+        },
+        {
+          "index": 63,
+          "title": "Tangle 6.9",
+          "file": "chapters/063-tangle-6.9.typ",
+          "interlude": false,
+          "words": 5011
+        },
+        {
+          "index": 64,
+          "title": "Interlude 6",
+          "file": "chapters/064-interlude-6.typ",
+          "interlude": true,
+          "words": 7694
+        }
+      ],
+      "words": 44363
+    },
+    {
+      "number": 7,
+      "name": "Buzz",
+      "chapters": [
+        {
+          "index": 65,
+          "title": "Buzz 7.1",
+          "file": "chapters/065-buzz-7.1.typ",
+          "interlude": false,
+          "words": 3872
+        },
+        {
+          "index": 66,
+          "title": "Buzz 7.2",
+          "file": "chapters/066-buzz-7.2.typ",
+          "interlude": false,
+          "words": 2934
+        },
+        {
+          "index": 67,
+          "title": "Buzz 7.3",
+          "file": "chapters/067-buzz-7.3.typ",
+          "interlude": false,
+          "words": 4115
+        },
+        {
+          "index": 68,
+          "title": "Buzz 7.4",
+          "file": "chapters/068-buzz-7.4.typ",
+          "interlude": false,
+          "words": 3552
+        },
+        {
+          "index": 69,
+          "title": "Buzz 7.5",
+          "file": "chapters/069-buzz-7.5.typ",
+          "interlude": false,
+          "words": 3093
+        },
+        {
+          "index": 70,
+          "title": "Buzz 7.6",
+          "file": "chapters/070-buzz-7.6.typ",
+          "interlude": false,
+          "words": 4164
+        },
+        {
+          "index": 71,
+          "title": "Buzz 7.7",
+          "file": "chapters/071-buzz-7.7.typ",
+          "interlude": false,
+          "words": 3366
+        },
+        {
+          "index": 72,
+          "title": "Buzz 7.8",
+          "file": "chapters/072-buzz-7.8.typ",
+          "interlude": false,
+          "words": 4015
+        },
+        {
+          "index": 73,
+          "title": "Buzz 7.9",
+          "file": "chapters/073-buzz-7.9.typ",
+          "interlude": false,
+          "words": 2648
+        },
+        {
+          "index": 74,
+          "title": "Buzz 7.10",
+          "file": "chapters/074-buzz-7.10.typ",
+          "interlude": false,
+          "words": 3822
+        },
+        {
+          "index": 75,
+          "title": "Buzz 7.11",
+          "file": "chapters/075-buzz-7.11.typ",
+          "interlude": false,
+          "words": 3447
+        },
+        {
+          "index": 76,
+          "title": "Buzz 7.12",
+          "file": "chapters/076-buzz-7.12.typ",
+          "interlude": false,
+          "words": 2941
+        },
+        {
+          "index": 77,
+          "title": "Interlude 7",
+          "file": "chapters/077-interlude-7.typ",
+          "interlude": true,
+          "words": 5388
+        }
+      ],
+      "words": 47357
+    },
+    {
+      "number": 8,
+      "name": "Extermination",
+      "chapters": [
+        {
+          "index": 78,
+          "title": "Extermination 8.1",
+          "file": "chapters/078-extermination-8.1.typ",
+          "interlude": false,
+          "words": 3116
+        },
+        {
+          "index": 79,
+          "title": "Extermination 8.2",
+          "file": "chapters/079-extermination-8.2.typ",
+          "interlude": false,
+          "words": 3188
+        },
+        {
+          "index": 80,
+          "title": "Interlude 8 (Bonus)",
+          "file": "chapters/080-interlude-8-bonus.typ",
+          "interlude": true,
+          "words": 6086
+        },
+        {
+          "index": 81,
+          "title": "Extermination 8.3",
+          "file": "chapters/081-extermination-8.3.typ",
+          "interlude": false,
+          "words": 6643
+        },
+        {
+          "index": 82,
+          "title": "Extermination 8.4",
+          "file": "chapters/082-extermination-8.4.typ",
+          "interlude": false,
+          "words": 5802
+        },
+        {
+          "index": 83,
+          "title": "Extermination 8.5",
+          "file": "chapters/083-extermination-8.5.typ",
+          "interlude": false,
+          "words": 9243
+        },
+        {
+          "index": 84,
+          "title": "Extermination 8.6",
+          "file": "chapters/084-extermination-8.6.typ",
+          "interlude": false,
+          "words": 5212
+        },
+        {
+          "index": 85,
+          "title": "Extermination 8.7",
+          "file": "chapters/085-extermination-8.7.typ",
+          "interlude": false,
+          "words": 4751
+        },
+        {
+          "index": 86,
+          "title": "Extermination 8.8",
+          "file": "chapters/086-extermination-8.8.typ",
+          "interlude": false,
+          "words": 3982
+        },
+        {
+          "index": 87,
+          "title": "Interlude 8",
+          "file": "chapters/087-interlude-8.typ",
+          "interlude": true,
+          "words": 4091
+        }
+      ],
+      "words": 52114
+    },
+    {
+      "number": 9,
+      "name": "Sentinel",
+      "chapters": [
+        {
+          "index": 88,
+          "title": "Sentinel 9.1",
+          "file": "chapters/088-sentinel-9.1.typ",
+          "interlude": false,
+          "words": 5463
+        },
+        {
+          "index": 89,
+          "title": "Sentinel 9.2",
+          "file": "chapters/089-sentinel-9.2.typ",
+          "interlude": false,
+          "words": 6415
+        },
+        {
+          "index": 90,
+          "title": "Sentinel 9.3",
+          "file": "chapters/090-sentinel-9.3.typ",
+          "interlude": false,
+          "words": 5626
+        },
+        {
+          "index": 91,
+          "title": "Sentinel 9.4",
+          "file": "chapters/091-sentinel-9.4.typ",
+          "interlude": false,
+          "words": 6389
+        },
+        {
+          "index": 92,
+          "title": "Sentinel 9.5",
+          "file": "chapters/092-sentinel-9.5.typ",
+          "interlude": false,
+          "words": 5530
+        },
+        {
+          "index": 93,
+          "title": "Sentinel 9.6",
+          "file": "chapters/093-sentinel-9.6.typ",
+          "interlude": false,
+          "words": 5481
+        }
+      ],
+      "words": 34904
+    },
+    {
+      "number": 10,
+      "name": "Parasite",
+      "chapters": [
+        {
+          "index": 94,
+          "title": "Parasite 10.1",
+          "file": "chapters/094-parasite-10.1.typ",
+          "interlude": false,
+          "words": 3928
+        },
+        {
+          "index": 95,
+          "title": "Parasite 10.2",
+          "file": "chapters/095-parasite-10.2.typ",
+          "interlude": false,
+          "words": 4757
+        },
+        {
+          "index": 96,
+          "title": "Parasite 10.3",
+          "file": "chapters/096-parasite-10.3.typ",
+          "interlude": false,
+          "words": 4416
+        },
+        {
+          "index": 97,
+          "title": "Parasite 10.4",
+          "file": "chapters/097-parasite-10.4.typ",
+          "interlude": false,
+          "words": 3093
+        },
+        {
+          "index": 98,
+          "title": "Parasite 10.5",
+          "file": "chapters/098-parasite-10.5.typ",
+          "interlude": false,
+          "words": 4209
+        },
+        {
+          "index": 99,
+          "title": "Parasite 10.6",
+          "file": "chapters/099-parasite-10.6.typ",
+          "interlude": false,
+          "words": 6113
+        },
+        {
+          "index": 100,
+          "title": "Interlude 10",
+          "file": "chapters/100-interlude-10.typ",
+          "interlude": true,
+          "words": 6076
+        },
+        {
+          "index": 101,
+          "title": "Interlude 10.5 (Bonus)",
+          "file": "chapters/101-interlude-10.5-bonus.typ",
+          "interlude": true,
+          "words": 6332
+        }
+      ],
+      "words": 38924
+    },
+    {
+      "number": 11,
+      "name": "Infestation",
+      "chapters": [
+        {
+          "index": 102,
+          "title": "Infestation 11.1",
+          "file": "chapters/102-infestation-11.1.typ",
+          "interlude": false,
+          "words": 5843
+        },
+        {
+          "index": 103,
+          "title": "Infestation 11.2",
+          "file": "chapters/103-infestation-11.2.typ",
+          "interlude": false,
+          "words": 5202
+        },
+        {
+          "index": 104,
+          "title": "Infestation 11.3",
+          "file": "chapters/104-infestation-11.3.typ",
+          "interlude": false,
+          "words": 5503
+        },
+        {
+          "index": 105,
+          "title": "Infestation 11.4",
+          "file": "chapters/105-infestation-11.4.typ",
+          "interlude": false,
+          "words": 3834
+        },
+        {
+          "index": 106,
+          "title": "Infestation 11.5",
+          "file": "chapters/106-infestation-11.5.typ",
+          "interlude": false,
+          "words": 4743
+        },
+        {
+          "index": 107,
+          "title": "Infestation 11.6",
+          "file": "chapters/107-infestation-11.6.typ",
+          "interlude": false,
+          "words": 5182
+        },
+        {
+          "index": 108,
+          "title": "Infestation 11.7",
+          "file": "chapters/108-infestation-11.7.typ",
+          "interlude": false,
+          "words": 6608
+        },
+        {
+          "index": 109,
+          "title": "Infestation 11.8",
+          "file": "chapters/109-infestation-11.8.typ",
+          "interlude": false,
+          "words": 4701
+        },
+        {
+          "index": 110,
+          "title": "Interlude 11a",
+          "file": "chapters/110-interlude-11a.typ",
+          "interlude": true,
+          "words": 7699
+        },
+        {
+          "index": 111,
+          "title": "Interlude 11b (Anniversary Bonus)",
+          "file": "chapters/111-interlude-11b-anniversary-bonus.typ",
+          "interlude": true,
+          "words": 3767
+        },
+        {
+          "index": 112,
+          "title": "Interlude 11c (Anniversary Bonus)",
+          "file": "chapters/112-interlude-11c-anniversary-bonus.typ",
+          "interlude": true,
+          "words": 4329
+        },
+        {
+          "index": 113,
+          "title": "Interlude 11d",
+          "file": "chapters/113-interlude-11d.typ",
+          "interlude": true,
+          "words": 3985
+        },
+        {
+          "index": 114,
+          "title": "Interlude 11e (Anniversary Bonus)",
+          "file": "chapters/114-interlude-11e-anniversary-bonus.typ",
+          "interlude": true,
+          "words": 4763
+        },
+        {
+          "index": 115,
+          "title": "Interlude 11f (Anniversary Bonus)",
+          "file": "chapters/115-interlude-11f-anniversary-bonus.typ",
+          "interlude": true,
+          "words": 4547
+        },
+        {
+          "index": 116,
+          "title": "Interlude 11g (Anniversary Bonus)",
+          "file": "chapters/116-interlude-11g-anniversary-bonus.typ",
+          "interlude": true,
+          "words": 4458
+        },
+        {
+          "index": 117,
+          "title": "Interlude 11h",
+          "file": "chapters/117-interlude-11h.typ",
+          "interlude": true,
+          "words": 8818
+        }
+      ],
+      "words": 83982
+    },
+    {
+      "number": 12,
+      "name": "Plague",
+      "chapters": [
+        {
+          "index": 118,
+          "title": "Plague 12.1",
+          "file": "chapters/118-plague-12.1.typ",
+          "interlude": false,
+          "words": 6103
+        },
+        {
+          "index": 119,
+          "title": "Plague 12.2",
+          "file": "chapters/119-plague-12.2.typ",
+          "interlude": false,
+          "words": 5709
+        },
+        {
+          "index": 120,
+          "title": "Plague 12.3",
+          "file": "chapters/120-plague-12.3.typ",
+          "interlude": false,
+          "words": 4788
+        },
+        {
+          "index": 121,
+          "title": "Plague 12.4",
+          "file": "chapters/121-plague-12.4.typ",
+          "interlude": false,
+          "words": 4819
+        },
+        {
+          "index": 122,
+          "title": "Plague 12.5",
+          "file": "chapters/122-plague-12.5.typ",
+          "interlude": false,
+          "words": 4343
+        },
+        {
+          "index": 123,
+          "title": "Plague 12.6",
+          "file": "chapters/123-plague-12.6.typ",
+          "interlude": false,
+          "words": 5226
+        },
+        {
+          "index": 124,
+          "title": "Plague 12.7",
+          "file": "chapters/124-plague-12.7.typ",
+          "interlude": false,
+          "words": 7439
+        },
+        {
+          "index": 125,
+          "title": "Plague 12.8",
+          "file": "chapters/125-plague-12.8.typ",
+          "interlude": false,
+          "words": 4843
+        },
+        {
+          "index": 126,
+          "title": "Interlude 12",
+          "file": "chapters/126-interlude-12.typ",
+          "interlude": true,
+          "words": 5187
+        },
+        {
+          "index": 127,
+          "title": "Interlude 12½ (Donation Bonus)",
+          "file": "chapters/127-interlude-12-donation-bonus.typ",
+          "interlude": true,
+          "words": 9622
+        }
+      ],
+      "words": 58079
+    },
+    {
+      "number": 13,
+      "name": "Snare",
+      "chapters": [
+        {
+          "index": 128,
+          "title": "Snare 13.1",
+          "file": "chapters/128-snare-13.1.typ",
+          "interlude": false,
+          "words": 4789
+        },
+        {
+          "index": 129,
+          "title": "Snare 13.2",
+          "file": "chapters/129-snare-13.2.typ",
+          "interlude": false,
+          "words": 4672
+        },
+        {
+          "index": 130,
+          "title": "Interlude 13½ (Donation Bonus)",
+          "file": "chapters/130-interlude-13-donation-bonus.typ",
+          "interlude": true,
+          "words": 4373
+        },
+        {
+          "index": 131,
+          "title": "Snare 13.3",
+          "file": "chapters/131-snare-13.3.typ",
+          "interlude": false,
+          "words": 5584
+        },
+        {
+          "index": 132,
+          "title": "Snare 13.4",
+          "file": "chapters/132-snare-13.4.typ",
+          "interlude": false,
+          "words": 4554
+        },
+        {
+          "index": 133,
+          "title": "Snare 13.5",
+          "file": "chapters/133-snare-13.5.typ",
+          "interlude": false,
+          "words": 4336
+        },
+        {
+          "index": 134,
+          "title": "Snare 13.6",
+          "file": "chapters/134-snare-13.6.typ",
+          "interlude": false,
+          "words": 6465
+        },
+        {
+          "index": 135,
+          "title": "Snare 13.7",
+          "file": "chapters/135-snare-13.7.typ",
+          "interlude": false,
+          "words": 4193
+        },
+        {
+          "index": 136,
+          "title": "Snare 13.8",
+          "file": "chapters/136-snare-13.8.typ",
+          "interlude": false,
+          "words": 5582
+        },
+        {
+          "index": 137,
+          "title": "Snare 13.9",
+          "file": "chapters/137-snare-13.9.typ",
+          "interlude": false,
+          "words": 7032
+        },
+        {
+          "index": 138,
+          "title": "Snare 13.10",
+          "file": "chapters/138-snare-13.10.typ",
+          "interlude": false,
+          "words": 4136
+        },
+        {
+          "index": 139,
+          "title": "Interlude 13",
+          "file": "chapters/139-interlude-13.typ",
+          "interlude": true,
+          "words": 5358
+        }
+      ],
+      "words": 61074
+    },
+    {
+      "number": 14,
+      "name": "Prey",
+      "chapters": [
+        {
+          "index": 140,
+          "title": "Prey 14.1",
+          "file": "chapters/140-prey-14.1.typ",
+          "interlude": false,
+          "words": 4859
+        },
+        {
+          "index": 141,
+          "title": "Prey 14.2",
+          "file": "chapters/141-prey-14.2.typ",
+          "interlude": false,
+          "words": 5126
+        },
+        {
+          "index": 142,
+          "title": "Prey 14.3",
+          "file": "chapters/142-prey-14.3.typ",
+          "interlude": false,
+          "words": 5743
+        },
+        {
+          "index": 143,
+          "title": "Prey 14.4",
+          "file": "chapters/143-prey-14.4.typ",
+          "interlude": false,
+          "words": 5428
+        },
+        {
+          "index": 144,
+          "title": "Prey 14.5",
+          "file": "chapters/144-prey-14.5.typ",
+          "interlude": false,
+          "words": 4709
+        },
+        {
+          "index": 145,
+          "title": "Prey 14.6",
+          "file": "chapters/145-prey-14.6.typ",
+          "interlude": false,
+          "words": 4673
+        },
+        {
+          "index": 146,
+          "title": "Prey 14.7",
+          "file": "chapters/146-prey-14.7.typ",
+          "interlude": false,
+          "words": 5823
+        },
+        {
+          "index": 147,
+          "title": "Prey 14.8",
+          "file": "chapters/147-prey-14.8.typ",
+          "interlude": false,
+          "words": 7245
+        },
+        {
+          "index": 148,
+          "title": "Prey 14.9",
+          "file": "chapters/148-prey-14.9.typ",
+          "interlude": false,
+          "words": 5538
+        },
+        {
+          "index": 149,
+          "title": "Prey 14.10",
+          "file": "chapters/149-prey-14.10.typ",
+          "interlude": false,
+          "words": 6948
+        },
+        {
+          "index": 150,
+          "title": "Prey 14.11",
+          "file": "chapters/150-prey-14.11.typ",
+          "interlude": false,
+          "words": 5716
+        },
+        {
+          "index": 151,
+          "title": "Interlude 14",
+          "file": "chapters/151-interlude-14.typ",
+          "interlude": true,
+          "words": 6259
+        },
+        {
+          "index": 152,
+          "title": "Interlude 14.5 (Bonus Interlude)",
+          "file": "chapters/152-interlude-14.5-bonus-interlude.typ",
+          "interlude": true,
+          "words": 6048
+        }
+      ],
+      "words": 74115
+    },
+    {
+      "number": 15,
+      "name": "Colony",
+      "chapters": [
+        {
+          "index": 153,
+          "title": "Colony 15.1",
+          "file": "chapters/153-colony-15.1.typ",
+          "interlude": false,
+          "words": 6393
+        },
+        {
+          "index": 154,
+          "title": "Interlude 15 (Donation Bonus)",
+          "file": "chapters/154-interlude-15-donation-bonus.typ",
+          "interlude": true,
+          "words": 7749
+        },
+        {
+          "index": 155,
+          "title": "Colony 15.2",
+          "file": "chapters/155-colony-15.2.typ",
+          "interlude": false,
+          "words": 5593
+        },
+        {
+          "index": 156,
+          "title": "Colony 15.3",
+          "file": "chapters/156-colony-15.3.typ",
+          "interlude": false,
+          "words": 4927
+        },
+        {
+          "index": 157,
+          "title": "Interlude 15 (Donation Bonus #2)",
+          "file": "chapters/157-interlude-15-donation-bonus-2.typ",
+          "interlude": true,
+          "words": 6053
+        },
+        {
+          "index": 158,
+          "title": "Colony 15.4",
+          "file": "chapters/158-colony-15.4.typ",
+          "interlude": false,
+          "words": 4890
+        },
+        {
+          "index": 159,
+          "title": "Colony 15.5",
+          "file": "chapters/159-colony-15.5.typ",
+          "interlude": false,
+          "words": 4912
+        },
+        {
+          "index": 160,
+          "title": "Colony 15.6",
+          "file": "chapters/160-colony-15.6.typ",
+          "interlude": false,
+          "words": 4770
+        },
+        {
+          "index": 161,
+          "title": "Colony 15.7",
+          "file": "chapters/161-colony-15.7.typ",
+          "interlude": false,
+          "words": 4719
+        },
+        {
+          "index": 162,
+          "title": "Interlude 15 (Donation Bonus #3)",
+          "file": "chapters/162-interlude-15-donation-bonus-3.typ",
+          "interlude": true,
+          "words": 7452
+        },
+        {
+          "index": 163,
+          "title": "Colony 15.8",
+          "file": "chapters/163-colony-15.8.typ",
+          "interlude": false,
+          "words": 4855
+        },
+        {
+          "index": 164,
+          "title": "Colony 15.9",
+          "file": "chapters/164-colony-15.9.typ",
+          "interlude": false,
+          "words": 4972
+        },
+        {
+          "index": 165,
+          "title": "Colony 15.10",
+          "file": "chapters/165-colony-15.10.typ",
+          "interlude": false,
+          "words": 6016
+        },
+        {
+          "index": 166,
+          "title": "Interlude 15",
+          "file": "chapters/166-interlude-15.typ",
+          "interlude": true,
+          "words": 5762
+        }
+      ],
+      "words": 79063
+    },
+    {
+      "number": 16,
+      "name": "Monarch",
+      "chapters": [
+        {
+          "index": 167,
+          "title": "Monarch 16.1",
+          "file": "chapters/167-monarch-16.1.typ",
+          "interlude": false,
+          "words": 4892
+        },
+        {
+          "index": 168,
+          "title": "Monarch 16.2",
+          "file": "chapters/168-monarch-16.2.typ",
+          "interlude": false,
+          "words": 5727
+        },
+        {
+          "index": 169,
+          "title": "Interlude 16 (Donation Bonus)",
+          "file": "chapters/169-interlude-16-donation-bonus.typ",
+          "interlude": true,
+          "words": 5091
+        },
+        {
+          "index": 170,
+          "title": "Monarch 16.3",
+          "file": "chapters/170-monarch-16.3.typ",
+          "interlude": false,
+          "words": 4976
+        },
+        {
+          "index": 171,
+          "title": "Monarch 16.4",
+          "file": "chapters/171-monarch-16.4.typ",
+          "interlude": false,
+          "words": 5425
+        },
+        {
+          "index": 172,
+          "title": "Monarch 16.5",
+          "file": "chapters/172-monarch-16.5.typ",
+          "interlude": false,
+          "words": 6813
+        },
+        {
+          "index": 173,
+          "title": "Monarch 16.6",
+          "file": "chapters/173-monarch-16.6.typ",
+          "interlude": false,
+          "words": 5270
+        },
+        {
+          "index": 174,
+          "title": "Interlude 16 (Donation Bonus #2)",
+          "file": "chapters/174-interlude-16-donation-bonus-2.typ",
+          "interlude": true,
+          "words": 6595
+        },
+        {
+          "index": 175,
+          "title": "Monarch 16.7",
+          "file": "chapters/175-monarch-16.7.typ",
+          "interlude": false,
+          "words": 5469
+        },
+        {
+          "index": 176,
+          "title": "Monarch 16.8",
+          "file": "chapters/176-monarch-16.8.typ",
+          "interlude": false,
+          "words": 4362
+        },
+        {
+          "index": 177,
+          "title": "Monarch 16.9",
+          "file": "chapters/177-monarch-16.9.typ",
+          "interlude": false,
+          "words": 4946
+        },
+        {
+          "index": 178,
+          "title": "Monarch 16.10",
+          "file": "chapters/178-monarch-16.10.typ",
+          "interlude": false,
+          "words": 6402
+        },
+        {
+          "index": 179,
+          "title": "Interlude 16 (Donation Bonus #3)",
+          "file": "chapters/179-interlude-16-donation-bonus-3.typ",
+          "interlude": true,
+          "words": 6247
+        },
+        {
+          "index": 180,
+          "title": "Monarch 16.11",
+          "file": "chapters/180-monarch-16.11.typ",
+          "interlude": false,
+          "words": 6398
+        },
+        {
+          "index": 181,
+          "title": "Monarch 16.12",
+          "file": "chapters/181-monarch-16.12.typ",
+          "interlude": false,
+          "words": 5904
+        },
+        {
+          "index": 182,
+          "title": "Monarch 16.13",
+          "file": "chapters/182-monarch-16.13.typ",
+          "interlude": false,
+          "words": 8473
+        }
+      ],
+      "words": 92990
+    },
+    {
+      "number": 17,
+      "name": "Migration",
+      "chapters": [
+        {
+          "index": 183,
+          "title": "Migration 17.1",
+          "file": "chapters/183-migration-17.1.typ",
+          "interlude": false,
+          "words": 6255
+        },
+        {
+          "index": 184,
+          "title": "Migration 17.2",
+          "file": "chapters/184-migration-17.2.typ",
+          "interlude": false,
+          "words": 6118
+        },
+        {
+          "index": 185,
+          "title": "Migration 17.3",
+          "file": "chapters/185-migration-17.3.typ",
+          "interlude": false,
+          "words": 5804
+        },
+        {
+          "index": 186,
+          "title": "Migration 17.4",
+          "file": "chapters/186-migration-17.4.typ",
+          "interlude": false,
+          "words": 5897
+        },
+        {
+          "index": 187,
+          "title": "Migration 17.5",
+          "file": "chapters/187-migration-17.5.typ",
+          "interlude": false,
+          "words": 4763
+        },
+        {
+          "index": 188,
+          "title": "Migration 17.6",
+          "file": "chapters/188-migration-17.6.typ",
+          "interlude": false,
+          "words": 9073
+        },
+        {
+          "index": 189,
+          "title": "Migration 17.7",
+          "file": "chapters/189-migration-17.7.typ",
+          "interlude": false,
+          "words": 7391
+        },
+        {
+          "index": 190,
+          "title": "Migration 17.8",
+          "file": "chapters/190-migration-17.8.typ",
+          "interlude": false,
+          "words": 8057
+        }
+      ],
+      "words": 53358
+    },
+    {
+      "number": 18,
+      "name": "Queen",
+      "chapters": [
+        {
+          "index": 191,
+          "title": "Queen 18.1",
+          "file": "chapters/191-queen-18.1.typ",
+          "interlude": false,
+          "words": 5117
+        },
+        {
+          "index": 192,
+          "title": "Queen 18.2",
+          "file": "chapters/192-queen-18.2.typ",
+          "interlude": false,
+          "words": 4789
+        },
+        {
+          "index": 193,
+          "title": "Interlude 18 (Donation Bonus #1)",
+          "file": "chapters/193-interlude-18-donation-bonus-1.typ",
+          "interlude": true,
+          "words": 5126
+        },
+        {
+          "index": 194,
+          "title": "Queen 18.3",
+          "file": "chapters/194-queen-18.3.typ",
+          "interlude": false,
+          "words": 5479
+        },
+        {
+          "index": 195,
+          "title": "Queen 18.4",
+          "file": "chapters/195-queen-18.4.typ",
+          "interlude": false,
+          "words": 5667
+        },
+        {
+          "index": 196,
+          "title": "Interlude 18 (Donation Bonus #2)",
+          "file": "chapters/196-interlude-18-donation-bonus-2.typ",
+          "interlude": true,
+          "words": 6421
+        },
+        {
+          "index": 197,
+          "title": "Queen 18.5",
+          "file": "chapters/197-queen-18.5.typ",
+          "interlude": false,
+          "words": 4651
+        },
+        {
+          "index": 198,
+          "title": "Queen 18.6",
+          "file": "chapters/198-queen-18.6.typ",
+          "interlude": false,
+          "words": 5137
+        },
+        {
+          "index": 199,
+          "title": "Interlude 18 (Donation Bonus #3)",
+          "file": "chapters/199-interlude-18-donation-bonus-3.typ",
+          "interlude": true,
+          "words": 8433
+        },
+        {
+          "index": 200,
+          "title": "Queen 18.7",
+          "file": "chapters/200-queen-18.7.typ",
+          "interlude": false,
+          "words": 5521
+        },
+        {
+          "index": 201,
+          "title": "Queen 18.8",
+          "file": "chapters/201-queen-18.8.typ",
+          "interlude": false,
+          "words": 6078
+        },
+        {
+          "index": 202,
+          "title": "Interlude 18 (Donation Bonus #4)",
+          "file": "chapters/202-interlude-18-donation-bonus-4.typ",
+          "interlude": true,
+          "words": 7753
+        },
+        {
+          "index": 203,
+          "title": "Interlude 18",
+          "file": "chapters/203-interlude-18.typ",
+          "interlude": true,
+          "words": 7882
+        }
+      ],
+      "words": 78054
+    },
+    {
+      "number": 19,
+      "name": "Scourge",
+      "chapters": [
+        {
+          "index": 204,
+          "title": "Scourge 19.1",
+          "file": "chapters/204-scourge-19.1.typ",
+          "interlude": false,
+          "words": 7232
+        },
+        {
+          "index": 205,
+          "title": "Scourge 19.2",
+          "file": "chapters/205-scourge-19.2.typ",
+          "interlude": false,
+          "words": 5538
+        },
+        {
+          "index": 206,
+          "title": "Scourge 19.3",
+          "file": "chapters/206-scourge-19.3.typ",
+          "interlude": false,
+          "words": 5075
+        },
+        {
+          "index": 207,
+          "title": "Interlude 19 (Donation Bonus #1)",
+          "file": "chapters/207-interlude-19-donation-bonus-1.typ",
+          "interlude": true,
+          "words": 8085
+        },
+        {
+          "index": 208,
+          "title": "Scourge 19.4",
+          "file": "chapters/208-scourge-19.4.typ",
+          "interlude": false,
+          "words": 5578
+        },
+        {
+          "index": 209,
+          "title": "Scourge 19.5",
+          "file": "chapters/209-scourge-19.5.typ",
+          "interlude": false,
+          "words": 6880
+        },
+        {
+          "index": 210,
+          "title": "Scourge 19.6",
+          "file": "chapters/210-scourge-19.6.typ",
+          "interlude": false,
+          "words": 6165
+        },
+        {
+          "index": 211,
+          "title": "Scourge 19.7",
+          "file": "chapters/211-scourge-19.7.typ",
+          "interlude": false,
+          "words": 8399
+        },
+        {
+          "index": 212,
+          "title": "Interlude 19 (Donation Bonus #2)",
+          "file": "chapters/212-interlude-19-donation-bonus-2.typ",
+          "interlude": true,
+          "words": 5912
+        },
+        {
+          "index": 213,
+          "title": "Interlude 19",
+          "file": "chapters/213-interlude-19.typ",
+          "interlude": true,
+          "words": 8736
+        }
+      ],
+      "words": 67600
+    },
+    {
+      "number": 20,
+      "name": "Chrysalis",
+      "chapters": [
+        {
+          "index": 214,
+          "title": "Chrysalis 20.1",
+          "file": "chapters/214-chrysalis-20.1.typ",
+          "interlude": false,
+          "words": 6605
+        },
+        {
+          "index": 215,
+          "title": "Chrysalis 20.2",
+          "file": "chapters/215-chrysalis-20.2.typ",
+          "interlude": false,
+          "words": 6304
+        },
+        {
+          "index": 216,
+          "title": "Chrysalis 20.3",
+          "file": "chapters/216-chrysalis-20.3.typ",
+          "interlude": false,
+          "words": 5676
+        },
+        {
+          "index": 217,
+          "title": "Chrysalis 20.4",
+          "file": "chapters/217-chrysalis-20.4.typ",
+          "interlude": false,
+          "words": 5154
+        },
+        {
+          "index": 218,
+          "title": "Chrysalis 20.5",
+          "file": "chapters/218-chrysalis-20.5.typ",
+          "interlude": false,
+          "words": 6606
+        },
+        {
+          "index": 219,
+          "title": "Interlude 20 (Donation Bonus #1)",
+          "file": "chapters/219-interlude-20-donation-bonus-1.typ",
+          "interlude": true,
+          "words": 6330
+        },
+        {
+          "index": 220,
+          "title": "Interlude 20",
+          "file": "chapters/220-interlude-20.typ",
+          "interlude": true,
+          "words": 7388
+        }
+      ],
+      "words": 44063
+    },
+    {
+      "number": 21,
+      "name": "Imago",
+      "chapters": [
+        {
+          "index": 221,
+          "title": "Imago 21.1",
+          "file": "chapters/221-imago-21.1.typ",
+          "interlude": false,
+          "words": 5824
+        },
+        {
+          "index": 222,
+          "title": "Imago 21.2",
+          "file": "chapters/222-imago-21.2.typ",
+          "interlude": false,
+          "words": 5215
+        },
+        {
+          "index": 223,
+          "title": "Imago 21.3",
+          "file": "chapters/223-imago-21.3.typ",
+          "interlude": false,
+          "words": 6011
+        },
+        {
+          "index": 224,
+          "title": "Imago 21.4",
+          "file": "chapters/224-imago-21.4.typ",
+          "interlude": false,
+          "words": 6148
+        },
+        {
+          "index": 225,
+          "title": "Imago 21.5",
+          "file": "chapters/225-imago-21.5.typ",
+          "interlude": false,
+          "words": 6175
+        },
+        {
+          "index": 226,
+          "title": "Imago 21.6",
+          "file": "chapters/226-imago-21.6.typ",
+          "interlude": false,
+          "words": 8130
+        },
+        {
+          "index": 227,
+          "title": "Imago 21.7",
+          "file": "chapters/227-imago-21.7.typ",
+          "interlude": false,
+          "words": 4571
+        },
+        {
+          "index": 228,
+          "title": "Interlude 21 (Donation Bonus #1)",
+          "file": "chapters/228-interlude-21-donation-bonus-1.typ",
+          "interlude": true,
+          "words": 7094
+        },
+        {
+          "index": 229,
+          "title": "Interlude 21",
+          "file": "chapters/229-interlude-21.typ",
+          "interlude": true,
+          "words": 8180
+        }
+      ],
+      "words": 57348
+    },
+    {
+      "number": 22,
+      "name": "Cell",
+      "chapters": [
+        {
+          "index": 230,
+          "title": "Cell 22.1",
+          "file": "chapters/230-cell-22.1.typ",
+          "interlude": false,
+          "words": 8242
+        },
+        {
+          "index": 231,
+          "title": "Cell 22.2",
+          "file": "chapters/231-cell-22.2.typ",
+          "interlude": false,
+          "words": 6834
+        },
+        {
+          "index": 232,
+          "title": "Cell 22.3",
+          "file": "chapters/232-cell-22.3.typ",
+          "interlude": false,
+          "words": 7570
+        },
+        {
+          "index": 233,
+          "title": "Cell 22.4",
+          "file": "chapters/233-cell-22.4.typ",
+          "interlude": false,
+          "words": 7961
+        },
+        {
+          "index": 234,
+          "title": "Cell 22.5",
+          "file": "chapters/234-cell-22.5.typ",
+          "interlude": false,
+          "words": 5816
+        },
+        {
+          "index": 235,
+          "title": "Cell 22.6",
+          "file": "chapters/235-cell-22.6.typ",
+          "interlude": false,
+          "words": 5859
+        },
+        {
+          "index": 236,
+          "title": "Interlude 22",
+          "file": "chapters/236-interlude-22.typ",
+          "interlude": true,
+          "words": 7767
+        },
+        {
+          "index": 237,
+          "title": "Interlude 22 (Donation Bonus #1)",
+          "file": "chapters/237-interlude-22-donation-bonus-1.typ",
+          "interlude": true,
+          "words": 9350
+        }
+      ],
+      "words": 59399
+    },
+    {
+      "number": 23,
+      "name": "Drone",
+      "chapters": [
+        {
+          "index": 238,
+          "title": "Drone 23.1",
+          "file": "chapters/238-drone-23.1.typ",
+          "interlude": false,
+          "words": 9919
+        },
+        {
+          "index": 239,
+          "title": "Drone 23.2",
+          "file": "chapters/239-drone-23.2.typ",
+          "interlude": false,
+          "words": 9045
+        },
+        {
+          "index": 240,
+          "title": "Drone 23.3",
+          "file": "chapters/240-drone-23.3.typ",
+          "interlude": false,
+          "words": 5489
+        },
+        {
+          "index": 241,
+          "title": "Drone 23.4",
+          "file": "chapters/241-drone-23.4.typ",
+          "interlude": false,
+          "words": 6707
+        },
+        {
+          "index": 242,
+          "title": "Drone 23.5",
+          "file": "chapters/242-drone-23.5.typ",
+          "interlude": false,
+          "words": 7359
+        },
+        {
+          "index": 243,
+          "title": "Interlude 23",
+          "file": "chapters/243-interlude-23.typ",
+          "interlude": true,
+          "words": 7558
+        }
+      ],
+      "words": 46077
+    },
+    {
+      "number": 24,
+      "name": "Crushed",
+      "chapters": [
+        {
+          "index": 244,
+          "title": "Crushed 24.1",
+          "file": "chapters/244-crushed-24.1.typ",
+          "interlude": false,
+          "words": 7380
+        },
+        {
+          "index": 245,
+          "title": "Crushed 24.2",
+          "file": "chapters/245-crushed-24.2.typ",
+          "interlude": false,
+          "words": 7782
+        },
+        {
+          "index": 246,
+          "title": "Crushed 24.3",
+          "file": "chapters/246-crushed-24.3.typ",
+          "interlude": false,
+          "words": 8349
+        },
+        {
+          "index": 247,
+          "title": "Crushed 24.4",
+          "file": "chapters/247-crushed-24.4.typ",
+          "interlude": false,
+          "words": 9361
+        },
+        {
+          "index": 248,
+          "title": "Crushed 24.5",
+          "file": "chapters/248-crushed-24.5.typ",
+          "interlude": false,
+          "words": 6709
+        },
+        {
+          "index": 249,
+          "title": "Interlude 24",
+          "file": "chapters/249-interlude-24.typ",
+          "interlude": true,
+          "words": 10212
+        },
+        {
+          "index": 250,
+          "title": "Interlude 24 (Donation Bonus #1)",
+          "file": "chapters/250-interlude-24-donation-bonus-1.typ",
+          "interlude": true,
+          "words": 7334
+        }
+      ],
+      "words": 57127
+    },
+    {
+      "number": 25,
+      "name": "Scarab",
+      "chapters": [
+        {
+          "index": 251,
+          "title": "Scarab 25.1",
+          "file": "chapters/251-scarab-25.1.typ",
+          "interlude": false,
+          "words": 6342
+        },
+        {
+          "index": 252,
+          "title": "Scarab 25.2",
+          "file": "chapters/252-scarab-25.2.typ",
+          "interlude": false,
+          "words": 5421
+        },
+        {
+          "index": 253,
+          "title": "Scarab 25.3",
+          "file": "chapters/253-scarab-25.3.typ",
+          "interlude": false,
+          "words": 11363
+        },
+        {
+          "index": 254,
+          "title": "Scarab 25.4",
+          "file": "chapters/254-scarab-25.4.typ",
+          "interlude": false,
+          "words": 7334
+        },
+        {
+          "index": 255,
+          "title": "Scarab 25.5",
+          "file": "chapters/255-scarab-25.5.typ",
+          "interlude": false,
+          "words": 7539
+        },
+        {
+          "index": 256,
+          "title": "Scarab 25.6",
+          "file": "chapters/256-scarab-25.6.typ",
+          "interlude": false,
+          "words": 8349
+        },
+        {
+          "index": 257,
+          "title": "Interlude 25",
+          "file": "chapters/257-interlude-25.typ",
+          "interlude": true,
+          "words": 9839
+        }
+      ],
+      "words": 56187
+    },
+    {
+      "number": 26,
+      "name": "Sting",
+      "chapters": [
+        {
+          "index": 258,
+          "title": "Sting 26.1",
+          "file": "chapters/258-sting-26.1.typ",
+          "interlude": false,
+          "words": 7305
+        },
+        {
+          "index": 259,
+          "title": "Sting 26.2",
+          "file": "chapters/259-sting-26.2.typ",
+          "interlude": false,
+          "words": 8205
+        },
+        {
+          "index": 260,
+          "title": "Sting 26.3",
+          "file": "chapters/260-sting-26.3.typ",
+          "interlude": false,
+          "words": 10038
+        },
+        {
+          "index": 261,
+          "title": "Interlude 26 (Donation Bonus #1)",
+          "file": "chapters/261-interlude-26-donation-bonus-1.typ",
+          "interlude": true,
+          "words": 7670
+        },
+        {
+          "index": 262,
+          "title": "Sting 26.4",
+          "file": "chapters/262-sting-26.4.typ",
+          "interlude": false,
+          "words": 9446
+        },
+        {
+          "index": 263,
+          "title": "Sting 26.5",
+          "file": "chapters/263-sting-26.5.typ",
+          "interlude": false,
+          "words": 7482
+        },
+        {
+          "index": 264,
+          "title": "Sting 26.6",
+          "file": "chapters/264-sting-26.6.typ",
+          "interlude": false,
+          "words": 8788
+        },
+        {
+          "index": 265,
+          "title": "Interlude 26a",
+          "file": "chapters/265-interlude-26a.typ",
+          "interlude": true,
+          "words": 8276
+        },
+        {
+          "index": 266,
+          "title": "Interlude 26b",
+          "file": "chapters/266-interlude-26b.typ",
+          "interlude": true,
+          "words": 8478
+        },
+        {
+          "index": 267,
+          "title": "Interlude 26",
+          "file": "chapters/267-interlude-26.typ",
+          "interlude": true,
+          "words": 10915
+        }
+      ],
+      "words": 86603
+    },
+    {
+      "number": 27,
+      "name": "Extinction",
+      "chapters": [
+        {
+          "index": 268,
+          "title": "Extinction 27.1",
+          "file": "chapters/268-extinction-27.1.typ",
+          "interlude": false,
+          "words": 6410
+        },
+        {
+          "index": 269,
+          "title": "Extinction 27.2",
+          "file": "chapters/269-extinction-27.2.typ",
+          "interlude": false,
+          "words": 7325
+        },
+        {
+          "index": 270,
+          "title": "Extinction 27.3",
+          "file": "chapters/270-extinction-27.3.typ",
+          "interlude": false,
+          "words": 7925
+        },
+        {
+          "index": 271,
+          "title": "Extinction 27.4",
+          "file": "chapters/271-extinction-27.4.typ",
+          "interlude": false,
+          "words": 7079
+        },
+        {
+          "index": 272,
+          "title": "Extinction 27.5",
+          "file": "chapters/272-extinction-27.5.typ",
+          "interlude": false,
+          "words": 7954
+        },
+        {
+          "index": 273,
+          "title": "Interlude 27",
+          "file": "chapters/273-interlude-27.typ",
+          "interlude": true,
+          "words": 8669
+        },
+        {
+          "index": 274,
+          "title": "Interlude 27b",
+          "file": "chapters/274-interlude-27b.typ",
+          "interlude": true,
+          "words": 5
+        }
+      ],
+      "words": 45367
+    },
+    {
+      "number": 28,
+      "name": "Cockroaches",
+      "chapters": [
+        {
+          "index": 275,
+          "title": "Cockroaches 28.1",
+          "file": "chapters/275-cockroaches-28.1.typ",
+          "interlude": false,
+          "words": 7707
+        },
+        {
+          "index": 276,
+          "title": "Cockroaches 28.2",
+          "file": "chapters/276-cockroaches-28.2.typ",
+          "interlude": false,
+          "words": 6073
+        },
+        {
+          "index": 277,
+          "title": "Cockroaches 28.3",
+          "file": "chapters/277-cockroaches-28.3.typ",
+          "interlude": false,
+          "words": 6333
+        },
+        {
+          "index": 278,
+          "title": "Cockroaches 28.4",
+          "file": "chapters/278-cockroaches-28.4.typ",
+          "interlude": false,
+          "words": 6988
+        },
+        {
+          "index": 279,
+          "title": "Cockroaches 28.5",
+          "file": "chapters/279-cockroaches-28.5.typ",
+          "interlude": false,
+          "words": 7339
+        },
+        {
+          "index": 280,
+          "title": "Cockroaches 28.6",
+          "file": "chapters/280-cockroaches-28.6.typ",
+          "interlude": false,
+          "words": 7905
+        },
+        {
+          "index": 281,
+          "title": "Interlude 28",
+          "file": "chapters/281-interlude-28.typ",
+          "interlude": true,
+          "words": 8334
+        }
+      ],
+      "words": 50679
+    },
+    {
+      "number": 29,
+      "name": "Venom",
+      "chapters": [
+        {
+          "index": 282,
+          "title": "Venom 29.1",
+          "file": "chapters/282-venom-29.1.typ",
+          "interlude": false,
+          "words": 7096
+        },
+        {
+          "index": 283,
+          "title": "Venom 29.2",
+          "file": "chapters/283-venom-29.2.typ",
+          "interlude": false,
+          "words": 7525
+        },
+        {
+          "index": 284,
+          "title": "Venom 29.3",
+          "file": "chapters/284-venom-29.3.typ",
+          "interlude": false,
+          "words": 6519
+        },
+        {
+          "index": 285,
+          "title": "Venom 29.4",
+          "file": "chapters/285-venom-29.4.typ",
+          "interlude": false,
+          "words": 6532
+        },
+        {
+          "index": 286,
+          "title": "Venom 29.5",
+          "file": "chapters/286-venom-29.5.typ",
+          "interlude": false,
+          "words": 7418
+        },
+        {
+          "index": 287,
+          "title": "Venom 29.6",
+          "file": "chapters/287-venom-29.6.typ",
+          "interlude": false,
+          "words": 6338
+        },
+        {
+          "index": 288,
+          "title": "Venom 29.7",
+          "file": "chapters/288-venom-29.7.typ",
+          "interlude": false,
+          "words": 8237
+        },
+        {
+          "index": 289,
+          "title": "Venom 29.8",
+          "file": "chapters/289-venom-29.8.typ",
+          "interlude": false,
+          "words": 7299
+        },
+        {
+          "index": 290,
+          "title": "Venom 29.9",
+          "file": "chapters/290-venom-29.9.typ",
+          "interlude": false,
+          "words": 6814
+        },
+        {
+          "index": 291,
+          "title": "Interlude 29",
+          "file": "chapters/291-interlude-29.typ",
+          "interlude": true,
+          "words": 9931
+        }
+      ],
+      "words": 73709
+    },
+    {
+      "number": 30,
+      "name": "Speck",
+      "chapters": [
+        {
+          "index": 292,
+          "title": "Speck 30.1",
+          "file": "chapters/292-speck-30.1.typ",
+          "interlude": false,
+          "words": 6764
+        },
+        {
+          "index": 293,
+          "title": "Speck 30.2",
+          "file": "chapters/293-speck-30.2.typ",
+          "interlude": false,
+          "words": 7506
+        },
+        {
+          "index": 294,
+          "title": "Speck 30.3",
+          "file": "chapters/294-speck-30.3.typ",
+          "interlude": false,
+          "words": 8208
+        },
+        {
+          "index": 295,
+          "title": "Speck 30.4",
+          "file": "chapters/295-speck-30.4.typ",
+          "interlude": false,
+          "words": 7901
+        },
+        {
+          "index": 296,
+          "title": "Speck 30.5",
+          "file": "chapters/296-speck-30.5.typ",
+          "interlude": false,
+          "words": 8738
+        },
+        {
+          "index": 297,
+          "title": "Speck 30.6",
+          "file": "chapters/297-speck-30.6.typ",
+          "interlude": false,
+          "words": 9544
+        },
+        {
+          "index": 298,
+          "title": "Speck 30.7",
+          "file": "chapters/298-speck-30.7.typ",
+          "interlude": false,
+          "words": 7153
+        }
+      ],
+      "words": 55814
+    },
+    {
+      "number": 31,
+      "name": "Teneral",
+      "chapters": [
+        {
+          "index": 299,
+          "title": "Teneral e.1",
+          "file": "chapters/299-teneral-e.1.typ",
+          "interlude": false,
+          "words": 7204
+        },
+        {
+          "index": 300,
+          "title": "Teneral e.2",
+          "file": "chapters/300-teneral-e.2.typ",
+          "interlude": false,
+          "words": 7836
+        },
+        {
+          "index": 301,
+          "title": "Teneral e.3",
+          "file": "chapters/301-teneral-e.3.typ",
+          "interlude": false,
+          "words": 9029
+        },
+        {
+          "index": 302,
+          "title": "Teneral e.4",
+          "file": "chapters/302-teneral-e.4.typ",
+          "interlude": false,
+          "words": 7191
+        },
+        {
+          "index": 303,
+          "title": "Teneral e.5",
+          "file": "chapters/303-teneral-e.5.typ",
+          "interlude": false,
+          "words": 8034
+        },
+        {
+          "index": 304,
+          "title": "Interlude: End",
+          "file": "chapters/304-interlude-end.typ",
+          "interlude": true,
+          "words": 7952
+        }
+      ],
+      "words": 47246
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+# Print-on-demand profiles. Lengths in mm.
+# spine width = pages * spine-per-page + spine-extra, unless spine-table is given
+# (rows of [max-pages, width]; first row whose max-pages >= page count wins).
+# Values marked "unverified" still need checking against the printer's own
+# cover calculator before ordering.
+
+["lulu-casewrap-us-trade"]
+name = "Lulu Hardcover Casewrap, US Trade 6×9 in"
+trim-width = 152.4
+trim-height = 228.6
+bleed = 3.175
+# board wrap around the cover edges (unverified)
+wrap = 19.05
+# area left and right of the spine that folds into the hinge (unverified)
+hinge = 0.0
+spine-per-page = 0.0572  # unverified
+spine-extra = 6.35      # unverified
+inside-margin = 22.0
+outside-margin = 14.0
+top-margin = 17.0
+bottom-margin = 20.0
+max-pages = 800
