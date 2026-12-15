@@ -29,7 +29,7 @@ byline-from = 4             # volume whose spine the author name starts on
 byline-inset = 3.2
 byline-split-after = 4      # letters of the name on that spine (WILD|BOW)
 number-font = "Rubik Dirt"
-number-size = 14.0
+number-size = 17.0
 number-y = 18.0
 
 [front]
