@@ -13,7 +13,7 @@ You are viewing: \
 • Threads and private messages are ordered chronologically. \
 You have six infractions and two warnings. You were last banned on September 03, 2010. Your probationary status expires in 63 days, on September 07, 2011.
 
-#scenebreak()
+#hidden[■]
 
 ♦ #strong[Topic: What the Fuck Happened? \
 In: Boards ► ]#strong[News ► Events ►America \
@@ -93,7 +93,7 @@ I’m going to get called a tinfoil hat, but what about that thing where the guy
 
 #strong[End of Page. #underline[1], #underline[2], #underline[3], #underline[4], #underline[5] … #underline[241], 242, #underline[243]]
 
-#scenebreak()
+#hidden[■]
 
 #strong[♦ Private message from GstringGirl:]
 
@@ -108,7 +108,7 @@ I’m going to get called a tinfoil hat, but what about that thing where the guy
 #strong[GstringGirl \*New Message\*: ]Oh. Wow. My parents are really strict, so I don’t think I’ll be able to. \
 #strong[GstringGirl \*New Message\*: ]You haven’t replied, so I sent you a text. I can’t receive texts back, so PM me, plz.]
 
-#scenebreak()
+#hidden[■]
 
 ♦ #strong[Topic: The Ground Zero Badge \
 In: Boards ► ]#strong[Places ► America ►Brockton Bay ►Ground Zero (Private Board) \
@@ -172,7 +172,7 @@ You fuckers make me sick, like you can pretend to be all cool by being one of th
 
 #strong[End of Page. #underline[1], #underline[2], #underline[3], 4]
 
-#scenebreak()
+#hidden[■]
 
 ♦ #strong[Topic: Legend Leaves the Protectorate \
 In: Boards ► ]#strong[Teams ► Protectorate \
@@ -236,7 +236,7 @@ Replied on July 6th, 2011: \
 
 #strong[End of Page. 1, 2, 3, 4, 5 … 1172, 1173, 1174 … 1180]
 
-#scenebreak()
+#hidden[■]
 
 ♦ #strong[Topic: The Endbringers, Thread XXXIV \
 In: Boards ► ]#strong[World News ► Main \
@@ -306,7 +306,7 @@ Sorry to continue derailing thread, but Bitch apparently has a slice of the more
 #strong[End of Page. #underline[1], #underline[2], #underline[3], #underline[4], #underline[5] … #underline[23], 24, #underline[25] \
 ]
 
-#scenebreak()
+#hidden[■]
 
 ♦ #strong[Topic: Hypothetically, if I wanted to become a henchman… \
 ]#strong[#strong[In: Boards ► ]#strong[Places ► America ►Brockton Bay ]► Teams ► Undersiders \
@@ -346,7 +346,7 @@ All good, my man. All good.]
 
 #strong[End of Page. 1]
 
-#scenebreak()
+#hidden[■]
 
 ♦ #strong[Private Messages#strong[ from GstringGirl:]]
 
@@ -356,7 +356,7 @@ GstringGirl \*New Message\*:] my phone broke so i’m messaging you here. you ha
 #strong[GstringGirl] #strong[\*New Message\*]: theres a reason i cant send a photo but i don’t want to have to explain,., cant we just go back to the way things were? \
 #strong[GstringGirl \*New Message\*: ]😦]
 
-#scenebreak()
+#hidden[■]
 
 ♦ #strong[Topic: Who’d you lose? \
 In: Boards ► ]#strong[Places ► America ►Brockton Bay Discussion (Public Board) \
@@ -400,7 +400,7 @@ Nc plz.]
 #strong[End of Page. #underline[1], #underline[2], #underline[3], #underline[4], #underline[5] … #underline[16], 17 \
 ]
 
-#scenebreak()
+#hidden[■]
 
 ♦ #strong[Topic: Skitter \
 #strong[ In: Boards ► ]#strong[Places ► America ►Brockton Bay Discussion (Public Board)] \

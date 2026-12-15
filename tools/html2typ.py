@@ -18,6 +18,9 @@ SRC = ROOT / "html"
 OUT = ROOT / "content"
 
 SCENE_BREAK = "#scenebreak()"
+# The author painted some markers white: a gap between forum threads, not a scene change.
+HIDDEN_BREAK = "#hidden[■]"
+BREAKS = (SCENE_BREAK, HIDDEN_BREAK)
 
 # Typst markup characters that must not reach the output unescaped.
 ESCAPE_ALWAYS = set('\\#$*_`<>@[]~/')
@@ -82,6 +85,10 @@ def style_of(node):
     return {k.strip(): v.strip() for k, v in (p.split(":", 1) for p in st.split(";") if ":" in p)}
 
 
+def is_white(node):
+    return style_of(node).get("color", "").lower() in ("#ffffff", "#fff", "white")
+
+
 INLINE_WRAP = {
     "em": "emph",
     "i": "emph",
@@ -113,7 +120,7 @@ def render_inline(node) -> str:
             fn = INLINE_WRAP[tag]
         elif tag == "span" and st.get("text-decoration") == "underline":
             fn = "underline"
-        elif tag == "span" and st.get("color", "").lower() in ("#ffffff", "#fff", "white"):
+        elif tag == "span" and is_white(c):
             fn = "hidden"
         else:
             fn = None
@@ -149,16 +156,18 @@ def finish_paragraph(s: str) -> str:
     return s
 
 
-def is_scene_break(text: str) -> bool:
-    t = text.replace("\u00a0", " ").strip()
-    return t == "" or set(t) <= {"■", " "}
+def is_break_marker(text: str) -> bool:
+    return set("".join(text.split())) == {"■"}
 
 
 def convert_block(node, out):
     tag = node.tag
     if tag in ("p", "address"):
-        if is_scene_break(node.text()):
-            out.append(SCENE_BREAK)
+        if not node.text().strip():
+            # remains of the site's previous/next links, never a scene break
+            return
+        if is_break_marker(node.text()):
+            out.append(HIDDEN_BREAK if any(is_white(n) for n in walk(node)) else SCENE_BREAK)
             return
         body = finish_paragraph(render_inline(node))
         st = style_of(node)
@@ -200,13 +209,13 @@ def convert_file(path: Path):
     title = html.unescape(next(n for n in walk(tb.root) if n.tag == "h1").text()).strip()
     blocks = []
     convert_block(body, blocks)
-    # collapse runs of scene breaks and strip them at both ends
+    # collapse runs of breaks and strip them at both ends
     cleaned = []
     for b in blocks:
-        if b == SCENE_BREAK and (not cleaned or cleaned[-1] == SCENE_BREAK):
+        if b in BREAKS and (not cleaned or cleaned[-1] in BREAKS):
             continue
         cleaned.append(b)
-    while cleaned and cleaned[-1] == SCENE_BREAK:
+    while cleaned and cleaned[-1] in BREAKS:
         cleaned.pop()
     words = sum(len(re.findall(r"[\w’']+", html.unescape(re.sub(r"<[^>]+>", " ", b)))) for b in cleaned)
     return title, cleaned, words
