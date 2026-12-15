@@ -160,11 +160,23 @@ def is_break_marker(text: str) -> bool:
     return set("".join(text.split())) == {"■"}
 
 
+def is_nav_link(node) -> bool:
+    """A paragraph that holds nothing but a link to another page of the serial."""
+    links = [n for n in walk(node) if n.tag == "a"]
+    return (
+        len(links) == 1
+        and links[0].text().strip() == node.text().strip()
+        and re.match(r"https?://(wildbow|parahumans)\.wordpress\.com/\d{4}/", links[0].attrs.get("href", "")) is not None
+    )
+
+
 def convert_block(node, out):
     tag = node.tag
     if tag in ("p", "address"):
         if not node.text().strip():
             # remains of the site's previous/next links, never a scene break
+            return
+        if is_nav_link(node):
             return
         if is_break_marker(node.text()):
             out.append(HIDDEN_BREAK if any(is_white(n) for n in walk(node)) else SCENE_BREAK)
