@@ -1,17 +1,5 @@
 __pycache__/
 *.pyc
-html2latex/h2l_env/
 
-*.aux
-*.log
-*.out
-*.toc
-*.lof
-*.lot
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.synctex(busy)
-*.bbl
-*.blg
-*.xdv
+/out/
+/build/
