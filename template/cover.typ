@@ -1,0 +1,224 @@
+// Full cover wrap (back + spine + front) of one volume.
+// typst compile --root . --font-path fonts --input volume=1 --input spines='{"1":40.5,...}' template/cover.typ
+//
+// All spines together form one panorama: volume N shows the slice of it that
+// starts at the summed spine widths of volumes 1..N-1. That is why every
+// volume's spine width is needed, not just this one's.
+
+#let cfg = toml("/book.toml")
+#let printers = toml("/printers.toml")
+#let design = toml("/cover.toml")
+
+#let vol-no = int(sys.inputs.at("volume", default: "1"))
+#let vol = cfg.volume.find(v => v.number == vol-no)
+#let printer = printers.at(cfg.layout.printer)
+#let roman(n) = numbering("I", n)
+#let mm(x) = x * 1mm
+
+#let spines = {
+  let raw = json(bytes(sys.inputs.at("spines", default: "{}")))
+  let d = (:)
+  for v in cfg.volume {
+    d.insert(str(v.number), raw.at(str(v.number), default: 35.0))
+  }
+  d
+}
+#let spine-w(n) = mm(spines.at(str(n)))
+#let spine-offset(n) = cfg.volume.filter(v => v.number < n).map(v => spine-w(v.number)).sum(default: 0mm)
+#let panorama-width = cfg.volume.map(v => spine-w(v.number)).sum()
+
+// ---------------------------------------------------------------- geometry
+#let bleed = mm(printer.bleed)
+#let wrap = mm(printer.at("wrap", default: 0.0))
+#let hinge = mm(printer.at("hinge", default: 0.0))
+#let trim-w = mm(printer.trim-width)
+#let trim-h = mm(printer.trim-height)
+#let edge = bleed + wrap
+#let spine = spine-w(vol-no)
+
+#let total-w = 2 * (edge + trim-w + hinge) + spine
+#let total-h = trim-h + 2 * edge
+#let back-x = edge
+#let spine-x = edge + trim-w + hinge
+#let front-x = spine-x + spine + hinge
+// visible spine panel including the hinge grooves
+#let spine-panel-x = spine-x - hinge
+#let spine-panel-w = spine + 2 * hinge
+
+#let show-guides = sys.inputs.at("guides", default: "false") == "true"
+
+#set page(width: total-w, height: total-h, margin: 0pt)
+#set text(font: "EB Garamond")
+
+// ---------------------------------------------------------------- helpers
+#let art(path, width: auto, height: auto, fit: "cover", label: "") = {
+  if path == "" or path == none {
+    rect(width: width, height: height, fill: luma(200), stroke: none, align(center + horizon, text(
+      fill: luma(90),
+      size: 10pt,
+      "missing art: " + label,
+    )))
+  } else {
+    image("/" + path, width: width, height: height, fit: fit)
+  }
+}
+
+#let background(width, height) = {
+  if design.background != "" {
+    image("/" + design.background, width: width, height: height, fit: "cover")
+  } else {
+    rect(width: width, height: height, fill: luma(244), stroke: none)
+  }
+}
+
+#let design-white() = rgb(design.paper-color)
+
+#let fade(height, from: top) = rect(
+  width: 100%,
+  height: height,
+  stroke: none,
+  fill: gradient.linear(
+    design-white().transparentize(100%),
+    design-white(),
+    angle: if from == top { 90deg } else { 270deg },
+  ),
+)
+
+
+// ---------------------------------------------------------------- panorama
+// Everything that spans the spines, positioned in panorama coordinates
+// (x = 0 is the left edge of volume 1's spine, y = 0 the top trim edge).
+#let panorama() = {
+  let pano = design.panorama
+  let h = trim-h
+  // skyline along the bottom of all spines
+  if pano.skyline != "" {
+    place(bottom + left, dy: edge, image("/" + pano.skyline, width: panorama-width, height: mm(pano.skyline-height) + edge, fit: "cover"))
+  }
+  // character art on the last spines
+  let from = spine-offset(pano.character-from)
+  let char-w = panorama-width - from
+  if pano.character != "" {
+    place(top + left, dx: from + mm(pano.character-dx), dy: mm(pano.character-dy), image(
+      "/" + pano.character,
+      width: char-w + mm(pano.character-extra-width),
+    ))
+  }
+  // big title across the first spines
+  let t-from = spine-offset(pano.title-from) + mm(pano.title-inset)
+  let t-to = spine-offset(pano.title-to + 1) - mm(pano.title-inset)
+  let t-w = t-to - t-from
+  context {
+    let probe = measure(text(font: pano.title-font, weight: pano.title-weight, size: 100pt, upper(cfg.book.title)))
+    let size = 100pt * (t-w / probe.width)
+    place(top + left, dx: t-from, dy: mm(pano.title-y), block(width: t-w)[
+      #set par(leading: 0pt, spacing: 0pt)
+      #text(font: pano.title-font, weight: pano.title-weight, size: size, fill: rgb(pano.title-color), top-edge: "cap-height", bottom-edge: "baseline", upper(cfg.book.title))
+      #v(mm(pano.byline-gap))
+      #align(right, text(
+        font: pano.title-font,
+        weight: pano.title-weight,
+        size: size * pano.byline-scale,
+        fill: rgb(pano.title-color),
+        top-edge: "cap-height",
+        bottom-edge: "baseline",
+        upper("By " + cfg.book.author-short),
+      ))
+    ])
+  }
+  // volume numbers, centred on each spine
+  for v in cfg.volume {
+    place(top + left, dx: spine-offset(v.number), dy: mm(pano.number-y), box(width: spine-w(v.number), align(
+      center,
+      text(font: pano.number-font, size: mm(pano.number-size), fill: rgb(pano.title-color), str(v.number)),
+    )))
+  }
+}
+
+#let spine-slice() = {
+  let overlap = mm(design.panorama.overlap)
+  let x0 = spine-panel-x - overlap
+  let w = spine-panel-w + 2 * overlap
+  place(top + left, dx: x0, dy: 0pt, box(width: w, height: total-h, clip: true, {
+    place(top + left, dx: -(spine-offset(vol-no) - hinge - overlap), dy: edge, box(
+      width: panorama-width,
+      height: trim-h,
+      panorama(),
+    ))
+  }))
+}
+
+// ---------------------------------------------------------------- front
+#let front() = {
+  let f = design.front
+  let x = front-x + mm(f.art-inset-x)
+  let w = trim-w - mm(f.art-inset-x) - mm(f.art-inset-x)
+  let y = edge + mm(f.art-inset-top)
+  let h = trim-h - mm(f.art-inset-top) - mm(f.art-inset-bottom)
+  place(top + left, dx: x, dy: y, box(width: w, height: h, clip: true, {
+    art(vol.front-art, width: w, height: h, label: "front " + str(vol-no))
+    place(bottom, fade(h * f.fade))
+  }))
+  context {
+    let title = upper(vol.title)
+    let max-w = trim-w * f.title-max-width
+    let probe = measure(text(font: f.title-font, size: mm(f.title-size), title))
+    let size = if probe.width > max-w { mm(f.title-size) * (max-w / probe.width) } else { mm(f.title-size) }
+    place(top + left, dx: front-x, dy: edge + trim-h - mm(f.title-bottom), box(width: trim-w, align(
+      center,
+      text(font: f.title-font, size: size, fill: rgb(f.title-color), title),
+    )))
+  }
+}
+
+// ---------------------------------------------------------------- back
+#let back() = {
+  let b = design.back
+  let x = back-x + mm(b.art-inset-x)
+  let w = trim-w - 2 * mm(b.art-inset-x)
+  let art-h = mm(b.art-height)
+  place(top + left, dx: x, dy: edge + mm(b.art-inset-top), box(width: w, height: art-h, clip: true, art(
+    vol.back-art,
+    width: w,
+    height: art-h,
+    label: "back " + str(vol-no),
+  )))
+  let first = vol.arcs.at(0)
+  let last = vol.arcs.at(1)
+  place(top + left, dx: back-x + mm(b.text-inset-x), dy: edge + mm(b.art-inset-top) + art-h + mm(b.symbol-gap), box(
+    width: trim-w - 2 * mm(b.text-inset-x),
+  )[
+    #set align(center)
+    #set par(justify: false, leading: 0.55em)
+    #set text(font: b.text-font, size: b.text-size * 1pt, fill: rgb(b.text-color))
+    #if design.symbol != "" { image("/" + design.symbol, height: mm(b.symbol-size)) }
+    #v(0.6em)
+    #cfg.book.blurb
+    #v(1em)
+    #set text(size: b.text-size * 1.12pt)
+    Book #roman(vol-no) \
+    Arcs #first–#last \
+    By #cfg.book.author
+    #v(0.8em)
+    Art by #vol.art-credits
+  ])
+}
+
+// ---------------------------------------------------------------- guides
+#let guides() = {
+  let s = 0.3pt + red
+  let v-line(x) = place(top + left, dx: x, line(start: (0pt, 0pt), end: (0pt, total-h), stroke: s))
+  let h-line(y) = place(top + left, dy: y, line(start: (0pt, 0pt), end: (total-w, 0pt), stroke: s))
+  for x in (edge, spine-x - hinge, spine-x, spine-x + spine, front-x, total-w - edge) { v-line(x) }
+  for y in (edge, total-h - edge) { h-line(y) }
+  let s2 = 0.3pt + blue
+  for x in (bleed, total-w - bleed) { place(top + left, dx: x, line(start: (0pt, 0pt), end: (0pt, total-h), stroke: s2)) }
+  for y in (bleed, total-h - bleed) { place(top + left, dy: y, line(start: (0pt, 0pt), end: (total-w, 0pt), stroke: s2)) }
+}
+
+// ---------------------------------------------------------------- page
+#place(top + left, background(total-w, total-h))
+#back()
+#front()
+#spine-slice()
+#if show-guides { guides() }

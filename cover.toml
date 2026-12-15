@@ -1,0 +1,51 @@
+# Cover design. Lengths in mm, measured from the trim edges of each panel.
+# Paths relative to the repository root; empty = placeholder.
+
+background = ""     # paper/cloud texture behind everything
+symbol = ""         # Worm symbol on the back cover
+paper-color = "#f4f4f4"
+
+[panorama]
+# elements spanning all spines (see template/cover.typ)
+overlap = 3.0               # how far the spine art reaches past the hinges
+skyline = ""
+skyline-height = 26.0
+character = ""              # character art on the last spines
+character-from = 6          # first volume whose spine shows the character
+character-dx = -8.0
+character-dy = 40.0
+character-extra-width = 10.0
+title-font = "Archivo"
+title-weight = 400  # Archivo Black registers as "Archivo" 400
+title-color = "#1e1e24"
+title-from = 1              # "WORM" spans these volumes' spines
+title-to = 5
+title-inset = 4.0
+title-y = 70.0
+byline-scale = 0.27
+byline-gap = 5.0
+number-font = "Rubik Dirt"
+number-size = 14.0
+number-y = 18.0
+
+[front]
+art-inset-x = 9.0
+art-inset-top = 9.0
+art-inset-bottom = 9.0
+fade = 0.28                 # share of the art height that fades to paper at the bottom
+title-font = "Rubik Dirt"
+title-size = 16.0          # cap, shrinks to title-max-width
+title-max-width = 0.8
+title-color = "#1e1e24"
+title-bottom = 30.0         # distance of the title's top from the bottom trim edge
+
+[back]
+art-inset-x = 9.0
+art-inset-top = 9.0
+art-height = 85.0
+symbol-gap = 6.0
+symbol-size = 12.0
+text-inset-x = 14.0
+text-font = "Patrick Hand SC"
+text-size = 13.0
+text-color = "#1e1e24"
