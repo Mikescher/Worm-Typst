@@ -12,7 +12,8 @@
 #let design = toml("/cover.toml")
 
 #let vol-no = int(sys.inputs.at("volume", default: "1"))
-#let vol = cfg.volume.find(v => v.number == vol-no)
+// overrides: JSON object replacing fields of the volume, for trying out variants
+#let vol = cfg.volume.find(v => v.number == vol-no) + json(bytes(sys.inputs.at("overrides", default: "{}")))
 #let printer = printers.at(cfg.layout.printer)
 #let roman(n) = numbering("I", n)
 #let mm(x) = x * 1mm
