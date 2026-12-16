@@ -288,7 +288,7 @@ def main():
         return {"path": path, "img": image(path, width), "size": list(size) if size else None, **kw}
 
     generated = [
-        option(g["path"], volume=g["volume"], side=g["side"], title=g["title"], note=g["motif"], pick=bool(g.get("pick")))
+        option(g["path"], volume=g["volume"], side=g["side"], title=g["title"], note=g["motif"], pick=bool(g.get("pick")), variant=bool(g.get("variant")))
         for g in options["generated"]
     ]
     upscaled = [option(u["path"], size=u["size"]) for u in options["upscaled"]]
@@ -315,6 +315,8 @@ def main():
                 "img": image(path, 800),
                 "size": size,
                 "dpi": dpi(size, boxes[side], v.get(f"{side}-zoom", 1.0)),
+                "zoom": v.get(f"{side}-zoom", 1.0),
+                "focus": v.get(f"{side}-focus", [0.5, 0.5]),
             }
         entry["symbol"] = v.get("symbol", cfg["book"]["symbol"])
         image(entry["symbol"])

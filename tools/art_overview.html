@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Worm Artwork-Übersicht</title>
-<meta name="claude:search" content="Entscheidungsseite für einen privaten achtbändigen Druck des Webromans Worm: Vorder- und Rückseiten, Symbole, Klappentexte, Arc-Zitate und Szenen-Divider zum Auswählen, dazu gerenderte Umschläge, das Buchrücken-Panorama und eine Galerie aller gesammelten Bilder. Je Band gibt es eine kurze Zusammenfassung. Die Auswahl lässt sich als Text kopieren und wieder einfügen. Helle Papieroptik mit großen Titeln.">
+<meta name="claude:search" content="Entscheidungsseite für einen privaten achtbändigen Druck des Webromans Worm: Vorder- und Rückseiten, Symbole, Klappentexte, Arc-Zitate und Szenen-Divider zum Auswählen, dazu gerenderte Umschläge, das Buchrücken-Panorama und eine Galerie aller gesammelten Bilder. Je Band gibt es eine kurze Zusammenfassung. Die Auswahl bleibt im Browser gespeichert, steht unten im Überblick und lässt sich als Text kopieren, einfügen und zurücksetzen. Helle Papieroptik mit großen Titeln.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600&family=EB+Garamond:ital@0;1&family=Patrick+Hand+SC&family=Rubik+Dirt&display=swap">
 <style>
@@ -78,11 +78,22 @@ figcaption,.cap{font-size:14px;color:var(--mute);margin-top:6px}
 .bar{position:fixed;inset:auto 0 0 0;z-index:6;background:var(--ink);color:#fff;padding:10px max(4vw,16px);display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;font-size:15px}
 .bar div{display:flex;flex-wrap:wrap;gap:8px}
 .bar .btn{background:var(--acc);border-color:var(--acc);color:var(--ink)}
+.bar .btn:disabled{opacity:.45;cursor:default}
 .bar .btn.alt{background:transparent;border-color:#fff8;color:#fff}
 .paste{background:var(--card);border-radius:8px;padding:20px;width:min(92vw,760px)}
 .paste p{color:var(--ink);text-align:left;font-size:15px;margin:8px 0 12px}
 .paste textarea{width:100%;height:46vh;border:1px solid var(--line);border-radius:4px;display:block;margin-bottom:12px}
 .paste .btn.go{background:var(--ink);border-color:var(--ink);color:#fff}
+.sumwrap{max-width:2000px;margin:20px auto 0;overflow-x:auto}
+.sum{display:grid;grid-template-columns:repeat(8,minmax(178px,1fr));gap:12px;padding:3px 3px 12px}
+.sum h4{grid-column:1/-1;margin:14px 0 0}
+.sum h4 span{position:sticky;left:3px}
+.sum a{font-weight:600;text-underline-offset:3px}
+.sum .ph{border-radius:4px}
+.sum .ph.crop img{object-fit:cover}
+.sum .ph.s{background:#fff}
+.sum .ph.s img{padding:20%}
+.sum .q{background:var(--card);border-radius:4px;padding:12px;font:16px/1.35 "Patrick Hand SC",cursive}
 dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:96vh}
 dialog::backdrop{background:#000d}
 dialog img{max-width:96vw;max-height:86vh;margin:auto;background:#fff}
@@ -95,10 +106,10 @@ footer{font-size:14px;color:var(--mute)}
 <body>
 <header class="band"><div class="wrap hero">
  <div><h1>Worm in acht Bänden</h1>
- <p class="lede">Hier wählst du Bilder, Symbole, Texte und Zitate aus. Bei den Bildern ist der jetzige Stand vorausgewählt, sonst mein Favorit. Wenn du fertig bist, kopierst du unten die Auswahl und schickst sie mir. Mit „Auswahl einfügen“ lädst du eine kopierte Auswahl wieder und bearbeitest sie weiter.</p></div>
+ <p class="lede">Hier wählst du Bilder, Symbole, Texte und Zitate aus. Bei den Bildern ist der jetzige Stand vorausgewählt, sonst mein Favorit. Deine Auswahl bleibt in diesem Browser gespeichert. Wenn du fertig bist, kopierst du unten die Auswahl und schickst sie mir. Mit „Auswahl einfügen“ lädst du eine kopierte Auswahl wieder und bearbeitest sie weiter.</p></div>
  <figure><img data-k="spines" data-big alt="Alle acht Buchrücken nebeneinander mit WORM by Wildbow, einer Figur und einer Skyline"><figcaption>Neuer Stand der Rücken: O mittig geteilt, WILD auf Band 4, BOW auf Band 5, größere Zahlen.</figcaption></figure>
 </div></header>
-<nav><div><a href="#offen">Was offen ist</a><a href="#baende">Bände</a><a href="#zitate">Arc-Zitate</a><a href="#divider">Divider</a><a href="#scharf">Upscaling</a><a href="#galerie">Alle Bilder</a><a href="#referenz">Vorlage</a></div></nav>
+<nav><div><a href="#offen">Was offen ist</a><a href="#baende">Bände</a><a href="#zitate">Arc-Zitate</a><a href="#divider">Divider</a><a href="#scharf">Upscaling</a><a href="#galerie">Alle Bilder</a><a href="#referenz">Vorlage</a><a href="#auswahl">Deine Auswahl</a></div></nav>
 <section class="band" id="offen"><div class="wrap"><h2>Was du noch entscheiden musst</h2><div class="tbl"><table><thead><tr><th>Thema</th><th>Frage</th><th>Mein Vorschlag</th></tr></thead><tbody id="todo"></tbody></table></div></div></section>
 <section class="band" id="baende"><div class="wrap"><h2>Die acht Bände</h2><p class="lede">Je Band: kurz, was darin passiert (mit Spoilern), der Umschlag im jetzigen Stand, ein Umschlag aus meinen Favoriten, darunter alle Optionen. Ein Klick auf ein Bild vergrößert es.</p><div id="vols"></div></div></section>
 <section class="band" id="zitate"><div class="wrap"><h2>Zitate für die Arc-Seiten</h2><p class="lede">Alle Zitate stehen wörtlich im jeweiligen Arc. „Leichter Spoiler“ heißt: Das Zitat deutet etwas an, das erst im Arc passiert.</p><div id="arcs"></div></div></section>
@@ -106,8 +117,9 @@ footer{font-size:14px;color:var(--mute)}
 <section class="band" id="scharf"><div class="wrap"><h2>Hochskalierte Cover</h2><p class="lede">Ausschnitt in Druckgröße: links das Original einfach vergrößert, rechts die hochskalierte Fassung.</p><div class="opts" id="cmp" style="--w:420px;--r:2/1;margin-top:18px"></div></div></section>
 <section class="band" id="galerie"><div class="wrap"><h2>Alle Bilder in <code style="font-size:.8em">data/</code></h2><div class="chips" id="chips"></div><div class="opts" id="all" style="--w:190px;--r:1/1"></div></div></section>
 <section class="band" id="referenz"><div class="wrap"><h2>Vorlage: kkzinhos Druck</h2><div class="refs" id="refs"></div></div></section>
+<section class="band" id="auswahl"><div class="wrap"><h2>Deine Auswahl im Überblick</h2><p class="lede">Alles, was gerade ausgewählt ist, nebeneinander und im Ausschnitt wie auf dem Umschlag. Ein Klick auf den Bandnamen führt zu den Optionen.</p></div><div class="sumwrap" tabindex="0" role="region" aria-label="Auswahl im Überblick"><div class="sum" id="sum"></div></div></section>
 <footer class="band"><div class="wrap">Druckprofil: <span id="printer"></span>. Die Rechte an der Fan-Art liegen bei den Künstlern, an Worm bei John C. „Wildbow“ McCrae. Nur für private Exemplare.</div></footer>
-<div class="bar"><span id="count"></span><div><button type="button" class="btn alt" id="paste">Auswahl einfügen</button><button type="button" class="btn" id="copy">Auswahl kopieren</button></div></div>
+<div class="bar"><span id="count"></span><div><button type="button" class="btn alt" id="reset">Zurücksetzen</button><button type="button" class="btn alt" id="paste">Auswahl einfügen</button><button type="button" class="btn" id="copy">Auswahl kopieren</button></div></div>
 <dialog id="dlg"><button type="button" class="btn x">Schließen</button><div id="dlgBody"></div></dialog>
 <script>
 {
@@ -120,7 +132,7 @@ const hydrate = () => $$('img[data-k]:not([src])').forEach(i => IMG.has(i.datase
 const dpiTag = d => d == null ? '' : `<span class="tag ${d < 150 ? 'low' : d < 250 ? 'soft' : ''}">${d} dpi</span>`;
 const KEY = 'worm-print-choices-v1';
 const defaults = {}, labels = {};
-let chosen = {};
+let chosen = {}, undo = null, stored = true;
 try { chosen = JSON.parse(localStorage.getItem(KEY)) || {}; } catch {}
 const value = k => chosen[k] ?? defaults[k];
 
@@ -131,6 +143,26 @@ function opt(group, val, body, pick) {
 }
 const art = (o, side, title, note, pick, extra = '') => `<div class="ph" data-zoom>${img(o.img || o.thumb, title)}</div><div class="tx"><b>${esc(title)}</b><div>${pick ? '<span class="tag pick">Favorit</span>' : ''}${dpiTag(o.dpi?.[side] ?? o.dpi)}</div>${note ? `<div class="m">${esc(note)}</div>` : ''}${extra}</div>`;
 
+let VOLUMES = [];
+function overview() {
+  const picked = (n, what) => $$(`#band-${n} .opt.sel`).find(o => o.dataset.g === `band-${n}-${what}`);
+  const name = v => `${roman(v.number)} · ${v.title}`;
+  const pic = (v, what, label, cls, ratio) => {
+    const o = picked(v.number, what), i = o?.querySelector('img');
+    if (!i) return '<div></div>';
+    const cur = v[what]?.path === o.dataset.v ? v[what] : null;
+    const at = cur ? cur.focus.map(x => x * 100 + '%').join(' ') : '';
+    const style = cur ? `style="object-position:${at};transform-origin:${at};transform:scale(${cur.zoom})"` : '';
+    return `<div class="ph ${cls}" data-zoom style="--r:${ratio}">${img(i.dataset.k, `${label} ${name(v)}: ${o.querySelector('b').textContent}`).replace('<img', `<img ${style}`)}</div>`;
+  };
+  const row = (title, cell) => `<h4><span>${title}</span></h4>${VOLUMES.map(cell).join('')}`;
+  $('#sum').innerHTML = VOLUMES.map(v => `<a href="#band-${v.number}">${esc(name(v))}</a>`).join('')
+    + row('Vorderseiten', v => pic(v, 'front', 'Vorderseite', 'crop', '1408/2233'))
+    + row('Rückseiten', v => pic(v, 'back', 'Rückseite', 'crop', '1408/880'))
+    + row('Symbole', v => pic(v, 'symbol', 'Symbol', 's', '1/1'))
+    + row('Klappentexte', v => `<div class="q">${esc(picked(v.number, 'klappentext')?.querySelector('p').textContent)}</div>`);
+}
+
 function mark() {
   for (const o of $$('.opt[data-g]')) {
     const on = value(o.dataset.g) === o.dataset.v;
@@ -139,7 +171,12 @@ function mark() {
     if (b) { b.textContent = on ? 'Ausgewählt' : 'Auswählen'; b.setAttribute('aria-pressed', on); }
   }
   const n = Object.keys(chosen).filter(k => k in defaults && chosen[k] !== defaults[k]).length;
-  $('#count').textContent = n ? `${n} Änderung${n === 1 ? '' : 'en'} gegenüber den Vorschlägen` : 'Es gelten meine Vorschläge';
+  $('#count').textContent = (n ? `${n} Änderung${n === 1 ? '' : 'en'} gegenüber der Vorauswahl` : 'Es gilt die Vorauswahl')
+    + (stored ? '' : ' · Dieser Browser speichert nichts, bitte kopieren');
+  if (n) undo = null;
+  $('#reset').textContent = undo ? 'Rückgängig' : 'Zurücksetzen';
+  $('#reset').disabled = !n && !undo;
+  overview();
 }
 
 const suggests = (it, n, side) => {
@@ -155,13 +192,14 @@ function volume(d, v) {
   const side = s => {
     const de = s === 'front' ? 'Vorderseite' : 'Rückseite', g = `band-${n}-${s}`;
     const gen = d.generated.filter(x => x.volume === n && x.side === s);
+    const row = (title, l) => l.length ? `<h4>${de}: ${title}</h4><div class="opts" style="--w:${s === 'front' ? 160 : 230}px;--r:${s === 'front' ? '63/100' : '16/10'}">${l.map(x => opt(g, x.path, art(x, s, x.title, x.note, x.pick))).join('')}</div>` : '';
     const alts = d.items.filter(i => i.path !== v[s].path && suggests(i, n, s));
     const credit = d.items.find(i => i.path === v[s].path);
     return `<h4>${de}: aktuelles Bild und Fan-Art</h4><div class="opts" style="--w:${s === 'front' ? 160 : 230}px;--r:${s === 'front' ? '63/100' : '16/10'}">
       ${opt(g, v[s].path, art(v[s], s, 'Aktuell', credit?.artist || v.credits, false), true)}
       ${d.upscaled.filter(u => u.path !== v[s].path && stem(u.path).split('--')[0] === stem(v[s].path).split('--')[0]).map(u => opt(g, u.path, art(u, s, 'Härtere Fassung', 'Gleiches Bild, schärfer nachgezeichnete Kanten', false))).join('')}
       ${alts.map(i => opt(g, i.path, art({img: i.thumb, dpi: s === 'front' ? i.dpiFront : i.dpiBack}, s, i.title, i.artist, false))).join('')}</div>
-      ${gen.length ? `<h4>${de}: neu generierte Reihe</h4><div class="opts" style="--w:${s === 'front' ? 160 : 230}px;--r:${s === 'front' ? '63/100' : '16/10'}">${gen.map(x => opt(g, x.path, art(x, s, x.title, x.note, x.pick))).join('')}</div>` : ''}`;
+      ${row('das aktuelle Bild im Stil der neuen Reihe', gen.filter(x => x.variant))}${row('neu generierte Reihe', gen.filter(x => !x.variant))}`;
   };
   const syms = d.symbols.filter(s => s.volume === n);
   const blurbs = d.blurbs.volumes[n] || [];
@@ -238,7 +276,7 @@ function restore(text) {
   }
   return {count: Object.keys(next).length, unknown};
 }
-const save = () => { try { localStorage.setItem(KEY, JSON.stringify(chosen)); } catch {} };
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(chosen)); stored = true; } catch { stored = false; } };
 
 const dlg = $('#dlg');
 const show = html => { $('#dlgBody').innerHTML = html; dlg.showModal(); };
@@ -249,6 +287,11 @@ document.addEventListener('click', async e => {
     try { await navigator.clipboard.writeText(text); e.target.textContent = 'Kopiert'; setTimeout(() => e.target.textContent = 'Auswahl kopieren', 2000); }
     catch { show('<textarea readonly></textarea>'); const t = $('#dlgBody textarea'); t.value = text; t.select(); }
     return;
+  }
+  if (e.target.id === 'reset') {
+    [chosen, undo] = undo ? [undo, null] : [{}, chosen];
+    save();
+    return mark();
   }
   if (e.target.id === 'paste') {
     show('<div class="paste"><h3>Auswahl einfügen</h3><p id="pasteMsg" role="status">Füge den kopierten Text hier ein. Er ersetzt deine jetzige Auswahl auf dieser Seite.</p><textarea id="pasteText" aria-label="Kopierte Auswahl"></textarea><button type="button" class="btn go" id="pasteGo">Übernehmen</button></div>');
@@ -278,6 +321,7 @@ document.addEventListener('click', async e => {
   const d = await (await fetch('data.json')).json();
   $('#printer').textContent = d.printer;
   todo(d);
+  VOLUMES = d.volumes;
   $('#vols').innerHTML = d.volumes.map(v => volume(d, v)).join('');
   $('#arcs').innerHTML = arcs(d);
   $('#divs').innerHTML = d.dividers.map(x => opt('divider', x.path, art(x, '', x.title, x.note, x.pick), x.pick)).join('');
