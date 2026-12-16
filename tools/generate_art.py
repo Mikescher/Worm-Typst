@@ -4,8 +4,8 @@
   tools/generate_art.py motifs.json OUTDIR [SLUG...]
 
 motifs.json: list of {"slug", "side": "front"|"back", "motif",
-"people": optional, a key of PEOPLE}. Finished
-files are skipped, so a rerun only buys what is missing. The key comes from
+"people": optional, a key of PEOPLE,
+"refs": optional, pictures to rework, relative to the repository}. Finished files are skipped, so a rerun only buys what is missing. The key comes from
 OPENAI_API_KEY or the git-ignored out/openai.key.
 """
 
@@ -15,6 +15,7 @@ import os
 import sys
 import urllib.error
 import urllib.request
+import uuid
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -46,6 +47,26 @@ def api_key():
     return os.environ.get("OPENAI_API_KEY") or (ROOT / "out" / "openai.key").read_text().strip()
 
 
+def request(body, refs):
+    """JSON for a new picture, a multipart form when reference pictures go along."""
+    base = "https://api.openai.com/v1/images/"
+    auth = {"Authorization": f"Bearer {api_key()}"}
+    if not refs:
+        return urllib.request.Request(
+            base + "generations", json.dumps(body).encode(), auth | {"Content-Type": "application/json"}
+        )
+    mark = uuid.uuid4().hex
+    parts = [f'--{mark}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode() for k, v in body.items()]
+    for i, ref in enumerate(refs):
+        mime = "image/png" if ref.endswith(".png") else "image/jpeg"
+        head = f'--{mark}\r\nContent-Disposition: form-data; name="image[]"; filename="{i}.{mime[6:]}"\r\nContent-Type: {mime}\r\n\r\n'
+        parts.append(head.encode() + (ROOT / ref).read_bytes() + b"\r\n")
+    parts.append(f"--{mark}--\r\n".encode())
+    return urllib.request.Request(
+        base + "edits", b"".join(parts), auth | {"Content-Type": f"multipart/form-data; boundary={mark}"}
+    )
+
+
 def generate(entry, outdir):
     out = outdir / f"{entry['slug']}.png"
     if out.exists():
@@ -57,11 +78,7 @@ def generate(entry, outdir):
         "quality": QUALITY,
         "n": 1,
     }
-    req = urllib.request.Request(
-        "https://api.openai.com/v1/images/generations",
-        json.dumps(body).encode(),
-        {"Authorization": f"Bearer {api_key()}", "Content-Type": "application/json"},
-    )
+    req = request(body, entry.get("refs"))
     try:
         with urllib.request.urlopen(req, timeout=600) as r:
             data = json.load(r)

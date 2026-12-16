@@ -69,6 +69,8 @@ The cloudy grey background and skyline in kkzinho's print are not credited on th
 
 ariirf has no other *Worm* art.
 
+`generated/front/v1-a*.jpg` are reworked from `ariirf/skitter.jpg`: `v1-a1` by colour grading, the others with an image model. Credit ariirf when one of them is used.
+
 ## Alternatives
 
 Candidates for swapping images in, kept under `alternatives/<category>/`. None of them is used yet. The same licence rule applies: no fan artist states a licence, so use them for personal prints only, credit the artist and ask before sharing. "dpi" assumes the 141x223 mm front art box, the 141x88 mm back box or the 241 mm spine height.

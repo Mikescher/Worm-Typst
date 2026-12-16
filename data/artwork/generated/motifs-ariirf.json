@@ -1,0 +1,74 @@
+[
+ {
+  "slug": "v1-front-a2a",
+  "volume": 1,
+  "side": "front",
+  "title": "Stufe 2: behutsam angepasst (A)",
+  "motif": "The first image is the picture to rework: a masked figure in black with glowing yellow lenses and long dark curly hair seen from behind, looking back over her shoulder at a pale moth on her raised hand, in a tilted city street with high-rises, power lines, an old car and a large pale moth on the wet ground. The second image only shows the target style; do not copy its content. Keep the first image almost unchanged: identical composition, tilt, pose, figure, buildings and insects in the same places, same brushwork on the figure. Only shift the colours to the grey-green and blue-grey palette of the second image, add soft pale light behind the figure, light mist between the buildings, and let the street at the bottom dissolve into pale mist.",
+  "people": "character",
+  "refs": [
+   "data/artwork/ariirf/skitter.jpg",
+   "data/artwork/generated/front/v1-w-skitter-rooftop.jpg"
+  ]
+ },
+ {
+  "slug": "v1-front-a2b",
+  "volume": 1,
+  "side": "front",
+  "title": "Stufe 2: behutsam angepasst (B)",
+  "motif": "The first image is the picture to rework: a masked figure in black with glowing yellow lenses and long dark curly hair seen from behind, looking back over her shoulder at a pale moth on her raised hand, in a tilted city street with high-rises, power lines, an old car and a large pale moth on the wet ground. The second image only shows the target style; do not copy its content. Keep the first image almost unchanged: identical composition, tilt, pose, figure, buildings and insects in the same places, same brushwork on the figure. Only shift the colours to the grey-green and blue-grey palette of the second image, add soft pale light behind the figure, light mist between the buildings, and let the street at the bottom dissolve into pale mist.",
+  "people": "character",
+  "refs": [
+   "data/artwork/ariirf/skitter.jpg",
+   "data/artwork/generated/front/v1-moth-street.jpg"
+  ]
+ },
+ {
+  "slug": "v1-front-a3a",
+  "volume": 1,
+  "side": "front",
+  "title": "Stufe 3: neu gemalt (A)",
+  "motif": "The first image is the picture to rework: a masked figure in black with glowing yellow lenses and long dark curly hair seen from behind, looking back over her shoulder at a pale moth on her raised hand, in a tilted city street with high-rises, power lines, an old car and a large pale moth on the wet ground. The second image only shows the target style; do not copy its content. Repaint the first image completely in the painting style, palette, light and level of detail of the second image. Keep the composition, the tilted camera, the pose, the look back over the shoulder, the moth on the hand and the main buildings recognisable. She wears practical armoured clothing with a long ragged coat-like cloth covering hips and thighs. Street and feet dissolve into pale mist at the bottom.",
+  "people": "character",
+  "refs": [
+   "data/artwork/ariirf/skitter.jpg",
+   "data/artwork/generated/front/v1-w-skitter-rooftop.jpg"
+  ]
+ },
+ {
+  "slug": "v1-front-a3b",
+  "volume": 1,
+  "side": "front",
+  "title": "Stufe 3: neu gemalt (B)",
+  "motif": "The first image is the picture to rework: a masked figure in black with glowing yellow lenses and long dark curly hair seen from behind, looking back over her shoulder at a pale moth on her raised hand, in a tilted city street with high-rises, power lines, an old car and a large pale moth on the wet ground. The second image only shows the target style; do not copy its content. Repaint the first image completely in the painting style, palette, light and level of detail of the second image. Keep the composition, the tilted camera, the pose, the look back over the shoulder, the moth on the hand and the main buildings recognisable. She wears practical armoured clothing with a long ragged coat-like cloth covering hips and thighs. Street and feet dissolve into pale mist at the bottom.",
+  "people": "character",
+  "refs": [
+   "data/artwork/ariirf/skitter.jpg",
+   "data/artwork/generated/front/v1-moth-street.jpg"
+  ]
+ },
+ {
+  "slug": "v1-front-a4a",
+  "volume": 1,
+  "side": "front",
+  "title": "Stufe 4: frei neu interpretiert (A)",
+  "motif": "The first image is the picture to rework: a masked figure in black with glowing yellow lenses and long dark curly hair seen from behind, looking back over her shoulder at a pale moth on her raised hand, in a tilted city street with high-rises, power lines, an old car and a large pale moth on the wet ground. The second image only shows the target style; do not copy its content. Paint a new picture in the style of the second image that keeps only the idea of the first: the same masked figure from behind, looking back over her shoulder at a pale moth on her raised hand. Level camera, a wide rainy harbour street with high-rises fading into fog, moths drifting around her, stormy sky with a pale glow. She wears practical armoured clothing with a long ragged coat-like cloth covering hips and thighs.",
+  "people": "character",
+  "refs": [
+   "data/artwork/ariirf/skitter.jpg",
+   "data/artwork/generated/front/v1-w-skitter-rooftop.jpg"
+  ]
+ },
+ {
+  "slug": "v1-front-a4b",
+  "volume": 1,
+  "side": "front",
+  "title": "Stufe 4: frei neu interpretiert (B)",
+  "motif": "The first image is the picture to rework: a masked figure in black with glowing yellow lenses and long dark curly hair seen from behind, looking back over her shoulder at a pale moth on her raised hand, in a tilted city street with high-rises, power lines, an old car and a large pale moth on the wet ground. The second image only shows the target style; do not copy its content. Paint a new picture in the style of the second image that keeps only the idea of the first: the same masked figure from behind, looking back over her shoulder at a pale moth on her raised hand. Level camera, a wide rainy harbour street with high-rises fading into fog, moths drifting around her, stormy sky with a pale glow. She wears practical armoured clothing with a long ragged coat-like cloth covering hips and thighs.",
+  "people": "character",
+  "refs": [
+   "data/artwork/ariirf/skitter.jpg",
+   "data/artwork/generated/front/v1-moth-street.jpg"
+  ]
+ }
+]
