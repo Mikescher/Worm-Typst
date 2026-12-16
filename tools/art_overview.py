@@ -343,6 +343,7 @@ def main():
         "symbols": [s | {"img": image(s["path"])} for s in options["symbols"]],
         "dividers": [d | {"img": image(d["path"])} for d in options["dividers"]],
         "blurbs": options["blurbs"],
+        "summaries": read_json(ROOT / "options" / "summaries.json", {}),
         "epigraphs": options["epigraphs"],
         "currentEpigraphs": epigraphs,
         "arcs": [{"number": a["number"], "name": a["name"]} for a in structure["arcs"]],
