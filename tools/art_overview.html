@@ -295,10 +295,10 @@ function news(d) {
     for (let p = from - from % 2; p <= to; p += 2) out.push(`<div class="spread">${[p, p + 1].filter(x => x >= from && x <= to).map(x => page(n, x)).join('')}</div>`);
     return out.join('');
   };
-  const last = n => Math.max(...d.matter.filter(k => k.startsWith(`page-${n}-`)).map(k => +k.split('-')[2]));
+  const closing = n => d.matter.filter(k => k.startsWith(`page-${n}-`)).map(k => +k.split('-')[2]).filter(p => p > 7);
   $('#anfang').innerHTML = spreads(3, 1, 7);
-  $('#ende3').innerHTML = spreads(3, last(3) - 3, last(3));
-  $('#ende8').innerHTML = spreads(8, last(8) - 3, last(8));
+  $('#ende3').innerHTML = spreads(3, Math.min(...closing(3)), Math.max(...closing(3)));
+  $('#ende8').innerHTML = spreads(8, Math.min(...closing(8)), Math.max(...closing(8)));
   if (d.before.length) $('#vergleich').innerHTML = `<h3 style="margin-top:34px">Umschläge vorher und nachher</h3><div class="ba">${d.volumes.filter(v => d.before.includes(v.number)).map(v => `<h4>${roman(v.number)} · ${esc(v.title)}</h4>${[['before', 'Vorher'], ['current', 'Nachher']].map(([k, t]) => `<figure data-zoom>${img(`cover-${k}-${v.number}`, `${t}: Umschlag Band ${roman(v.number)}`)}<figcaption>${t}</figcaption></figure>`).join('')}`).join('')}</div>`;
 }
 

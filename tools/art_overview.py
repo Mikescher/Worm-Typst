@@ -313,8 +313,15 @@ def main():
         run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(png), "-q:v", "82", str(png.with_suffix(".webp"))])
         png.unlink()
 
+    def closing_start(n):
+        out = subprocess.run(
+            ["typst", "eval", "query(<closing-start>).first().location().page()", "--in", str(ROOT / "template/interior.typ"),
+             "--root", str(ROOT), "--font-path", str(ROOT / "fonts"), "--ignore-system-fonts", "--input", f"volume={n}"],
+            check=True, capture_output=True, text=True).stdout
+        return int(out)
+
     # the pages around the text: front matter and closing pages
-    matter = {3: f"1-7,{pages[3] - 3}-{pages[3]}", 8: f"{pages[8] - 3}-{pages[8]}"}
+    matter = {3: f"1-7,{closing_start(3)}-{pages[3]}", 8: f"{closing_start(8)}-{pages[8]}"}
 
     def matter_pages(n):
         for old in covers.glob(f"page-{n}-*"):
