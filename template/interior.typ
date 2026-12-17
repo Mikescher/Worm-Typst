@@ -1,7 +1,12 @@
 // Interior of one volume.
 // typst compile --root . --font-path fonts --input volume=1 template/interior.typ
 
-#let cfg = toml("/book.toml")
+#let cfg = {
+  let c = toml("/book.toml")
+  // layout: JSON object replacing fields of [layout], for trying out variants
+  c.layout += json(bytes(sys.inputs.at("layout", default: "{}")))
+  c
+}
 #let printers = toml("/printers.toml")
 #let structure = json("/content/structure.json")
 #let epigraphs = toml("/content/epigraphs.toml")
