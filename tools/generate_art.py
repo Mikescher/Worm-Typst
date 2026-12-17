@@ -3,9 +3,9 @@
 
   tools/generate_art.py motifs.json OUTDIR [SLUG...]
 
-motifs.json: list of {"slug", "side": "front"|"back"|"spine", "motif",
+motifs.json: list of {"slug", "side": "front"|"back"|"spine"|"skyline", "motif",
 "people": optional, a key of PEOPLE,
-"style": a key of SPINE_STYLES, for spines, "refs": optional, pictures to rework, relative to the repository}. Finished files are skipped, so a rerun only buys what is missing. The key comes from
+"style": a key of SPINE_STYLES, for spines and skylines, "refs": optional, pictures to rework, relative to the repository}. Finished files are skipped, so a rerun only buys what is missing. The key comes from
 OPENAI_API_KEY or the git-ignored out/openai.key.
 """
 
@@ -24,7 +24,7 @@ MODEL = os.environ.get("IMAGE_MODEL", "gpt-image-2.6-sunburst")
 QUALITY = os.environ.get("IMAGE_QUALITY", "high")
 USD_PER_OUTPUT_TOKEN = 30 / 1e6
 # multiples of 16, 300 dpi at the print boxes of cover.toml
-SIZES = {"front": "1664x2640", "back": "1664x1040", "spine": "1664x2640"}
+SIZES = {"front": "1664x2640", "back": "1664x1040", "spine": "1664x2640", "skyline": "3072x1024"}
 
 STYLE = (
     "Painterly digital illustration with visible loose brushwork, for a book cover. Muted grey-green to "
@@ -45,6 +45,12 @@ LAYOUT = {
         "Portrait, seen from the head to the middle of the thighs; the lower edge of the image cuts the legs off cleanly. "
         "The figure stands in the right half and faces left, the wind blows the hair far to the left. The head is near the "
         "top, nothing touches the left or top edge."
+    ),
+    "skyline": (
+        "Very wide horizontal strip, seen straight on from far away at eye level, no perspective. The buildings stand in one "
+        "unbroken row from the left edge to the right edge, shoulder to shoulder, and are cut off by both edges. They fill "
+        "only the lower half; the bottom edge is completely covered by buildings, without street, water or ground. "
+        "Everything above the roofs is fully transparent: no sky, no clouds, no fog, no glow, no shadow."
     ),
 }
 SPINE_STYLES = {
@@ -94,7 +100,7 @@ def generate(entry, outdir):
         "quality": QUALITY,
         "n": 1,
     }
-    if entry["side"] == "spine":
+    if entry["side"] in ("spine", "skyline"):
         body["background"] = "transparent"
     req = request(body, entry.get("refs"))
     try:

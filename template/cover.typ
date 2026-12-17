@@ -5,8 +5,6 @@
 // starts at the summed spine widths of volumes 1..N-1. That is why every
 // volume's spine width is needed, not just this one's.
 
-#import "skyline.typ": skyline
-
 #let cfg = toml("/book.toml")
 #let printers = toml("/printers.toml")
 #let design = {
@@ -51,8 +49,6 @@
 #let spine-x = edge + panel-w
 #let front-x = spine-x + spine
 
-// the PRT case file in place of the imprint on the back
-#let show-dossier = sys.inputs.at("dossier", default: repr(design.back.dossier)) == "true"
 #let show-guides = sys.inputs.at("guides", default: "false") == "true"
 
 #set page(width: total-w, height: total-h, margin: 0pt)
@@ -152,16 +148,19 @@
 // panorama; the boards show what comes before and after it.
 #let skyline-band() = {
   let pano = design.panorama
-  let h = mm(pano.skyline-height) + edge
-  let x0 = spine-x - spine-offset(vol-no)
-  if pano.skyline == "procedural" {
-    if x0 > 0mm {
-      place(bottom + left, box(width: x0, height: h, clip: true, place(bottom + right, skyline(spine-x, h, seed: pano.skyline-seed + 1))))
-    }
-    place(bottom + left, dx: x0, skyline(calc.max(panorama-width, total-w - x0), h, seed: pano.skyline-seed))
-  } else if pano.skyline != "" {
-    place(bottom + left, image("/" + pano.skyline, width: total-w, height: h, fit: "cover"))
+  if pano.skyline == "" { return }
+  let foot = edge - mm(pano.skyline-sink)
+  context {
+    let width = measure(image("/" + pano.skyline, height: mm(pano.skyline-height))).width
+    assert(width >= panorama-width + 2 * spine-x, message: "the skyline is too narrow, raise skyline-height")
+    place(bottom + left, dx: spine-x - spine-offset(vol-no) + (panorama-width - width) / 2, dy: -foot, image(
+      "/" + pano.skyline,
+      width: width, // without it the picture shrinks to the width of the sheet
+      height: mm(pano.skyline-height),
+    ))
   }
+  // a hair of overlap hides the joint
+  place(bottom + left, rect(width: total-w, height: foot + 0.1mm, fill: rgb(pano.skyline-color), stroke: none))
 }
 
 #let spine-slice() = {
@@ -228,8 +227,6 @@
   }
 }
 
-#let accent = rgb(design.accent-color)
-
 #let front() = {
   let f = design.front
   if vol.front-art == "" {
@@ -246,51 +243,11 @@
     let size = if probe.width > max-w { mm(f.title-size) * (max-w / probe.width) } else { mm(f.title-size) }
     line-at(f.title-bottom, text(font: f.title-font, size: size, fill: rgb(f.title-color), title))
     line-at(f.author-bottom, small(f.author-size, rgb(f.title-color), cfg.book.author))
-    line-at(f.series-bottom, {
-      small(f.series-size, rgb(f.title-color), cfg.book.title)
-      h(0.9em)
-      small(f.series-size, accent, "Book " + roman(vol-no))
-    })
+    line-at(f.series-bottom, small(f.series-size, rgb(f.title-color), cfg.book.title + " · Book " + roman(vol-no)))
   }
 }
 
 // ---------------------------------------------------------------- back
-// The emblem in the accent colour; the files are black.
-#let emblem(path, height) = {
-  if path.ends-with(".svg") {
-    let svg = read("/" + path)
-    image(bytes(svg.replace("<svg ", "<svg fill=\"" + design.accent-color + "\" ", count: 1).replace(regex("#000000|#000\\b|\\bblack\\b"), design.accent-color)), format: "svg", height: height)
-  } else {
-    image("/" + path, height: height)
-  }
-}
-
-#let dossier(width) = {
-  let d = vol.at("dossier", default: none)
-  if d == none { return }
-  let label(body) = text(font: "Archivo", weight: 400, size: 5.4pt, tracking: 0.1em, upper(body))
-  let bar = box(width: 24mm, height: 2.6mm, baseline: 0.4mm, fill: rgb(design.back.text-color))
-  let value(body) = if body == "redacted" { bar } else { text(size: 10pt, body) }
-  let rows = (
-    ("File", "BB-" + roman(vol-no) + " / " + str(vol.arcs.at(0)) + "–" + str(vol.arcs.at(1))),
-    ("Subject", d.subject),
-    ("Classification", d.classification),
-    ("Disposition", d.disposition),
-  )
-  box(width: width, fill: rgb(design.paper-color), stroke: 0.7pt + rgb(design.back.text-color), {
-    block(width: 100%, below: 0pt, fill: rgb(design.back.text-color), inset: (x: 2.5mm, y: 1.4mm), {
-      set text(fill: rgb(design.paper-color))
-      label("Parahuman Response Team")
-      h(1fr)
-      label("Case file")
-    })
-    block(width: 100%, inset: (x: 2.5mm, y: 2mm), {
-      set align(left)
-      grid(columns: (auto, 1fr), column-gutter: 4mm, row-gutter: 1.9mm, align: (left + horizon, left + horizon), ..rows.map(((k, v)) => (label(k), value(v))).flatten())
-    })
-  })
-}
-
 #let back() = {
   let b = design.back
   let x = back-x + mm(b.art-inset-x)
@@ -310,15 +267,16 @@
   place(top + left, dx: back-x + mm(b.text-inset-x), dy: edge + mm(b.art-inset-top) + art-h + mm(b.symbol-gap), box(width: text-w)[
     #set align(center)
     #let symbol = vol.at("symbol", default: cfg.book.symbol)
-    #if symbol != "" { emblem(symbol, mm(b.symbol-size)) }
+    #if symbol != "" { image("/" + symbol, height: mm(b.symbol-size)) }
     #v(0.5em)
     #vol.at("blurb", default: cfg.book.blurb)
   ])
-  let imprint = if show-dossier { dossier(mm(b.dossier-width)) } else {
+  let imprint = {
     set text(font: b.imprint-font, weight: b.imprint-weight, size: mm(b.imprint-size), tracking: b.imprint-tracking * 1em, bottom-edge: "baseline")
     set par(leading: 0.95em)
     upper[
-      #text(fill: accent)[Book #roman(vol-no)] #h(0.6em) Arcs #vol.arcs.at(0)–#vol.arcs.at(1) \
+      Book #roman(vol-no) \
+      Arcs #vol.arcs.at(0)–#vol.arcs.at(1) \
       #cfg.book.author
     ]
   }

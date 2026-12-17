@@ -3,14 +3,14 @@
 
 background = "data/artwork/textures/texture-grey-watercolor-02-pexels.jpg"
 paper-color = "#f4f4f4"
-accent-color = "#a9660f"     # the light in the pictures, dark enough to read on the paper
 
 [panorama]
 # elements spanning all spines (see template/cover.typ)
 overlap = 6.0               # how far the spine art reaches onto the boards
-skyline = "procedural"     # "procedural" or an image path
-skyline-seed = 7
-skyline-height = 26.0
+skyline = "data/artwork/generated/skyline/panorama.webp" # as wide as all spines and two boards
+skyline-height = 35.0
+skyline-sink = 5.0          # how much of it lies below the trim edge
+skyline-color = "#111213"   # front row, continued to the edge of the sheet
 character = "data/artwork/sgcassidy/taylor-hebert-vector.png"
 character-from = 6          # first volume whose spine shows the character
 character-dx = -8.0         # left limit, from the left edge of that spine
@@ -65,5 +65,3 @@ imprint-size = 3.2
 imprint-tracking = 0.12
 imprint-bottom = 34.5       # baseline of the last line, clear of the skyline
 text-color = "#1e1e24"
-dossier = false             # PRT case file instead of the imprint
-dossier-width = 84.0

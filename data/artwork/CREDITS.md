@@ -168,3 +168,7 @@ Two tall front candidates also fit the 1:2.1 shape of spines 6-8: `front/mutated
 ## Cutouts
 
 `cutouts/*.png` are masks of the front pictures in `generated/front/` with the same name, made with rembg (`birefnet-general`). `cutouts/bee.png` is cut from `generated/front/v6-watchtower.jpg`.
+
+## Skyline
+
+`generated/skyline/flat-*.webp` and `painted-1.webp` are strips made with `gpt-image-2.6-sunburst`. `panorama.webp` is joined from flat-hill, flat-docks, flat-downtown, flat-1 and flat-market with `tools/join_skyline.py`.
