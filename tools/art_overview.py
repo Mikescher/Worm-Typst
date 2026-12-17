@@ -152,10 +152,6 @@ def read_json(path: Path, default):
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else default
 
 
-def picked(entries):
-    return next((e for e in entries if e.get("pick")), entries[0] if entries else None)
-
-
 def resolve(base: Path, name: str) -> Path:
     """Index files name their images relative to the repository or to themselves."""
     return next((p for p in (ROOT / name, base / name) if p.exists()), ROOT / name)
@@ -168,6 +164,9 @@ def collect_options():
     symbols = read_json(ART / "symbol" / "volumes" / "index.json", [])
     for s in symbols:
         s["path"] = str(resolve(ART / "symbol" / "volumes", s["file"]).relative_to(ROOT))
+    spines = read_json(ART / "generated" / "spine" / "index.json", [])
+    for s in spines:
+        s["path"] = str(resolve(ART / "generated", s["file"]).relative_to(ROOT))
     dividers = read_json(ART / "divider" / "index.json", [])
     for d in dividers:
         d["path"] = str(resolve(ART / "divider", d["file"]).relative_to(ROOT))
@@ -178,6 +177,7 @@ def collect_options():
         "generated": generated,
         "symbols": symbols,
         "dividers": dividers,
+        "spines": spines,
         "blurbs": read_json(ROOT / "options" / "blurbs.json", {"official": [], "volumes": {}}),
         "epigraphs": epigraphs,
         "upscaled": [
@@ -241,54 +241,46 @@ def main():
                 jobs.append((src, dst, width))
         return key
 
-    # cover renders: the current configuration and one built from the picked options
     pages = build.volume_pages([v["number"] for v in cfg["volume"]])
     widths = {v: round(build.spine_width(printer, p), 3) for v, p in pages.items()}
     spines = json.dumps({str(k): w for k, w in widths.items()})
 
-    def suggestion(v):
-        n = v["number"]
-        over = {}
-        for side in ("front", "back"):
-            g = picked([g for g in options["generated"] if g["volume"] == n and g["side"] == side])
-            if g:
-                over |= {f"{side}-art": g["path"], f"{side}-zoom": 1.0, f"{side}-focus": [0.5, 0.5]}
-        if s := picked([s for s in options["symbols"] if s["volume"] == n]):
-            over["symbol"] = s["path"]
-        if b := picked(options["blurbs"]["volumes"].get(str(n), [])):
-            over["blurb"] = b["text"]
-        return over
-
     covers = CACHE / "covers"
     covers.mkdir(exist_ok=True)
 
-    def cover(job):
-        n, kind, over = job
-        png = covers / f"{kind}-{n}.png"
-        inputs = {"volume": n, "spines": spines, "overrides": json.dumps(over)}
+    def cover(n):
+        png = covers / f"current-{n}.png"
+        inputs = {"volume": n, "spines": spines}
         build.typst("template/cover.typ", png, inputs, extra=["--ppi", "110"])
         run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(png), "-q:v", "82", str(png.with_suffix(".webp"))])
         png.unlink()
 
-    renders = []
-    for v in cfg["volume"]:
-        renders.append((v["number"], "current", {}))
-        if over := suggestion(v):
-            renders.append((v["number"], "suggestion", over))
+    current = design["panorama"]["character"]
+    figures = [{"path": current, "title": "Jetzige Figur", "note": "Von sgcassidy."}]
+    figures += [s for s in options["spines"] if s["path"] != current]
+
+    def spine_row(job):
+        i, figure = job
+        png = covers / f"spines-{i}.png"
+        build.spines_preview(cfg, printer, pages, panorama={"character": figure["path"]}, out=png)
+        run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(png), "-q:v", "85", str(png.with_suffix(".webp"))])
+        png.unlink()
+
     with ThreadPoolExecutor(6) as ex:
-        list(ex.map(cover, renders))
-    build.spines_preview(cfg, printer, pages)
-    run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(build.OUT / "spines-preview.png"), "-q:v", "85", str(covers / "spines.webp")])
-    files["spines"] = covers / "spines.webp"
-    for n, kind, _ in renders:
-        files[f"cover-{kind}-{n}"] = covers / f"{kind}-{n}.webp"
+        list(ex.map(cover, pages))
+        list(ex.map(spine_row, enumerate(figures)))
+    for n in pages:
+        files[f"cover-current-{n}"] = covers / f"current-{n}.webp"
+    for i, figure in enumerate(figures):
+        figure["img"] = f"spines-{i}"
+        files[figure["img"]] = covers / f"spines-{i}.webp"
 
     def option(path, size=None, width=800, **kw):
         size = size or image_size(ROOT / path)
         return {"path": path, "img": image(path, width), "size": list(size) if size else None, **kw}
 
     generated = [
-        option(g["path"], volume=g["volume"], side=g["side"], title=g["title"], note=g["motif"], pick=bool(g.get("pick")), variant=bool(g.get("variant")))
+        option(g["path"], volume=g["volume"], side=g["side"], title=g["title"], note=g["motif"], variant=bool(g.get("variant")))
         for g in options["generated"]
     ]
     upscaled = [option(u["path"], size=u["size"]) for u in options["upscaled"]]
@@ -306,7 +298,7 @@ def main():
 
     volumes = []
     for v in cfg["volume"]:
-        entry = {k: v[k] for k in ("number", "title", "arcs")} | {"credits": v["art-credits"]}
+        entry = {k: v[k] for k in ("number", "title", "arcs")}
         for side in ("front", "back"):
             path = v.get(f"{side}-art", "")
             size = image_size(ROOT / path)
@@ -321,13 +313,11 @@ def main():
         entry["symbol"] = v.get("symbol", cfg["book"]["symbol"])
         image(entry["symbol"])
         entry["blurb"] = v.get("blurb")
-        entry["suggestion"] = any(n == v["number"] and k == "suggestion" for n, k, _ in renders)
         volumes.append(entry)
 
     refs = []
     for r in sorted((ROOT / "data" / "reference" / "kkzinho").glob("*.jpeg")):
         refs.append(image(str(r.relative_to(ROOT)), 900))
-    character = design["panorama"].get("character", "")
     files["paper"] = THUMBS / "paper.webp"
     jobs.append((ROOT / design["background"], THUMBS / "paper.webp", 1400))
 
@@ -336,7 +326,8 @@ def main():
         "boxes": {k: [round(x, 1) for x in v] for k, v in boxes.items()},
         "book": {"blurb": cfg["book"]["blurb"], "symbol": image(cfg["book"]["symbol"])},
         "volumes": volumes,
-        "spine": character,
+        "spines": figures,
+        "divider": cfg["layout"]["divider"],
         "pages": pages,
         "spineWidths": widths,
         "generated": generated,
