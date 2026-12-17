@@ -297,6 +297,22 @@ def main():
         run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(png), "-q:v", "85", str(png.with_suffix(".webp"))])
         png.unlink()
 
+    skyline = design["panorama"]["skyline"]
+    skylines = [{"path": skyline, "title": "Jetzige Skyline", "note": ""}]
+    folder = ART / "textures" / "skyline-variants"
+    skylines += [v | {"path": str((folder / v["file"]).relative_to(ROOT))} for v in read_json(folder / "index.json", [])]
+
+    def skyline_row(job):
+        i, v = job
+        png = covers / f"skyline-spines-{i}.png"
+        build.spines_preview(cfg, printer, pages, ppi=130, panorama={"skyline": v["path"]}, out=png)
+        run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(png), "-vf", "crop=iw:ih*0.36:0:ih*0.64", "-q:v", "85", str(png.with_suffix(".webp"))])
+        png.unlink()
+        png = covers / f"skyline-cover-{i}.png"
+        build.typst("template/cover.typ", png, {"volume": 4, "spines": spines, "panorama": json.dumps({"skyline": v["path"]})}, extra=["--ppi", "110"])
+        run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(png), "-q:v", "82", str(png.with_suffix(".webp"))])
+        png.unlink()
+
     # the pages around the text: front matter and closing pages
     matter = {3: f"1-7,{pages[3] - 3}-{pages[3]}", 8: f"{pages[8] - 3}-{pages[8]}"}
 
@@ -312,6 +328,7 @@ def main():
         list(ex.map(cover, pages))
         list(ex.map(matter_pages, matter))
         list(ex.map(spine_row, enumerate(figures)))
+        list(ex.map(skyline_row, enumerate(skylines)))
     for n in pages:
         files[f"cover-current-{n}"] = covers / f"current-{n}.webp"
         # covers of an earlier state, put there by hand for a comparison
@@ -323,6 +340,12 @@ def main():
     for i, figure in enumerate(figures):
         figure["img"] = f"spines-{i}"
         files[figure["img"]] = covers / f"spines-{i}.webp"
+
+    for i, v in enumerate(skylines):
+        v["img"] = image(v["path"], 5200)
+        for kind in ("spines", "cover"):
+            v[kind] = f"skyline-{kind}-{i}"
+            files[v[kind]] = covers / f"skyline-{kind}-{i}.webp"
 
     def option(path, size=None, width=800, **kw):
         size = size or image_size(ROOT / path)
@@ -367,8 +390,6 @@ def main():
     refs = []
     for r in sorted((ROOT / "data" / "reference" / "kkzinho").glob("*.jpeg")):
         refs.append(image(str(r.relative_to(ROOT)), 900))
-    files["skyline"] = THUMBS / "skyline.webp"
-    jobs.append((ROOT / design["panorama"]["skyline"], THUMBS / "skyline.webp", 6500))
     files["paper"] = THUMBS / "paper.webp"
     jobs.append((ROOT / design["background"], THUMBS / "paper.webp", 1400))
 
@@ -378,6 +399,7 @@ def main():
         "book": {"blurb": cfg["book"]["blurb"], "symbol": image(cfg["book"]["symbol"])},
         "volumes": volumes,
         "spines": figures,
+        "skylines": skylines,
         "before": [n for n in pages if f"cover-before-{n}" in files],
         "matter": [k for k in files if k.startswith("page-")],
         "divider": cfg["layout"]["divider"],

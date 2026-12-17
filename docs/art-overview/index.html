@@ -81,7 +81,14 @@ figcaption,.cap{font-size:14px;color:var(--mute);margin-top:6px}
 .spread>span+span{border-left:1px solid #d9d0ba}
 .spread img{width:100%;mix-blend-mode:multiply}
 .sky{overflow-x:auto;margin-top:18px;padding-top:14px}
-.sky img{height:170px;width:auto;max-width:none}
+.sky img{height:220px;width:auto;max-width:none}
+#skies{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;margin-top:22px}
+#skies .opt{background:var(--card)}
+#skies .sky{margin:0}
+#skies b{font-size:19px}
+.skyuse{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px;padding:14px;align-items:start}
+.skyuse span{cursor:zoom-in}
+.skyuse img{width:100%;display:block}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
 .more{margin-top:12px}
 .refs{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin-top:16px}
@@ -123,12 +130,12 @@ footer{font-size:14px;color:var(--mute)}
  <p class="lede">Vorausgewählt ist überall, was gerade im Buch steht. Du kannst alles noch ändern: Bilder, Symbole, Texte, Zitate und die Figur auf den Buchrücken. Deine Auswahl bleibt in diesem Browser gespeichert. Wenn du fertig bist, kopierst du unten die Auswahl und schickst sie mir. Mit „Auswahl einfügen“ lädst du eine kopierte Auswahl wieder und bearbeitest sie weiter.</p></div>
  <figure><img data-k="spines-0" data-big alt="Alle acht Buchrücken nebeneinander mit WORM by Wildbow, einer Figur und einer Skyline"><figcaption>Die Buchrücken, wie sie gerade eingestellt sind.</figcaption></figure>
 </div></header>
-<nav><div><a href="#neu">Neu</a><a href="#offen">Was offen ist</a><a href="#baende">Bände</a><a href="#figuren">Buchrücken</a><a href="#zitate">Arc-Zitate</a><a href="#divider">Divider</a><a href="#scharf">Upscaling</a><a href="#galerie">Alle Bilder</a><a href="#referenz">Vorlage</a><a href="#auswahl">Deine Auswahl</a></div></nav>
+<nav><div><a href="#skylines">Skyline</a><a href="#neu">Neu</a><a href="#offen">Was offen ist</a><a href="#baende">Bände</a><a href="#figuren">Buchrücken</a><a href="#zitate">Arc-Zitate</a><a href="#divider">Divider</a><a href="#scharf">Upscaling</a><a href="#galerie">Alle Bilder</a><a href="#referenz">Vorlage</a><a href="#auswahl">Deine Auswahl</a></div></nav>
+<section class="band" id="skylines"><div class="wrap"><h2>Varianten der Skyline</h2>
+<p class="lede">Alle sechs sind gezeichnet, ohne KI-Bilder. Jedes Haus hat jetzt ein festes Fensterraster und eine Lichtfarbe. Das Panorama lässt sich seitlich scrollen, darunter siehst du die Rücken im Regal und Band IV als Beispiel. Ein Klick vergrößert.</p>
+<div id="skies"></div></div></section>
 <section class="band" id="neu"><div class="wrap"><h2>Neu an den Büchern</h2>
-<p class="lede">Vorn steht „Worm · Book I“ über dem Titel, das Bild läuft in die Papierstruktur aus, und bei Band I bis VI ragt das Motiv über den Rahmen. Der Klappentext steht in EB Garamond. Die Skyline ist neu gezeichnet und zieht sich um das ganze Buch. Alles hier ist schon eingebaut.</p>
-<h3 style="margin-top:34px">Die neue Skyline</h3>
-<p class="lede">Eine abstrakte Silhouette in drei Ebenen im Stil der alten. Die Häuser mit ihren Fenstern reichen bis zur unteren Kante, und einzelne Lücken geben den Blick auf die Reihen dahinter frei. Jeder Band zeigt den Ausschnitt, der zu seinem Platz im Regal gehört. Zum Durchsehen seitlich scrollen.</p>
-<div class="sky" tabindex="0" role="region" aria-label="Die ganze Skyline"><img data-k="skyline" alt="Nächtliche Skyline einer Großstadt in drei Ebenen mit vielen kleinen erleuchteten Fenstern"></div>
+<p class="lede">Vorn steht „Worm · Book I“ über dem Titel, das Bild läuft in die Papierstruktur aus, und bei Band I bis VI ragt das Motiv über den Rahmen. Der Klappentext steht in EB Garamond. Die Skyline zieht sich um das ganze Buch. Alles hier ist schon eingebaut.</p>
 <div id="vergleich"></div>
 <h3 style="margin-top:34px">Erste Seiten, am Beispiel von Band III</h3>
 <p class="lede">Schmutztitel, Bandübersicht, Titelseite, Hinweis auf deren Rückseite, Inhalt rechts. Danach beginnt der erste Arc.</p>
@@ -308,7 +315,7 @@ function restore(text) {
   for (const o of $$('.opt[data-g]')) (valid[o.dataset.g] ??= new Map()).set(squash(o.dataset.v), o.dataset.v);
   const next = {}, unknown = [];
   for (const line of text.split('\n')) {
-    const m = line.match(/^\W*((?:band-\d+-[a-z]+|arc-\d+|divider|ruecken)): (.+)$/);
+    const m = line.match(/^\W*((?:band-\d+-[a-z]+|arc-\d+|divider|ruecken|skyline)): (.+)$/);
     if (!m) continue;
     const v = valid[m[1]]?.get(squash(m[2]));
     if (v === undefined) unknown.push(m[1]); else next[m[1]] = v;
@@ -374,6 +381,7 @@ document.addEventListener('click', async e => {
   $('#vols').innerHTML = d.volumes.map(v => volume(d, v)).join('');
   $('#arcs').innerHTML = arcs(d);
   $('#divs').innerHTML = d.dividers.map(x => opt('divider', x.path, art(x, '', x.title, x.note, x.path === d.divider), x.path === d.divider)).join('');
+  $('#skies').innerHTML = d.skylines.map((x, i) => opt('skyline', x.path, `<div class="tx"><b>${esc(x.title)}</b><div>${i ? '' : NOW}</div>${x.note ? `<div class="m">${esc(x.note)}</div>` : ''}</div><div class="sky" tabindex="0" role="region" aria-label="${esc(x.title)}, ganzes Panorama">${img(x.img, x.title)}</div><div class="skyuse"><span data-zoom>${img(x.spines, x.title + ' auf den acht Buchrücken')}</span><span data-zoom>${img(x.cover, x.title + ' auf dem Umschlag von Band IV')}</span></div>`, !i)).join('');
   $('#figs').innerHTML = d.spines.map((x, i) => opt('ruecken', x.path, art(x, '', x.title, x.note, !i), !i)).join('');
   $('#cmp').innerHTML = d.compare.map(c => `<figure class="opt" data-zoom><div class="ph">${img(c, c.split('/').pop())}</div><figcaption class="tx">${esc(c.split('/').pop().replace(/\.\w+$/, ''))}</figcaption></figure>`).join('');
   $('#refs').innerHTML = d.refs.map(r => `<span data-zoom>${img(r, 'Foto aus kkzinhos Post')}</span>`).join('');
