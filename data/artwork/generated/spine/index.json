@@ -1,0 +1,44 @@
+[
+ {
+  "file": "spine/taylor-jacke-gemalt.webp",
+  "title": "Taylor mit Jacke, gemalt",
+  "note": "Deine jetzige Figur, im Malstil der Cover. Nach dem Bild von sgcassidy.",
+  "model": "gpt-image-2.6-sunburst"
+ },
+ {
+  "file": "spine/taylor-kapuze.webp",
+  "title": "Taylor im Kapuzenpulli",
+  "note": "Gemalt, mit Insekten auf Schulter und Ärmel.",
+  "model": "gpt-image-2.6-sunburst"
+ },
+ {
+  "file": "spine/skitter-gemalt.webp",
+  "title": "Skitter mit Falter",
+  "note": "Gemalt, passt am besten zu den Covern.",
+  "model": "gpt-image-2.6-sunburst"
+ },
+ {
+  "file": "spine/skitter-schwarm.webp",
+  "title": "Skitter löst sich in den Schwarm auf",
+  "note": "Gemalt. Schaut als einzige nach rechts, vom Schriftzug weg.",
+  "model": "gpt-image-2.6-sunburst"
+ },
+ {
+  "file": "spine/weaver-gemalt.webp",
+  "title": "Weaver",
+  "note": "Gemalt, im hellen Kostüm. Passt zu Band VII und VIII, hebt sich vom grauen Grund aber weniger ab.",
+  "model": "gpt-image-2.6-sunburst"
+ },
+ {
+  "file": "spine/skitter-flach.webp",
+  "title": "Skitter, flacher Comicstil",
+  "note": "Im Zeichenstil deiner jetzigen Figur, nach sgcassidy.",
+  "model": "gpt-image-2.6-sunburst"
+ },
+ {
+  "file": "spine/skitter-schwarz.webp",
+  "title": "Skitter als Scherenschnitt",
+  "note": "Fast schwarz, nur die Augen sind gelb. Passt zum schwarzen Schriftzug.",
+  "model": "gpt-image-2.6-sunburst"
+ }
+]

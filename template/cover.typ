@@ -9,7 +9,12 @@
 
 #let cfg = toml("/book.toml")
 #let printers = toml("/printers.toml")
-#let design = toml("/cover.toml")
+#let design = {
+  let d = toml("/cover.toml")
+  // panorama: JSON object replacing fields of [panorama], for trying out variants
+  d.panorama += json(bytes(sys.inputs.at("panorama", default: "{}")))
+  d
+}
 
 #let vol-no = int(sys.inputs.at("volume", default: "1"))
 // overrides: JSON object replacing fields of the volume, for trying out variants
@@ -111,12 +116,15 @@
   }
   // character art on the last spines
   let from = spine-offset(pano.character-from)
-  let char-w = panorama-width - from
   if pano.character != "" {
-    place(top + left, dx: from + mm(pano.character-dx), dy: mm(pano.character-dy), image(
-      "/" + pano.character,
-      width: char-w + mm(pano.character-extra-width),
-    ))
+    let max-w = panorama-width - from - mm(pano.character-dx) + mm(pano.character-right)
+    let max-h = h + edge - mm(pano.character-dy)
+    let figure(w) = image("/" + pano.character, width: w)
+    context {
+      let size = measure(figure(max-w))
+      let w = max-w * calc.min(1, max-h / size.height)
+      place(bottom + right, dx: mm(pano.character-right), dy: edge, figure(w))
+    }
   }
   // Title and byline are sized so that the spine edges hit chosen glyph
   // positions: an edge through the middle of a title letter, and an edge in

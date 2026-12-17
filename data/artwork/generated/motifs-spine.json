@@ -1,0 +1,64 @@
+[
+ {
+  "slug": "taylor-jacke-gemalt",
+  "side": "spine",
+  "title": "Aktuelle Figur, gemalt",
+  "style": "painted",
+  "people": "character",
+  "motif": "Repaint the figure of the reference picture: the same young woman with long curly black hair and glasses in the same pose, with the same open dark jacket with mustard-yellow hood lining, grey shirt and jeans. Leave out the letter on the jacket.",
+  "refs": [
+   "data/artwork/sgcassidy/taylor-hebert-vector.png"
+  ]
+ },
+ {
+  "slug": "skitter-gemalt",
+  "side": "spine",
+  "title": "Skitter, gemalt",
+  "style": "painted",
+  "people": "character",
+  "motif": "Skitter, a tall thin supervillain in a full-body black and dark grey spider-silk costume with mottled dark chitin armour panels on chest, shoulders and joints, a full face mask with dull yellow lenses and mandible-like jaw plates, long curly black hair streaming out behind the mask, stands upright in profile, calm, one hand slightly raised with a small pale moth on it, a ragged dark cape."
+ },
+ {
+  "slug": "skitter-schwarm",
+  "side": "spine",
+  "title": "Skitter löst sich in den Schwarm auf",
+  "style": "painted",
+  "people": "character",
+  "motif": "Skitter, a tall thin supervillain in a full-body black and dark grey spider-silk costume with mottled dark chitin armour panels on chest, shoulders and joints, a full face mask with dull yellow lenses and mandible-like jaw plates, long curly black hair streaming out behind the mask, stands upright in profile; the ends of her hair and her ragged dark cape break up into hundreds of small flying insects that stream to the left."
+ },
+ {
+  "slug": "weaver-gemalt",
+  "side": "spine",
+  "title": "Weaver, gemalt",
+  "style": "painted",
+  "people": "character",
+  "motif": "Weaver, a tall thin young woman in a full-body pale grey and white silk costume with electric-blue accents and light armour panels, a full face mask with blue lenses, long curly black hair, stands upright in profile, a few white butterflies near her."
+ },
+ {
+  "slug": "taylor-kapuze",
+  "side": "spine",
+  "title": "Taylor im Kapuzenpulli, gemalt",
+  "style": "painted",
+  "people": "character",
+  "motif": "Taylor, a tall thin teenage girl with long curly black hair, glasses and a wide mouth, in a plain loose dark hoodie and jeans, stands in profile with hands in her pockets; small insects crawl over her shoulders and sleeves."
+ },
+ {
+  "slug": "skitter-flach",
+  "side": "spine",
+  "title": "Skitter im Stil der aktuellen Figur",
+  "style": "flat",
+  "people": "character",
+  "motif": "Draw a new figure in exactly the drawing style of the reference picture: Skitter, a tall thin supervillain in a full-body black and dark grey spider-silk costume with mottled dark chitin armour panels on chest, shoulders and joints, a full face mask with dull yellow lenses and mandible-like jaw plates, long curly black hair streaming out behind the mask. Same size and same direction as the figure in the reference, hair streaming to the left.",
+  "refs": [
+   "data/artwork/sgcassidy/taylor-hebert-vector.png"
+  ]
+ },
+ {
+  "slug": "skitter-schwarz",
+  "side": "spine",
+  "title": "Skitter als Scherenschnitt",
+  "style": "flat",
+  "people": "character",
+  "motif": "Skitter, a tall thin supervillain in a full-body black and dark grey spider-silk costume with mottled dark chitin armour panels on chest, shoulders and joints, a full face mask with dull yellow lenses and mandible-like jaw plates, long curly black hair streaming out behind the mask, as a bold graphic stencil in solid near-black with only a few thin light grey inner lines; the only colour is the mustard yellow of the two lenses. A ragged cape blows to the left."
+ }
+]

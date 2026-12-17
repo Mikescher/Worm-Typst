@@ -3,9 +3,9 @@
 
   tools/generate_art.py motifs.json OUTDIR [SLUG...]
 
-motifs.json: list of {"slug", "side": "front"|"back", "motif",
+motifs.json: list of {"slug", "side": "front"|"back"|"spine", "motif",
 "people": optional, a key of PEOPLE,
-"refs": optional, pictures to rework, relative to the repository}. Finished files are skipped, so a rerun only buys what is missing. The key comes from
+"style": a key of SPINE_STYLES, for spines, "refs": optional, pictures to rework, relative to the repository}. Finished files are skipped, so a rerun only buys what is missing. The key comes from
 OPENAI_API_KEY or the git-ignored out/openai.key.
 """
 
@@ -24,7 +24,7 @@ MODEL = os.environ.get("IMAGE_MODEL", "gpt-image-2.6-sunburst")
 QUALITY = os.environ.get("IMAGE_QUALITY", "high")
 USD_PER_OUTPUT_TOKEN = 30 / 1e6
 # multiples of 16, 300 dpi at the print boxes of cover.toml
-SIZES = {"front": "1664x2640", "back": "1664x1040"}
+SIZES = {"front": "1664x2640", "back": "1664x1040", "spine": "1664x2640"}
 
 STYLE = (
     "Painterly digital illustration with visible loose brushwork, for a book cover. Muted grey-green to "
@@ -40,6 +40,22 @@ PEOPLE = {
 LAYOUT = {
     "front": "Portrait. The main subject sits in the upper two thirds; the bottom quarter is calm, pale mist.",
     "back": "Landscape, wide calm composition.",
+    "spine": (
+        "A single isolated cut-out figure on a fully transparent background: no scenery, no fog, no ground, no shadow. "
+        "Portrait, seen from the head to the middle of the thighs; the lower edge of the image cuts the legs off cleanly. "
+        "The figure stands in the right half and faces left, the wind blows the hair far to the left. The head is near the "
+        "top, nothing touches the left or top edge."
+    ),
+}
+SPINE_STYLES = {
+    "painted": (
+        "Painterly digital illustration with visible loose brushwork, muted grey-green to blue-grey palette with deep "
+        "blacks, crisp outer silhouette. No text, no lettering on clothes, no signature, no border."
+    ),
+    "flat": (
+        "Flat vector-like illustration with clean dark outlines, few flat colours, hard-edged shadows and no gradients. "
+        "No text, no lettering on clothes, no signature, no border."
+    ),
 }
 
 
@@ -73,11 +89,13 @@ def generate(entry, outdir):
         return 0.0
     body = {
         "model": MODEL,
-        "prompt": f"{entry['motif']} {LAYOUT[entry['side']]} {PEOPLE[entry.get('people', False)]} {STYLE}",
+        "prompt": f"{entry['motif']} {LAYOUT[entry['side']]} {PEOPLE[entry.get('people', False)]} {SPINE_STYLES.get(entry.get('style'), STYLE)}",
         "size": SIZES[entry["side"]],
         "quality": QUALITY,
         "n": 1,
     }
+    if entry["side"] == "spine":
+        body["background"] = "transparent"
     req = request(body, entry.get("refs"))
     try:
         with urllib.request.urlopen(req, timeout=600) as r:
