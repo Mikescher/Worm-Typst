@@ -251,7 +251,6 @@ function gallery(d) {
 function todo(d) {
   const rows = [
     ['Buchrücken', 'Jetzige Figur behalten oder eine der neuen nehmen?', 'Skitter mit Falter passt am besten zu den Covern. Die gemalte Taylor bleibt am nächsten an der jetzigen Figur.', '#figuren'],
-    ['Absätze', 'Leerzeile zwischen Absätzen (jetzt, wie kkzinho) oder Einzug wie in gewöhnlichen Romanen? Einzug spart deutlich Seiten.', 'Vor dem Druck entscheiden, weil sich Seitenzahl und Rückenbreite ändern', ''],
     ['Druckerei', 'Lulu oder epubli? Das Layout ist zurzeit auf Lulu eingestellt.', 'Zuerst nur Band I als Probeexemplar bestellen', ''],
   ];
   $('#todo').innerHTML = rows.map(([a, b, c, l]) => `<tr><td><b>${l ? `<a href="${l}">${a}</a>` : a}</b></td><td>${b}</td><td>${c}</td></tr>`).join('');
