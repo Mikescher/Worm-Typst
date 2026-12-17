@@ -27,7 +27,7 @@ Leaning close, Tasha hissed, “Do I need to call security, you little idiot?”
 
 “I #emph[really] hate being called stupid,” the girl spoke, meeting Tasha’s eyes with a glare.
 
-“You must be new around here if you aren’t-“
+“You must be new around here if you aren’t-”
 
 “Shut the fuck up,” the girl interrupted her, with enough force and hostility that Tasha stopped mid-sentence. “Breathe in my face again and I’m gonna gag. Your breath smells like vomit and a halfhearted attempt at covering up the smell with candy.”
 
@@ -45,7 +45,7 @@ Tasha felt a cold feeling in the pit of her stomach.
 
 As the saleswoman left the store, the door banging closed behind her, Daniella stared first at the door her coworker had just escaped through, then at the ratty little girl.
 
-The girl turned her head, pretending to examine a jacket, so she could hide a vulpine smile that spread across her face.
+#before-break[The girl turned her head, pretending to examine a jacket, so she could hide a vulpine smile that spread across her face.]
 
 #scenebreak()
 
@@ -63,7 +63,7 @@ Tattletale grinned. Sometimes you couldn’t do anything else. “We are so fuck
 
 “Everyone is. Even Legend,” Grue replied.
 
-“Listen,” she said, “If I die-“
+“Listen,” she said, “If I die-”
 
 “None of us are dying,” Grue spoke, his voice hard.
 
@@ -97,7 +97,7 @@ She cast another glance Skitter’s way. She should’ve asked, before they part
 
 Tattletale grinned, turning her full attention to the Endbringer from beneath the waves. It was crouching, preparing to charge.
 
-Using her power wasn’t a switch she turned on. It was letting the walls come down, letting the information start pouring in. It meant a killer migraine if she used it too much, especially on people or living things, but if she had a headache three hours from now, it would be a damn good thing. It would mean she was alive.
+#before-break[Using her power wasn’t a switch she turned on. It was letting the walls come down, letting the information start pouring in. It meant a killer migraine if she used it too much, especially on people or living things, but if she had a headache three hours from now, it would be a damn good thing. It would mean she was alive.]
 
 #scenebreak()
 
@@ -198,7 +198,7 @@ There were people all over the Boardwalk. The tourists watched with idle curiosi
 
 He forced her into a side street, then rounded a corner so they were behind the row of stores. He shoved her against a wall, held her there.
 
-She spoke, “Tell me what they’re paying you, I’ll double it. I won’t have the money right away, but-“
+She spoke, “Tell me what they’re paying you, I’ll double it. I won’t have the money right away, but-”
 
 “Not negotiating,” the enforcer spoke.
 
@@ -233,7 +233,7 @@ Lisa accepted the phone and held it to one ear.
 
 She glanced at the weapons the three hired guns had in hand.
 
-“I’m listening.”
+#before-break[“I’m listening.”]
 
 #scenebreak()
 
@@ -293,7 +293,7 @@ That gave her pause. But she could imagine Grue shouting at her, “Something we
 
 #indented(1)[#emph[No vulnerable organs, hyperdurable tissues: simple organs exist at core of torso, where there is highest amount of surrounding tissues. Optimal thickness of layer and narrowness of body part at upper arms, just before shoulder joint, and upper thighs, just below hip joint.]]
 
-Something she – everyone – could use. She pressed the button for the communicator on her armband, “He’s got weak points, sort of. He’ll take the most damage at the arm-“
+Something she – everyone – could use. She pressed the button for the communicator on her armband, “He’s got weak points, sort of. He’ll take the most damage at the arm-”
 
 She was cut off by a blared warning from the armband, and a shuddering rumble of the roof she and the squad of ranged combatants had gathered on. The rumbling only intensified with each passing second.
 
@@ -333,7 +333,7 @@ Not even looking her way, Leviathan raised one claw in Tattletale’s general di
 
 The sting of the spray and the salt of the water blinded her. There was a brief dizzying moment where she realized she couldn’t tell which way was up. She realized she was falling.
 
-#emph[Stupid, ]the thought was an accusation, biting, directed wholly at herself.
+#before-break[#emph[Stupid, ]the thought was an accusation, biting, directed wholly at herself.]
 
 #scenebreak()
 

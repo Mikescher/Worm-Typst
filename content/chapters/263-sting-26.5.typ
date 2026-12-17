@@ -285,9 +285,9 @@ I didn’t wait for a response. My console was displaying an incoming message.
 
 “Helicopter?”
 
-“#emph[A.I. suits aren’t cooperating. I’d send one against Hatchet if they were-“]
+“#emph[A.I. suits aren’t cooperating. I’d send one against Hatchet if they were-”]
 
-#emph[“]Defiant?#emph[“]
+#emph[“]Defiant?#emph[”]
 
 #emph[“One suit just took off. Reinforcing the Undersiders.”]
 
@@ -349,7 +349,7 @@ Another pause. Was he typing something?
 
 That said, he hung up. #emph[No pleasantries]\.
 
-It was a relief. Down to business.
+#before-break[It was a relief. Down to business.]
 
 #scenebreak()
 
@@ -367,7 +367,7 @@ But the first wave of capes had been whittled down, going silent on the radio be
 
 Now, as the teams moved through the city, there was nothing on the video, which ruled out Nice Guy. That left only a few options.
 
-“#emph[Stranger protocols in effect],” the captain of the Dragon’s Teeth reported. “#emph[We’re going full dark. Eyes on the lightning.]“
+“#emph[Stranger protocols in effect],” the captain of the Dragon’s Teeth reported. “#emph[We’re going full dark. Eyes on the lightning.]”
 
 “Eyes on the lightning,” I responded. For the moment, I was filling in for Dragon’s absence and Defiant’s preoccupation. I knew about the Dragon’s teeth, had studied their operations book. I wasn’t an armchair general, but I’d have to settle for being one here..
 
@@ -495,7 +495,7 @@ I noted the capes who were present and still in fighting shape. I’d hoped for 
 
 I dialed Hoyden’s phone, watched her pick up on the video.
 
-“Need a hand with something,” I said. “I’m going to send a ship your way.”
+#before-break[“Need a hand with something,” I said. “I’m going to send a ship your way.”]
 
 #scenebreak()
 
@@ -521,7 +521,7 @@ The Undersiders stood far enough away from the Siberian cube that the camera cou
 
 “You’ve been wrong.”
 
-“#emph[I’m right. I swear. Now stop fretting!] Wait…#emph[“]#emph[ \
+“#emph[I’m right. I swear. Now stop fretting!] Wait…#emph[”]#emph[ \
 ]
 
 The Siberians left, engaging in another brief spree, attacking civilians.
@@ -574,7 +574,7 @@ One more group to handle.
 
 “#emph[I’m coming too,]” Parian said.
 
-“#emph[I’ll be on the comms],” Tattletale responded.
+#before-break[“#emph[I’ll be on the comms],” Tattletale responded.]
 
 #scenebreak()
 
@@ -737,7 +737,7 @@ A pause, as if waiting for me to realize what I was saying. This was the guy tha
 “#emph[I’ll come,” ]he said, again.#emph[ \
 ]
 
-“Glad to have you,” I said.
+#before-break[“Glad to have you,” I said.]
 
 #scenebreak()
 
@@ -757,7 +757,7 @@ Nilbog’s army seemed endless. We’d only seen a fraction of it. It flowed ove
 
 We weren’t being #emph[overwhelmed]\. Any cape was stronger than the typical starved, desperate, reckless monster. But this was definitely not helping.
 
-A man’s voice came over the comms. “#emph[Three new locations with attacks. Coordinated strikes. Harbingers sighted. They are reinforced by Nilbog’s creations.]“
+A man’s voice came over the comms. “#emph[Three new locations with attacks. Coordinated strikes. Harbingers sighted. They are reinforced by Nilbog’s creations.]”
 
 #emph[Bonesaw got something set up already], I thought.
 

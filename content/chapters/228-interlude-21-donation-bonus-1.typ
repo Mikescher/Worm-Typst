@@ -353,7 +353,7 @@ He could see the man’s expression shifting, the dawning realization that there
 
 “Then I could have escaped? A chance I might have returned home?”
 
-“No. There was never a chance you might escape.”
+#before-break[“No. There was never a chance you might escape.”]
 
 #scenebreak()
 
@@ -465,7 +465,7 @@ Barring incidents like earlier in the day, it had been a long time since he had 
 
 The costume, neatly folded on a shelf at the end of the closet, seemed so very small as he unfolded it.
 
-Even the smell, it brought back memories.
+#before-break[Even the smell, it brought back memories.]
 
 #scenebreak()
 
@@ -558,7 +558,7 @@ Or…
 
 “Make a name for myself.”
 
-Jack smiled.
+#before-break[Jack smiled.]
 
 #scenebreak()
 

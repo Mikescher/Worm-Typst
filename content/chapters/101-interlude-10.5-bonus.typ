@@ -16,7 +16,7 @@ Checking observation framework… Complete. \
 Checking complex social intelligence emulator… Complete. \
 Checking inspiration apparatus… Complete.
 
-No corruption, everything in working order. Core system restored. Loading…
+#before-break[No corruption, everything in working order. Core system restored. Loading…]
 
 #scenebreak()
 

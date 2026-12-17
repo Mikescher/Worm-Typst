@@ -145,7 +145,7 @@ Weld spoke, disturbing him from his thoughts, “I just got a message. PRT is on
 
 Hearing the unenthusiastic replies of his teammates, Kid Win realized that the rest of the team wasn’t in any better of a mood than he was. Losing had a way of doing that.
 
-Strangely comforting.
+#before-break[Strangely comforting.]
 
 #scenebreak()
 
@@ -157,7 +157,7 @@ Strangely comforting.
 
 Vista leaned forward, “Maybe a serial killer?”
 
-“We should focus on what we do know,” Weld shook his head. “As far as tonight’s patrols-“
+“We should focus on what we do know,” Weld shook his head. “As far as tonight’s patrols-”
 
 “Actually,” Kid Win cut in, “Sorry. But I have one theory.”
 
@@ -233,7 +233,7 @@ Pausing, Weld glanced at Clockblocker, as if expecting a response. When Clockblo
 
 “Now, about the paperwork you guys have been submitting, there’s been a few recurring problems…”
 
-Kid Win sighed and settled into his seat. This was going to be a little while.
+#before-break[Kid Win sighed and settled into his seat. This was going to be a little while.]
 
 #scenebreak()
 
@@ -283,7 +283,7 @@ Kid Win obliged. Chariot was the last to take a seat. Was he reluctant, somethin
 
 “Four.”
 
-“Trevor!” Chariot’s mom admonished, “They offer funding, education-“
+“Trevor!” Chariot’s mom admonished, “They offer funding, education-”
 
 “We do,” Kid Win interrupted. #emph[If mom pushes, this guy’s only going to ]get less interested. #emph[Shit, a four is low. ]#emph[Maybe if I do the talking…] “It’s good money, with room for better money. #emph[Especially] for a tinker like you or me.”
 

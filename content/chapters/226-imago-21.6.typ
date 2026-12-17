@@ -481,7 +481,7 @@ They were more or less in ship-shape when we arrived. Regent was propped up agai
 
 The entire group, even the straight-backed Ambassadors, seemed to react with relief.
 
-“Guess my sister has one more kill under her belt,” Regent commented. “Fourteen voices in Cherish’s head to keep her company as she spends the next few centuries alone at the bottom of the bay.”
+#before-break[“Guess my sister has one more kill under her belt,” Regent commented. “Fourteen voices in Cherish’s head to keep her company as she spends the next few centuries alone at the bottom of the bay.”]
 
 #scenebreak()
 

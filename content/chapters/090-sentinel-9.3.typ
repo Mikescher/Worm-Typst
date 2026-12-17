@@ -275,7 +275,7 @@ She nodded.
 
 When they returned, the Wards and Glory Girl were out in the hallway. The PRT officers were rushing out of the room, pulling their helmets on.
 
-“You’re back,” Weld informed them, “Just in time. Class is cancelled. We’ve got trouble.”
+#before-break[“You’re back,” Weld informed them, “Just in time. Class is cancelled. We’ve got trouble.”]
 
 #scenebreak()
 

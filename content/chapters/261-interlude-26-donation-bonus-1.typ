@@ -89,7 +89,7 @@ The data altered further as Dragon relinquished control of the Azazels to her cr
 
 Voice modelling program loading… Complete.
 
-“#emph[Ten more members of the Nine have been dealt with],” Dragon reported the victory on every channel. “#emph[Seven Cherishes and two Crawlers deceased, one King captured. Will move to containment and interrogate shortly.]”
+#before-break[“#emph[Ten more members of the Nine have been dealt with],” Dragon reported the victory on every channel. “#emph[Seven Cherishes and two Crawlers deceased, one King captured. Will move to containment and interrogate shortly.]”]
 
 #scenebreak()
 
@@ -171,11 +171,11 @@ Saint smiled. “You’ve said that before, that there’s trouble on the way.�
 
 “#emph[It should be over before you can get this far, Weaver.”]
 
-“#emph[I still want to come. We’ve got to get these hostages sorted out, and I can leave in a minute.]“
+“#emph[I still want to come. We’ve got to get these hostages sorted out, and I can leave in a minute.]”
 
 “#emph[You’ll only be allowed to watch from afar, if there’s even anything to watch. Quarantine applies to you too.”]
 
-“#emph[I know.]“
+“#emph[I know.]”
 
 “#emph[I’ll give you the coordinates for the interception area. You can watch with Golem. He’s coming too. It’ll be on your computer in a moment.”]
 
@@ -259,7 +259,7 @@ Dobrynja frowned. “The program? You can’t do it #emph[now]\. Peoples lives a
 
 “Communications with Teacher are too slow,” Saint replied.
 
-Saint stared at the blinking prompt below the confirmation request.
+#before-break[Saint stared at the blinking prompt below the confirmation request.]
 
 #scenebreak()
 
@@ -309,7 +309,7 @@ The entire living room was set up with computers. He drew his miniature crowbar 
 
 A plastic box, bright orange, no bigger than a toaster.
 
-He seized it, then stuffed it into the bag he’d brought with him.
+#before-break[He seized it, then stuffed it into the bag he’d brought with him.]
 
 #scenebreak()
 
@@ -353,7 +353,7 @@ It was packed with chips. A voice came from a speaker Geoff couldn’t identify.
 
 “#emph[I am the most powerful tinker in the world, and I’ve managed to keep my name secret. People, both good and bad, would want to capture me and use me to their own ends. I prefer to remain free.]
 
-“#emph[But freedom has its price. I create life, much as a god might, and I have come to fear my creations. They have so much potential, and even with the laws I set, I can’t trust they’ll listen.]“
+“#emph[But freedom has its price. I create life, much as a god might, and I have come to fear my creations. They have so much potential, and even with the laws I set, I can’t trust they’ll listen.]”
 
 “Oh man,” Geoff said. “#emph[That’s] not a good thing.”
 
@@ -367,11 +367,11 @@ It was packed with chips. A voice came from a speaker Geoff couldn’t identify.
 
 “I was close.”
 
-The voice continued without pause. “#emph[And what I provide you with here are tools. Ways to find my creations, to discern which of them might have deviated from the original plan, ways to kill them if they prove out of line. Ways to control and harness them.]“
+The voice continued without pause. “#emph[And what I provide you with here are tools. Ways to find my creations, to discern which of them might have deviated from the original plan, ways to kill them if they prove out of line. Ways to control and harness them.]”
 
 Geoff frowned.
 
-“#emph[They are my children, and as much as I harbor a kind of terror for what they could do, I love them and hope for great things from them. To keep their power from falling into the wrong hands, I have included a stipulation that a law enforcement officer must input a valid badge number into this device-“]
+“#emph[They are my children, and as much as I harbor a kind of terror for what they could do, I love them and hope for great things from them. To keep their power from falling into the wrong hands, I have included a stipulation that a law enforcement officer must input a valid badge number into this device-”]
 
 Geoff glanced at Margaret.
 
@@ -379,13 +379,13 @@ Geoff glanced at Margaret.
 
 “You can’t say #emph[no],” he responded.
 
-The voice continued without pause. “-#emph[which must be input within three hours of the time this box was opened.]“
+The voice continued without pause. “-#emph[which must be input within three hours of the time this box was opened.]”
 
 “Hurry, Mischa,” Geoff said, speaking over the voice.
 
 “What?”
 
-“We’re hours away from dry land. Get this boat moving! We can convince Margaret on the way!”
+#before-break[“We’re hours away from dry land. Get this boat moving! We can convince Margaret on the way!”]
 
 #scenebreak()
 

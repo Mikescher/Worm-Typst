@@ -39,7 +39,7 @@ I tried opening my eyes again. I recognized the face. Brian. Lisa joined him at 
 
 “That, honey, is the only reason we’ve been trying to wake you up. You’ve been using your power while you sleep, and every bug in the neighborhood has been gathering here to crawl on you. Not all at once, not all together, but they’re adding up and someone’s going to notice.”
 
-Brian looked across the room, ” We’ve got the windows and doors sealed with saran wrap and tape, and they’re still getting in. Can’t take you anywhere like this, and the good doctor here needs us to clear out in case a real patient comes in.”
+Brian looked across the room, “We’ve got the windows and doors sealed with saran wrap and tape, and they’re still getting in. Can’t take you anywhere like this, and the good doctor here needs us to clear out in case a real patient comes in.”
 
 “What I need is a sterile work environment,” the old man groused, “One that isn’t ridden with cockroaches and-”
 
@@ -63,7 +63,7 @@ Lisa briefly disappeared from my field of vision, “But she’s right. There’
 
 “Shh. Relax. It’s fine. Just send the bugs away, and you can go back to sleep. We’re handling everything, okay?”
 
-It #emph[was] okay. I drifted off.
+#before-break[It #emph[was] okay. I drifted off.]
 
 #scenebreak()
 

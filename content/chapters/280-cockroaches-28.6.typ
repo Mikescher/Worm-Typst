@@ -281,7 +281,7 @@ I went. There was a gravity here of its own. If I didn’t go now, I wouldn’t 
 
 The introvert, seeking out people, and the extrovert left with only a silent Endbringer for company.
 
-#emph[I’ll be back soon], I thought.
+#before-break[#emph[I’ll be back soon], I thought.]
 
 #scenebreak()
 
@@ -329,7 +329,7 @@ I did. Two years older#emph[. ]Mai, Ephraim, Mason and Katy. Aiden and Jessie we
 
 They shuffled their feet. Mai raised a hand in a shy wave, but that was it.
 
-“It’s not anything personal,” Charlotte said. “You’re famous, and we watched videos of you online. The O.J. and-“
+“It’s not anything personal,” Charlotte said. “You’re famous, and we watched videos of you online. The O.J. and-”
 
 I groaned aloud.
 
@@ -493,7 +493,7 @@ It still meant the world to me.
 
 “Doorway, please,” I said. “#emph[Faceti]\.”
 
-The portal opened in the air.
+#before-break[The portal opened in the air.]
 
 #scenebreak()
 
@@ -619,7 +619,7 @@ Glenn smiled. “I #emph[have] missed talking with you. There’s no stopping an
 
 “Which means,” Glenn said, “I shouldn’t act dense. You came here for a reason, something that isn’t thanking me.”
 
-“I just… I guess I wanted to say… I’m a lot closer to figuring out who I am. Where I fit. A bit ago, I would have said I decided, but-“
+“I just… I guess I wanted to say… I’m a lot closer to figuring out who I am. Where I fit. A bit ago, I would have said I decided, but-”
 
 “Doubt in the final moments,” Glenn said. “Well, that’s something I understand.”
 
@@ -665,7 +665,7 @@ A portal opened behind me. A member of the New York Wards. A little bedraggled.
 
 I nodded.
 
-“Doorway. To Miss Militia.”
+#before-break[“Doorway. To Miss Militia.”]
 
 #scenebreak()
 
@@ -707,7 +707,7 @@ I drew a small notepad from my belt, then a pen.
 
 #indented(1)[#emph[– Taylor Hebert.]]
 
-I folded it up and gave it to my swarm to deliver. I didn’t wait to see her reaction before whispering, “#emph[Doorway. Tattletale.]”
+#before-break[I folded it up and gave it to my swarm to deliver. I didn’t wait to see her reaction before whispering, “#emph[Doorway. Tattletale.]”]
 
 #scenebreak()
 

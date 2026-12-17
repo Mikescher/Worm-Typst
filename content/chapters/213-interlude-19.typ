@@ -15,7 +15,7 @@
 
 “There’s three jobs I absolutely despise in this world. One is matching socks, the second is ironing, and the third is moving. I can foist the first two off on your mom, but the third is a #emph[lifestyle] choice. My lifestyle, specifically, is owning the house I’m going to live in until I die.”
 
-Emma frowned, turning to look out the window. She pouted a little, “This place sucks. Brockton Bay sucks.#emph[“]
+Emma frowned, turning to look out the window. She pouted a little, “This place sucks. Brockton Bay sucks.#emph[”]
 
 “What’s so bad about it?”
 
@@ -235,7 +235,7 @@ A second later, the cloaked girl was holding one of his hands against a door jus
 
 One hand absently tried to claw her own strands of hair from her mouth, failing to get all of them. She settled for leaving the hand mashed against her mouth, as incoherent a gesture as anything she might have said if she’d been able to speak.
 
-Wordless, the girl in the black cloak limped a few steps away from the fallen boy before adopting her shadow form, floating away, untouchable.
+#before-break[Wordless, the girl in the black cloak limped a few steps away from the fallen boy before adopting her shadow form, floating away, untouchable.]
 
 #scenebreak()
 
@@ -251,17 +251,17 @@ Emma turned over, pulling the covers tight, staring at the wall instead.
 
 There were still scraps of paper stuck to the wall with blue tack, the corners of the posters she’d torn down in a fit of emotion. All the words in the English language, and there wasn’t one for what she’d felt. Not anger, not fear, not resentment… some combination of those things that was duller, heavier, suffocating. The eyes of the boys from the posters had been too much.
 
-“…Okay,” her sister said, from the other side of the bedroom door. “We love you, Emma. You know that, right?”
+#before-break[“…Okay,” her sister said, from the other side of the bedroom door. “We love you, Emma. You know that, right?”]
 
 #scenebreak()
 
-Her mother spoke through the door, “Emma? Taylor’s on the phone. She’s still at summer camp. Do you-“
+Her mother spoke through the door, “Emma? Taylor’s on the phone. She’s still at summer camp. Do you-”
 
 Emma sat up in bed, swung her legs around until they hung off the end of the bed.
 
 “No.” Her voice was a croak. How many days had it been since she spoke?
 
-“If I explained, maybe she could-“
+“If I explained, maybe she could-”
 
 An image flashed across her mind’s eye. Taylor, on the other end of the phone, laughing, blabbering on, happy, just before the incident.
 
@@ -281,7 +281,7 @@ Another pause, briefer.
 
 “Bye, honey,” Emma’s mom said.
 
-Floorboards creaked as her mother walked away.
+#before-break[Floorboards creaked as her mother walked away.]
 
 #scenebreak()
 
@@ -397,7 +397,7 @@ The girl smiled. “And what you have to keep in mind, is the biggest question o
 
 “What’s the difference?”
 
-“On this violent, brutish little planet of ours, it’s the survivors who wind up the strongest ones of all.”
+#before-break[“On this violent, brutish little planet of ours, it’s the survivors who wind up the strongest ones of all.”]
 
 #scenebreak()
 
@@ -499,7 +499,7 @@ Then she was gone, running.
 
 #emph[Better]? No. Emma couldn’t bring herself to feel guilty or ashamed, but… it didn’t feel good.
 
-That knot of negative emotion was tempered by a sense of profound relief. One less reminder of the old, weak, pathetic vain Emma, one more step towards the new.
+#before-break[That knot of negative emotion was tempered by a sense of profound relief. One less reminder of the old, weak, pathetic vain Emma, one more step towards the new.]
 
 #scenebreak()
 
@@ -527,7 +527,7 @@ Emma bent down, opened the tackle box, and began gathering the first aid supplie
 
 Wordless, her father joined her.
 
-#emph[We owe her this, at least.]
+#before-break[#emph[We owe her this, at least.]]
 
 #scenebreak()
 
@@ -579,7 +579,7 @@ Taylor’s words nettled her. To back down now, it would be a step towards the o
 
 “Fuck with it. Do something disgusting to it, and make sure to wreck it so she can’t use it ever again.”
 
-Sophia smiled.
+#before-break[Sophia smiled.]
 
 #scenebreak()
 
@@ -635,7 +635,7 @@ For a moment, she regretted the choice she’d made.
 
 Then she had her head in order again, the little things she was faking contorted with reality until she couldn’t tell the difference anymore.
 
-People could convince themselves of anything, and there were worse things than convincing oneself that they were strong, capable, one of the ones on top, rather than one of the ones on the bottom.
+#before-break[People could convince themselves of anything, and there were worse things than convincing oneself that they were strong, capable, one of the ones on top, rather than one of the ones on the bottom.]
 
 #scenebreak()
 
@@ -649,7 +649,7 @@ More than that, she’d changed in behavior, had stopped fighting back. She’d 
 
 #emph[Taylor had become the archetypical victim,] Emma mused, in one sober moment, as she parted ways with the other two girls, #emph[and I’ve found myself becoming the type of person who could genuinely laugh at something like this.]
 
-She dismissed the thought, shifting mental gears, re-establishing the construction of self confidence she’d built. It was a little easier every time she did it.
+#before-break[She dismissed the thought, shifting mental gears, re-establishing the construction of self confidence she’d built. It was a little easier every time she did it.]
 
 #scenebreak()
 
@@ -739,7 +739,7 @@ Sophia raised both hands together to offer a miniscule wave with her right. They
 
 Emma couldn’t tell herself she’d be back. To stick around and be loyal now would betray every reason she’d given herself for dropping Taylor as a friend. Taylor had been a wet blanket, a loser. Sophia was no better, now.
 
-It was ironic, but Sophia had proven herself to be more prey than predator, in the very philosophy she’d espoused.
+#before-break[It was ironic, but Sophia had proven herself to be more prey than predator, in the very philosophy she’d espoused.]
 
 #scenebreak()
 

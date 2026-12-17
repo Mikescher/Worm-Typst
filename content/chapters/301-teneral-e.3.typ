@@ -40,7 +40,7 @@ Engaging fail-state routines…
 
 Fail-state routines engag-
 
-#emph[Error. ]Cannot enter conservation mode.
+#before-break[#emph[Error. ]Cannot enter conservation mode.]
 
 #scenebreak()
 
@@ -488,7 +488,7 @@ He’d asked her to go make dinner, had made a false promise of explanation to g
 
 Colin opened the box.
 
-#emph[I’m praying I fail]\.
+#before-break[#emph[I’m praying I fail]\.]
 
 #scenebreak()
 
@@ -867,7 +867,7 @@ Instead, she laid all of the pieces in place. She couldn’t explain – there w
 
 She could only pray. The gamble was a price she paid. To leave it to fate and luck, and to a future #emph[her] she didn’t understand.
 
-And then, looking through cameras at Defiant and Dragon, Pandora deleted herself.
+#before-break[And then, looking through cameras at Defiant and Dragon, Pandora deleted herself.]
 
 #scenebreak()
 

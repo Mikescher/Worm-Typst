@@ -151,7 +151,7 @@ We nodded. I had only the one good arm, my other shoulder still tender, so I wal
 
 I was surprised that she cooperated. If she’d delayed us by forcing us to carry her, she might have bought time for reinforcements to arrive. If we’d forced the issue with violence, it would have reinforced her argument.
 
-In her shoes, I might have done it, just to apply that stress to my enemy. It said something that she didn’t. I just wasn’t sure what.
+#before-break[In her shoes, I might have done it, just to apply that stress to my enemy. It said something that she didn’t. I just wasn’t sure what.]
 
 #scenebreak()
 
@@ -387,7 +387,7 @@ Tattletale frowned. “Yeah. You’re right. But it’s going to take time.”
 
 “We did okay with the last fight,” Imp said.
 
-“Barely,” I cut in, at the same moment Grue said, “We didn’t-“
+“Barely,” I cut in, at the same moment Grue said, “We didn’t-”
 
 “We walked away,” Imp clarified.
 

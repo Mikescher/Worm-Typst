@@ -611,7 +611,7 @@ This time, when the villains emerged, they did so with arms raised in surrender.
 
 “We did it,” I muttered.
 
-“#emph[Be wary of Watch],” Revel said. “#emph[Containment foam him first, then move him to a truck. Good job, Wards.]”
+#before-break[“#emph[Be wary of Watch],” Revel said. “#emph[Containment foam him first, then move him to a truck. Good job, Wards.]”]
 
 #scenebreak()
 
@@ -627,11 +627,11 @@ They gathered into a rough humanoid shape. My shape. A swarm-clone.
 
 “No!” she shouted, as if her refusal to accept it could banish the thing from existence.
 
-“#emph[Let’s chat],” I communicated through the swarm. “#emph[Off the record.]#emph[“]
+“#emph[Let’s chat],” I communicated through the swarm. “#emph[Off the record.]#emph[”]
 
 “Screw you! Driving me out into the cold, fucking with us without a fair fight? Go die in a fire!”
 
-“#emph[I’ve been in a lot of fights,]” I commented, “#emph[Rare to have one that’s actually fair. Most are pretty brutally one sided.]“
+“#emph[I’ve been in a lot of fights,]” I commented, “#emph[Rare to have one that’s actually fair. Most are pretty brutally one sided.]”
 
 “Do you not hear me? Screw yourself!”
 
@@ -641,17 +641,17 @@ The swarm advanced a little, and she shrunk back.
 
 “#emph[Nice]?”
 
-“#emph[The three strike rule, cowboys and indians, counting coup…]“
+“#emph[The three strike rule, cowboys and indians, counting coup…]”
 
 “You’re cracked. The fuck are you talking about?”
 
-“#emph[It doesn’t matter. Things are shifting. People are relaxing when they shouldn’t be, because Behemoth died, and-]“
+“#emph[It doesn’t matter. Things are shifting. People are relaxing when they shouldn’t be, because Behemoth died, and-]”
 
 “Pat yourself on the back more, why don’t you? I saw that video.”
 
 #emph[Everyone did], I thought.
 
-I couldn’t let her get me off topic. “#emph[I’m going to tell you what I would’ve wanted to hear if I found myself in your shoes, at this point in time.]“
+I couldn’t let her get me off topic. “#emph[I’m going to tell you what I would’ve wanted to hear if I found myself in your shoes, at this point in time.]”
 
 “Oh, #emph[so] generous.”
 
@@ -659,7 +659,7 @@ I couldn’t let her get me off topic. “#emph[I’m going to tell you what I w
 
 “Whatever.”
 
-“#emph[And the other group? They’re the people who’ve finally found a glimmer of hope, and they’re relaxing, thinking maybe we can take out the remaining Endbringers, maybe the world can go back to normal.]“
+“#emph[And the other group? They’re the people who’ve finally found a glimmer of hope, and they’re relaxing, thinking maybe we can take out the remaining Endbringers, maybe the world can go back to normal.]”
 
 She snorted.
 
@@ -829,7 +829,7 @@ I didn’t mention it. I had my pride, but it wasn’t something worth fighting 
 
 “Hopefully we’ll see more of the same from you in the future,” the Mayor said.
 
-The Director started to speak, deflecting, but I cut in. “Actually-“
+The Director started to speak, deflecting, but I cut in. “Actually-”
 
 Eyes fell on me.
 
@@ -851,7 +851,7 @@ The moment the Mayor wasn’t looking, the Director shot me a glance, a dangerou
 
 “Give me a day to recuperate, maybe two days if the other Wards need it, I’d be down for another. We could potentially hit seven or eight major targets in the next two weeks, if you wanted. Each of them would be major targets, villains who aren’t playing along, who are more trouble than they’re worth.”
 
-The Director shook his head. “I think that may be extreme. The resources expended, funding-“
+The Director shook his head. “I think that may be extreme. The resources expended, funding-”
 
 “Funding can be conjured up for a project like this,” the Mayor said. “Imagine the impact. Can we do this with the Protectorate team as well? Switch off with the minors?”
 

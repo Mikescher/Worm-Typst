@@ -279,7 +279,7 @@ I’d flipped the switches, shifted them into breeding mode, and I was working o
 
 Defiant was returning. I stepped away from Canary and Imp to greet him.
 
-“Let’s go,” he said.
+#before-break[“Let’s go,” he said.]
 
 #scenebreak()
 

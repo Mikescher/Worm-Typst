@@ -133,7 +133,7 @@ A ding sounded, before the announcement sounded throughout the train. “#emph[T
 
 “You’re doing the same thing as me, then. A reunion.”
 
-“Of sorts,” The teenager said, slinging the backpack over one shoulder. “Thank you for the talk.”
+#before-break[“Of sorts,” The teenager said, slinging the backpack over one shoulder. “Thank you for the talk.”]
 
 #scenebreak()
 
@@ -414,7 +414,7 @@ A white lie for a friend. Taylor would have blamed herself, maybe rightly, maybe
 
 That said, she held a glass out to her left, and she poured a splash out onto the carpet in front of the empty seat in the corner.
 
-Despite her best efforts, Tattletale couldn’t help but meet Dinah’s eyes.
+#before-break[Despite her best efforts, Tattletale couldn’t help but meet Dinah’s eyes.]
 
 #scenebreak()
 
@@ -662,7 +662,7 @@ She stopped in her tracks.
 
 In the crowd, a boy with dark curls, a little bit of a slouch, and a white t-shirt.
 
-#emph[Alec]?
+#before-break[#emph[Alec]?]
 
 #scenebreak()
 
@@ -782,7 +782,7 @@ Twenty soldiers, only a small share of Tattletale’s full organization. The kid
 
 “Fuck yeah,” Imp said.
 
-“Mm,” Rachel offered a nonsyllabic response.
+#before-break[“Mm,” Rachel offered a nonsyllabic response.]
 
 #scenebreak()
 

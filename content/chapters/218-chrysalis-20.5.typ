@@ -447,7 +447,7 @@ It didn’t really matter.
 
 “…Empire…”
 
-A collection of voices, a jumble, to the point that I couldn’t take it all in.
+#before-break[A collection of voices, a jumble, to the point that I couldn’t take it all in.]
 
 #scenebreak()
 

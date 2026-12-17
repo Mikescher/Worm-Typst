@@ -267,7 +267,7 @@ I reached for the weapon, then saw Defiant pull his hand back. “Be aware of th
 
 I saw one of the switches, then took hold of the knife.
 
-“Keep it away from heat. If the growths start knuckling together, then it’s probably clogged at the air intake. You can unscrew the cap at the butt of the knife and access the air intake there. Bake it at roughly five hundred degrees to clear it, then thoroughly vacuum. Pay attention to how long it takes the growths to hit maximum length… you’ll know because the colors at the ends are a lighter gray. Three point seven seconds is the optimum time. If it takes shorter then you’ll know something’s wrong with-“
+“Keep it away from heat. If the growths start knuckling together, then it’s probably clogged at the air intake. You can unscrew the cap at the butt of the knife and access the air intake there. Bake it at roughly five hundred degrees to clear it, then thoroughly vacuum. Pay attention to how long it takes the growths to hit maximum length… you’ll know because the colors at the ends are a lighter gray. Three point seven seconds is the optimum time. If it takes shorter then you’ll know something’s wrong with-”
 
 “The knife won’t degrade too much in the next day,” Dragon said. “And we #emph[have] spares, thanks to Masamune.”
 
@@ -331,7 +331,7 @@ Then, as it opened, I impulsively gave Dragon a hug. Returning a favor she’d g
 
 Tattletale glanced at me. “Ops?”
 
-“Please.”
+#before-break[“Please.”]
 
 #scenebreak()
 
@@ -365,7 +365,7 @@ Canary was the only one, apparently, who met Floret’s standards. Yellow body a
 
 Canary’s eyes widened. “You remember my stage name?”
 
-“You were famous,” he said. “The whole trial thing. You-“
+“You were famous,” he said. “The whole trial thing. You-”
 
 Canary’s expression fell.
 

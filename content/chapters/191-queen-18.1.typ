@@ -159,7 +159,7 @@ I didn’t like the idea of that. That either Coil had molded her, or that she�
 
 I turned to Tattletale, “We don’t have access to all of Coil’s resources, now. Or Calvert’s, for that matter. Can you find us a doctor who we can trust?”
 
-“Someone you can trust? No. But I can find someone not altogether #emph[un]#emph[trustworthy.]”
+#before-break[“Someone you can trust? No. But I can find someone not altogether #emph[un]#emph[trustworthy.]”]
 
 #scenebreak()
 
@@ -439,7 +439,7 @@ Was Dinah showing symptoms that I couldn’t see?
 
 “No. I wouldn’t feel confident in doing that without knowing the substances in her system.”
 
-“Then do a blood screen first,” I said. “If it’s a question of money-“
+“Then do a blood screen first,” I said. “If it’s a question of money-”
 
 “No,” Dinah was the one who spoke. “Has to be the hard way.”
 
@@ -501,7 +501,7 @@ She was afraid? Was it the impending withdrawal?
 
 “And chance the rest of the city does?”
 
-“…Not as high. It depends how I ask the question, but if I do-“
+“…Not as high. It depends how I ask the question, but if I do-”
 
 “No. I get it. If you could ballpark it?”
 

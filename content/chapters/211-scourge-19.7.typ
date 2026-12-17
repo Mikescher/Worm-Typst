@@ -571,7 +571,7 @@ I saw Legend hovering in the air. His fists were clenched, and he was looking do
 
 If I’d had any idea what to say, I might have approached him. I didn’t.
 
-With a command, I directed Atlas away from the discussion that could decide history, maybe even the fate of the world.
+#before-break[With a command, I directed Atlas away from the discussion that could decide history, maybe even the fate of the world.]
 
 #scenebreak()
 

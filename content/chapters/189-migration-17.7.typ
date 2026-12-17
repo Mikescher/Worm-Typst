@@ -302,7 +302,7 @@ Krouse found himself sitting backwards in the driver’s seat. He flipped himsel
 
 He reached for Noelle’s gloved hand and squeezed it, but she didn’t smile, didn’t show any relief. She looked troubled.
 
-He realized why. Her left hand was undamaged where she’d slashed it on the shattered glass of the window.
+#before-break[He realized why. Her left hand was undamaged where she’d slashed it on the shattered glass of the window.]
 
 #scenebreak()
 
@@ -578,7 +578,7 @@ Luke nodded.
 
 “We dose you guys one at a time so we can be sure we have everything under control and minimize any damage. Then we’ll leave before sunrise.”
 
-The others nodded.
+#before-break[The others nodded.]
 
 #scenebreak()
 

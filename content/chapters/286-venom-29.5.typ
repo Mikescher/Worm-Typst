@@ -524,7 +524,7 @@ He left. I looked at the remaining two.
 
 “Be quiet, Imp,” I said. “We’re moving, be ready.”
 
-“#emph[And moving starts with sexy times. Not complaining.]“
+“#emph[And moving starts with sexy times. Not complaining.]”
 
 #emph[For someone who hates being ignored, she seems to demand it from others], I thought. “Sit in the corridor, near where the spiky, scaled guy is now. Tell him to come here. If anyone comes, kiss. Convince them they’re interrupting something private, get angry.”
 
@@ -730,7 +730,7 @@ We made our way down.
 
 “We’ll be in touch,” I said.
 
-“#emph[Attack in Gimel went. Not good, not bad, but it went. Didn’t want to dis…, but now it’s… …Just wanted to let you know. Bracing ours… …r nex… he didn’t show at next location… trying… where he is… Wish us-“]
+“#emph[Attack in Gimel went. Not good, not bad, but it went. Didn’t want to dis…, but now it’s… …Just wanted to let you know. Bracing ours… …r nex… he didn’t show at next location… trying… where he is… Wish us-”]
 
 And then radio silence.
 

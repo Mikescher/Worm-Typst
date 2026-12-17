@@ -417,7 +417,7 @@ I donned the flight pack and fixed my hair where it had been mussed up by the st
 
 Then, as a final token gesture, I picked up a small canister of pepper spray. Symbolic.
 
-“Door,” I said. “To the battlefield.”
+#before-break[“Door,” I said. “To the battlefield.”]
 
 #scenebreak()
 

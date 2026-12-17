@@ -8,8 +8,22 @@
   } else {
     text(size: 0.7em, baseline: -0.1em)[■]
   }
-  block(width: 100%, above: 1.4em, below: 1.4em, sticky: false, align(center, mark))
+  block(width: 100%, above: 1.4em, below: 1.4em, sticky: true, align(center, mark))
 }
+
+// The paragraph before a scene break: a short one stays with it, so that the divider
+// is not the first thing on a page. A long one would leave too large a gap.
+#let before-break(body) = context {
+  let width = page.width - (page.margin.inside + page.margin.outside).length
+  if measure(body, width: width).height < 7em.to-absolute() {
+    block(sticky: true, spacing: par.spacing, body)
+  } else {
+    body
+  }
+}
+
+// words set apart in two columns, row by row
+#let word-columns(..words) = grid(columns: 2, column-gutter: 1.5em, row-gutter: 0.62em, ..words)
 
 #let centered(body) = align(center, body)
 

@@ -321,7 +321,7 @@ She shook her head, “My grandfather needs to stay. He’s spent the latter hal
 
 “If you’re sure,” I told her. She nodded.
 
-I shook her hand.
+#before-break[I shook her hand.]
 
 #scenebreak()
 
@@ -359,7 +359,7 @@ He shook his head. He wasn’t smothered in darkness, so his voice was normal as
 
 It was gratifying to see her glee as she started rifling through the cabinets to find piles of stuff ranging from treats to dry pasta to cases of soda. Grue and I migrated to the empty room that had held the supply crates, where we were able to see Charlotte but not necessarily in earshot.
 
-“If you’re pushing yourself this hard to prove yourself to me-“
+“If you’re pushing yourself this hard to prove yourself to me-”
 
 “It’s not that.”
 
@@ -375,7 +375,7 @@ I felt a flush warm my ears. “I told her not to interfere.”
 
 I shrugged. Couldn’t agree without offending him, but I didn’t disagree either. I’d been stubborn in my own ways too.
 
-He asked, “So do you want to call it even? I said it before, but I thought maybe we could become best friends, somewhere down the line. I’d like to go there again, if you’re willing. If it’s not awkward or-“
+He asked, “So do you want to call it even? I said it before, but I thought maybe we could become best friends, somewhere down the line. I’d like to go there again, if you’re willing. If it’s not awkward or-”
 
 I felt the flush deepen and hurried to interrupt him before he could bring up my asinine confession again, “It’s good. Yes. Let’s go with that.”
 

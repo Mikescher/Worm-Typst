@@ -220,7 +220,7 @@ Golem looked around the group, saw the expressions on faces, saw how even Hoyden
 
 “Okay,” Defiant said.
 
-Then, without so much as a farewell or a ‘good luck’, he hit the enter key.
+#before-break[Then, without so much as a farewell or a ‘good luck’, he hit the enter key.]
 
 #scenebreak()
 
@@ -276,13 +276,13 @@ A second later, he wondered if he should mention this phantom voice. A trick on 
 
 “Thirty one?”
 
-“#emph[More uses of my power. I’ve been testing it, straining it, figuring out my limits. I can’t make promises. Might be less. Might be able to squeeze out more. But it’s the best I can give you.]“
+“#emph[More uses of my power. I’ve been testing it, straining it, figuring out my limits. I can’t make promises. Might be less. Might be able to squeeze out more. But it’s the best I can give you.]”
 
 The numbers clued him in, belatedly.
 
 Dinah Alcott.
 
-“#emph[There’s bigger problems],” she said. Her voice was quiet. “#emph[In two minutes, everyone but you dies. Seventy-two percent chance.]“
+“#emph[There’s bigger problems],” she said. Her voice was quiet. “#emph[In two minutes, everyone but you dies. Seventy-two percent chance.]”
 
 He stopped short.
 
@@ -426,9 +426,9 @@ Another hand, another shelf.
 
 Hoyden exploded, but the Harbingers didn’t get hurt. They spun, spreading the damage around like a person might roll to absorb a fall, ducking and sidestepping to put themselves at the periphery of the effect.
 
-“#emph[Scion’s closing in],” Dinah said. “#emph[Blue, Golem. It’s still blue. I can’t use my power too many times today, but your numbers are getting worse and the answer keeps turning up blue. Retreat, go right, go solo or go back.]“
+“#emph[Scion’s closing in],” Dinah said. “#emph[Blue, Golem. It’s still blue. I can’t use my power too many times today, but your numbers are getting worse and the answer keeps turning up blue. Retreat, go right, go solo or go back.]”
 
-“#emph[Someone needs to intercept Scion],” Weaver said, over the comm system. “#emph[We can’t have him get involved.]“
+“#emph[Someone needs to intercept Scion],” Weaver said, over the comm system. “#emph[We can’t have him get involved.]”
 
 “#emph[You go],” Chevalier said.
 
@@ -462,7 +462,7 @@ The Harbingers didn’t have that ability. A five-story drop. People had died or
 
 “Talk to me, Dinah,” Golem said.
 
-“#emph[Situation’s getting worse. Numbers are getting worse, across the board. I’m not asking any specific questions, but I can sense it, just… the big picture. It’s not working.]“
+“#emph[Situation’s getting worse. Numbers are getting worse, across the board. I’m not asking any specific questions, but I can sense it, just… the big picture. It’s not working.]”
 
 #emph[There’s an answer here, and we can’t see it]\.
 
@@ -488,11 +488,11 @@ He bit his lip, then formed another pair of connected hands to launch himself sk
 
 “Saving Tecton, red or blue.”
 
-“#emph[Golem, we didn’t get a chance to go over this earlier, but you need to know… I can’t ask that many questions]\. #emph[I’ve been saving my power for the last big confrontation. Tattletale said this is the time to act. I used my power twice to answer big questions earlier today. Another three to figure out who I needed to talk to, and that told me-]“
+“#emph[Golem, we didn’t get a chance to go over this earlier, but you need to know… I can’t ask that many questions]\. #emph[I’ve been saving my power for the last big confrontation. Tattletale said this is the time to act. I used my power twice to answer big questions earlier today. Another three to figure out who I needed to talk to, and that told me-]”
 
 “I’m the best partner for you?”
 
-“#emph[Right now, yes. Listen. Twenty-six questions left. We haven’t even found Jack. I can’t figure it out.]“
+“#emph[Right now, yes. Listen. Twenty-six questions left. We haven’t even found Jack. I can’t figure it out.]”
 
 He stood on the rooftop, then extended his arms out to either side.
 
@@ -500,7 +500,7 @@ She couldn’t read his mind, so it was only identifying options. Everything to 
 
 “Red or blue. Now.”
 
-“#emph[Blue. Twenty-five.]“
+“#emph[Blue. Twenty-five.]”
 
 “Jack’s to my left,” he said. He turned ninety degrees. “Again.”
 
@@ -524,7 +524,7 @@ He hesitated. “It’s not me going back?”
 
 #emph[Break it down. Attack, left for blue. Group, forward for red. ]“Again.”
 
-“Golem, we can’t waste questions like this. We-“
+“Golem, we can’t waste questions like this. We-”
 
 “Please.”
 
@@ -552,7 +552,7 @@ He went with his gut.
 
 “#emph[Yes. A lot],” she sounded genuinely surprised. “#emph[Twenty]\.”
 
-“#emph[Cauldron’s refusing aid,]” Tattletale said. “#emph[They said it’s because Scion’s presence is blocking their clairvoyant. They’re lying.]“
+“#emph[Cauldron’s refusing aid,]” Tattletale said. “#emph[They said it’s because Scion’s presence is blocking their clairvoyant. They’re lying.]”
 
 High above, Scion reached a stop, hovering in front of Weaver, who hung in the air in turn, using her flight pack.
 

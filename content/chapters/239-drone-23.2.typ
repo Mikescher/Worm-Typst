@@ -395,11 +395,11 @@ It was a small relief that my passenger didn’t take the opportunity to act wit
 
 “Uhhhh,” he said, drawing out the sound, “Damage report?”
 
-“#emph[A.I. bank one offline. Aux offline. Propulsion offline. Weapons offline. Helm offline.]“
+“#emph[A.I. bank one offline. Aux offline. Propulsion offline. Weapons offline. Helm offline.]”
 
 “Why are you speaking strangely?” I called out.
 
-“#emph[A.I. bank one offline. Advanced linguistics, memory, geography-]“
+“#emph[A.I. bank one offline. Advanced linguistics, memory, geography-]”
 
 “Enough,” Prefab said, cutting it off.
 
@@ -431,7 +431,7 @@ At my order, the butterflies that had been clustered on the outside of their cag
 
 I spoke, “Kulshedra. Roof got crushed, lights with them, am I right?”
 
-“#emph[Yes.]“
+“#emph[Yes.]”
 
 “No lights in floor?”
 
@@ -447,7 +447,7 @@ Monitors flickered to life. One in three showed only the ground beneath us, and 
 
 “Change the focus of any monitor displaying only asphalt,” I said.
 
-“#emph[A.I. bank one is offline. Discrimination no longer possible.]“
+“#emph[A.I. bank one is offline. Discrimination no longer possible.]”
 
 “Monitors with video from any camera on the ship’s upper half.”
 
@@ -455,7 +455,7 @@ Monitors flickered to life. One in three showed only the ground beneath us, and 
 
 “Nevermind,” I said. “Um. Nine working cameras, four on port side, five on starboard, am I right?”
 
-“#emph[Yes.]“
+“#emph[Yes.]”
 
 I worked on unbelting myself, ensuring my legs were fixed in the bars beneath the bench, so I wouldn’t fall. “Label monitors with numbers from one to nine.”
 
@@ -493,7 +493,7 @@ It flipped the right way around. I could see a young girl on the opposite side. 
 
 “#emph[Come out and plaaaaay,]” Bambina called out. A second later, she leaped. The small detonation that followed in her wake was quenched by the appearance of Rime’s ice crystals.
 
-“#emph[Sniper’s active],” Rime’s voice came through the earbuds. She was panting. “#emph[Deliberate, accurate shooter. I’ve taken three bullets, ice armor took most of the force out of the shots. Bambina is accompanied by Starlet and August Prince, um. Shooter’s shots ricochet. Can’t dodge. There’s wounded just outside craft. Traffic caught underneath when you fell.]“
+“#emph[Sniper’s active],” Rime’s voice came through the earbuds. She was panting. “#emph[Deliberate, accurate shooter. I’ve taken three bullets, ice armor took most of the force out of the shots. Bambina is accompanied by Starlet and August Prince, um. Shooter’s shots ricochet. Can’t dodge. There’s wounded just outside craft. Traffic caught underneath when you fell.]”
 
 “Stop talking and get inside,” Prefab said.
 
@@ -513,7 +513,7 @@ He frowned.
 
 “They’re not on the same side,” Arbiter said, “The shooter and the child villains.”
 
-“Good,” Prefab said. “Let’s-“
+“Good,” Prefab said. “Let’s-”
 
 Bambina collided with the Kulshedra again. It rocked, nearly tipping over onto one side.
 
@@ -549,13 +549,13 @@ I helped Arbiter with the unconscious ones.
 
 An explosion against the exterior of the wall Prefab had pulled together marked another attack from Bambina.
 
-“I can #emph[do] dangerous. Let me take the kid-gloves off, and-“
+“I can #emph[do] dangerous. Let me take the kid-gloves off, and-”
 
-“#emph[No],” Rime’s voice came through my earbud. “#emph[No. Stay.]“
+“#emph[No],” Rime’s voice came through my earbud. “#emph[No. Stay.]”
 
 I grit my teeth. “You’re underestimating me.”
 
-“#emph[We’re well aware of what you’re capable of. ]#emph[I’m doing you a favor],” she said, and her voice was strained. “#emph[Stay, follow Prefab’s orders.]“
+“#emph[We’re well aware of what you’re capable of. ]#emph[I’m doing you a favor],” she said, and her voice was strained. “#emph[Stay, follow Prefab’s orders.]”
 
 I considered running, then stopped. “Okay. I’m giving you some backup, Rime. Best I can do.”
 

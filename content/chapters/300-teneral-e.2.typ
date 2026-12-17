@@ -449,7 +449,7 @@ Samuel relaxed a touch. “Oh, he’s doing the full song. That’s a little bet
 
 Nero’s eyes moved from person to person, clearly alarmed as his lips worked without his volition. “#emph[Here’s an example of what I can do!]”
 
-Imp nodded, “Carve a guy’s face up with a knife, you get some crazy face-stitchy nemesis, and his cred goes #emph[up-“]
+Imp nodded, “Carve a guy’s face up with a knife, you get some crazy face-stitchy nemesis, and his cred goes #emph[up-”]
 
 “#emph[I can turn my handle into a spout!”]
 
@@ -475,7 +475,7 @@ Flor only grinned, staring down at Nero.
 
 “Please, no.”
 
-“If he breaks it, Flor, I want him to throw away any weapon or phone he has and then launch into reciting aloud from a copy of the #emph[Iliad ]for an hour. #emph[Before] he attacks.#emph[“]
+“If he breaks it, Flor, I want him to throw away any weapon or phone he has and then launch into reciting aloud from a copy of the #emph[Iliad ]for an hour. #emph[Before] he attacks.#emph[”]
 
 “No,” Nero said.
 

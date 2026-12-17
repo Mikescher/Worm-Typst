@@ -369,7 +369,7 @@ I didn’t want to let her loose without any observation. I’d bring her along 
 
 I felt okay with this decision. Comfortable. It wasn’t a mask I was wearing, so strong it might as well have been real. No. It was something simpler.
 
-#emph[I’m not scared of her anymore.]
+#before-break[#emph[I’m not scared of her anymore.]]
 
 #scenebreak()
 

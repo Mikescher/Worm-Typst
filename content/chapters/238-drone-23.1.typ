@@ -209,7 +209,7 @@ The craft changed direction. Defiant tapped a button, then let go of the control
 
 “Mm hmm,” he said. “Let’s hope they think so.”
 
-He pressed the button and took hold of the controls. “New York. The central headquarters of every Protectorate team in America.”
+#before-break[He pressed the button and took hold of the controls. “New York. The central headquarters of every Protectorate team in America.”]
 
 #scenebreak()
 
@@ -257,7 +257,7 @@ It wasn’t Prism who answered. Dispatch, the Texan cape, spoke instead. “I as
 
 “He’s handling a small crisis,” Prism said.
 
-“We’re all handling crises,” Dispatch said. “Half of us have no experience as team leaders, we’re dealing with capes in mourning, with government capes auditing our team rosters for Cauldron capes-“
+“We’re all handling crises,” Dispatch said. “Half of us have no experience as team leaders, we’re dealing with capes in mourning, with government capes auditing our team rosters for Cauldron capes-”
 
 “Leave it be, Dispatch,” Rime interrupted him. “We should get down to business. The sooner this is settled, the sooner we can get back.”
 
@@ -343,7 +343,7 @@ I frowned. If I said no, it’d be a black mark in my record, and some of these 
 
 “The Adepts don’t kill,” he said. “If there’s a problem, it’s on you.”
 
-#emph[There should be a rule against saying things like that], I thought. I didn’t care that he was putting me on the spot, or blaming me for stuff that hadn’t happened yet. He was implying this would be #emph[easy, ]practically ensuring this would be anything but.
+#before-break[#emph[There should be a rule against saying things like that], I thought. I didn’t care that he was putting me on the spot, or blaming me for stuff that hadn’t happened yet. He was implying this would be #emph[easy, ]practically ensuring this would be anything but.]
 
 #scenebreak()
 
@@ -837,7 +837,7 @@ Jouster had poked Vantage awake.
 
 “I cheated. The butterflies are superficial, decorative.”
 
-“No, no, no,” he said. “If anyone asks, you kicked their asses with butterflies.”
+#before-break[“No, no, no,” he said. “If anyone asks, you kicked their asses with butterflies.”]
 
 #scenebreak()
 

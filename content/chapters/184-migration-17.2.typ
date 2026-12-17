@@ -187,7 +187,7 @@ The man seemed to notice them for the first time. His eyes went wide, “What…
 
 “Go,” the cape grunted. “Evac. Or you… good as dead. Might be… late already.”
 
-“#emph[Grandiose],” a voice sounded over the device on the man’s wrist. It didn’t quite sound the same as before, “#emph[She’s shut down most of our movers, and] #emph[your time-“]
+“#emph[Grandiose],” a voice sounded over the device on the man’s wrist. It didn’t quite sound the same as before, “#emph[She’s shut down most of our movers, and] #emph[your time-”]
 
 “No#emph[!”] Grandiose grunted. “Have… have time!”
 

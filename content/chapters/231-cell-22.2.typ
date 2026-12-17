@@ -155,7 +155,7 @@ The smile dropped from his face, and he was all business. “A time limit. Can I
 
 “It’s twelve past one,” I said. “We have until eight-thirty.”
 
-“Very well. Let’s get moving. First off, I want to get some things clear. I’m an excellent lawyer, I’ve worked with more than a few big-name villains, as well as heroes who went astray. I have the rest of my firm backing me, and their talents are but a phone call away. #emph[But.]“ He paused in a very deliberate way. “You should know that I’m not the lawyer you want at a jury trial. We’ve run simulations, and I don’t sell when it comes to juries. This little mark is a good part of that.”
+“Very well. Let’s get moving. First off, I want to get some things clear. I’m an excellent lawyer, I’ve worked with more than a few big-name villains, as well as heroes who went astray. I have the rest of my firm backing me, and their talents are but a phone call away. #emph[But.]” He paused in a very deliberate way. “You should know that I’m not the lawyer you want at a jury trial. We’ve run simulations, and I don’t sell when it comes to juries. This little mark is a good part of that.”
 
 He touched his face, where the scar was.
 
@@ -293,7 +293,7 @@ I thought of Tattletale. “I think I have some ideas.”
 
 “It’s one twenty-seven. Six hours and three minutes left.”
 
-“Right then,” he made a pained expression. “A good thing I told my wife I wouldn’t make it to dinner. I’ll get a few of my coworkers on the line. They can pitch in and put an intern to typing things up while we hash this out. You don’t have much ground to stand on, but we can make the legal ramifications as ugly as possible for them if they throw you under the bus.”
+#before-break[“Right then,” he made a pained expression. “A good thing I told my wife I wouldn’t make it to dinner. I’ll get a few of my coworkers on the line. They can pitch in and put an intern to typing things up while we hash this out. You don’t have much ground to stand on, but we can make the legal ramifications as ugly as possible for them if they throw you under the bus.”]
 
 #scenebreak()
 

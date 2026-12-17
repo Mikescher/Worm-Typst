@@ -233,7 +233,7 @@ Emily nodded. “Exactly. As good as it is to have one more member of the Nine d
 
 “Call a meeting. Protectorate and Wards.”
 
-“Alright.”
+#before-break[“Alright.”]
 
 #scenebreak()
 

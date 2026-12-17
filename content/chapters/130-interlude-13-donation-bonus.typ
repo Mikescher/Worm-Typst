@@ -161,7 +161,7 @@ Small things. Nothing she couldn’t have bought in a well stocked convenience s
 
 That only left the problem of finding them.
 
-They’d attacked the Merchants, and observing her mom had given her the chance to find out where. It was a starting point.
+#before-break[They’d attacked the Merchants, and observing her mom had given her the chance to find out where. It was a starting point.]
 
 #scenebreak()
 
@@ -275,7 +275,7 @@ Aisha backed toward the front door. She stopped as Crawler appeared in the doorw
 
 “No. Cherish has a hard time tracking Mannequin, and he won’t know how to find us,” Shatterbird said.
 
-“I’m okay,” Bonesaw piped up. She held one hand to her eye socket, which had trails of smoke rising from it. “You don’t need to worry. I can put my throat back together easy, after I get my kit out to check the sheaths for my vitals to make sure there’s no abrasions, and I’ve got spare eyes. I could go with green eyes. Or one green and one blue, or if I alter them, I could have-“
+“I’m okay,” Bonesaw piped up. She held one hand to her eye socket, which had trails of smoke rising from it. “You don’t need to worry. I can put my throat back together easy, after I get my kit out to check the sheaths for my vitals to make sure there’s no abrasions, and I’ve got spare eyes. I could go with green eyes. Or one green and one blue, or if I alter them, I could have-”
 
 “Quiet,” Shatterbird cut in. “It’s less about you being hurt and more about the fact that someone had the #emph[audacity] to attack us here. Burnscar, put out those fires. We don’t want attention.”
 

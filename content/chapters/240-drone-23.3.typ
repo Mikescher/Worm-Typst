@@ -247,7 +247,7 @@ Glenn and Chevalier exchanged glances.
 
 “I don’t want money,” I said. “But so long as you’re offering, maybe we could talk about a workshop?”
 
-I glanced at Defiant, “And equipment?”
+#before-break[I glanced at Defiant, “And equipment?”]
 
 #scenebreak()
 

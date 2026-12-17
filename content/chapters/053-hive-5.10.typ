@@ -111,7 +111,7 @@ He grinned, “It’s cool. She’s really fond of us, and we’re attached to h
 
 Labyrinth kind of stirred from her daze and looked at him.
 
-“Yeah,” Newter grinned, ” You can tell because the stuff she does with her power is prettier, these days.” He gestured at the manhole cover, “This is where we part ways.”
+“Yeah,” Newter grinned, “You can tell because the stuff she does with her power is prettier, these days.” He gestured at the manhole cover, “This is where we part ways.”
 
 Labyrinth glanced down where he was pointing. A moment later, a tracery of silvery lines spiderwebbed out around the manhole cover, extending and forking like veins. As the lines met and sectioned off parts of the road, those bits of road lifted and flipped over, revealing a white marble texture on their undersides. When sufficiently surrounded by the expanse of cracked white marble, the manhole flipped over, revealing a silvery underside, and then popped open on an unseen hinge. A spiral stairway of more marble or ivory led down into the depths. The white walls had a faint glow to them.
 

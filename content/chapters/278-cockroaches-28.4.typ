@@ -505,7 +505,7 @@ Leviathan, matching pace with the ship.
 
 The Dragonfly and Pendragon broke from their orbit around the Simurgh.
 
-The Simurgh followed.
+#before-break[The Simurgh followed.]
 
 #scenebreak()
 
@@ -533,7 +533,7 @@ Another bomb went off as the Pendragon hit ground. Had the Yàngbǎn plotted tha
 
 “Everyone okay?” I asked.
 
-“#emph[Give us a minute. Nobody dead.]“
+“#emph[Give us a minute. Nobody dead.]”
 
 At least the Pendragon was a combat ship, meant to take a beating. If the Dragonfly had been the first one through, we would have been obliterated. At #emph[best], we’d have managed to evacuate with parachutes, flight packs and shadow-form powers.
 
@@ -597,7 +597,7 @@ I felt a touch of paranoia, not just at the idea, but at the fact that I’d bee
 
 The Simurgh had crafted another gun. They floated around her like satellites, firing only in those intermittent moments when she’d formed and loaded the necessary ammunition.
 
-“#emph[Those are my guns],” Kid Win reported over the comms. “#emph[Bigger, but mine.]“
+“#emph[Those are my guns],” Kid Win reported over the comms. “#emph[Bigger, but mine.]”
 
 I didn’t like that she was screaming. It set an ugly tone to this whole venture.
 

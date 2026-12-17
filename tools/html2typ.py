@@ -27,6 +27,18 @@ ESCAPE_ALWAYS = set('\\#$*_`<>@[]~/')
 # Characters with markup meaning only at the start of a line.
 LINE_START = re.compile(r"^(\s*)([=+\-]|\d+\.)")
 
+# Slips of the original that no rule can repair: chapter number -> (wrong, right) in the HTML.
+CORRECTIONS = {
+    42: [("looked across the room, &#8221; We", "looked across the room, &#8220;We")],
+    53: [("Newter grinned, &#8221; You", "Newter grinned, &#8220;You")],
+    120: [("”Noelle, “ Trickster", "“Noelle,” Trickster")],
+    256: [("// SimurghNotes:", "// Simurgh<br>Notes:")],
+}
+
+# WordPress turns a straight quote the wrong way round, mostly after a hyphen ("I was-“).
+CLOSING_QUOTE = re.compile(r"(?<=[^\s(\[“‘—–/])“(?=\s|$|[,.;])")
+OPENING_QUOTE = re.compile(r"(?:(?<=\s)|^)”(?=\w)")
+
 
 def escape_text(s: str) -> str:
     out = []
@@ -78,6 +90,29 @@ class TreeBuilder(HTMLParser):
 
     def handle_data(self, data):
         self.cur.children.append(data)
+
+
+def fix_quotes(node):
+    """Turn misdirected double quotes; they can sit in another element than their context."""
+    leaves = []
+
+    def collect(n):
+        for i, c in enumerate(n.children):
+            if isinstance(c, str):
+                leaves.append((n, i, c))
+            elif c.tag == "br":
+                leaves.append((None, 0, "\n"))
+            else:
+                collect(c)
+
+    collect(node)
+    text = "".join(s for _, _, s in leaves)
+    fixed = OPENING_QUOTE.sub("“", CLOSING_QUOTE.sub("”", text))
+    pos = 0
+    for parent, i, s in leaves:
+        if parent is not None:
+            parent.children[i] = fixed[pos : pos + len(s)]
+        pos += len(s)
 
 
 def style_of(node):
@@ -138,13 +173,26 @@ def join_parts(parts) -> str:
             out = out.rstrip() + " \\\n"
             continue
         if kind == "text":
-            val = re.sub(r"\s+", " ", val)
-            val = escape_text(val)
+            # a line indented with non-breaking spaces
+            lead = "#h(1.5em)" if re.match(r"(?:\s?\u00a0){3}", val) and (not out or out.endswith("\\\n")) else ""
+            val = re.sub(r"\s+", " ", val.lstrip() if lead else val)
+            val = lead + escape_text(val)
         if out.endswith("]") and val[:1] in ".(":
             # "#emph[x].y" or "#emph[x](y)" would continue the expression
             val = "\\" + val
         out += val
     return out
+
+
+def word_columns(node):
+    """The rows of a paragraph whose lines are two words set apart with spaces, else None."""
+    if any(not isinstance(c, str) and c.tag != "br" for c in node.children):
+        return None
+    lines = "".join(c if isinstance(c, str) else "\v" for c in node.children).strip().split("\v")
+    rows = [re.fullmatch(r"\s*(\S+)[ \u00a0]{2,}(\S+)\s*", ln) for ln in lines]
+    if len(rows) < 2 or not all(rows):
+        return None
+    return [m.groups() for m in rows]
 
 
 def finish_paragraph(s: str) -> str:
@@ -181,7 +229,12 @@ def convert_block(node, out):
         if is_break_marker(node.text()):
             out.append(HIDDEN_BREAK if any(is_white(n) for n in walk(node)) else SCENE_BREAK)
             return
-        body = finish_paragraph(render_inline(node))
+        fix_quotes(node)
+        rows = word_columns(node)
+        if rows:
+            body = "#word-columns(" + ", ".join(f"[{escape_text(w)}]" for row in rows for w in row) + ")"
+        else:
+            body = finish_paragraph(render_inline(node))
         st = style_of(node)
         pad = int(re.sub(r"\D", "", st.get("padding-left", "0")) or 0)
         centered = st.get("text-align") == "center" or node.attrs.get("align") == "center"
@@ -216,7 +269,12 @@ def convert_block(node, out):
 
 def convert_file(path: Path):
     tb = TreeBuilder()
-    tb.feed(path.read_text(encoding="utf-8"))
+    source = path.read_text(encoding="utf-8")
+    for wrong, right in CORRECTIONS.get(int(path.name[:3]), []):
+        if source.count(wrong) != 1:
+            sys.exit(f"{path.name}: correction does not match once: {wrong}")
+        source = source.replace(wrong, right)
+    tb.feed(source)
     body = next(n for n in walk(tb.root) if n.tag == "body")
     title = html.unescape(next(n for n in walk(tb.root) if n.tag == "h1").text()).strip()
     blocks = []
@@ -230,6 +288,9 @@ def convert_file(path: Path):
     while cleaned and cleaned[-1] in BREAKS:
         cleaned.pop()
     words = sum(len(re.findall(r"[\w’']+", html.unescape(re.sub(r"<[^>]+>", " ", b)))) for b in cleaned)
+    for i, b in enumerate(cleaned[:-1]):
+        if cleaned[i + 1] == SCENE_BREAK:
+            cleaned[i] = f"#before-break[{b}]"
     return title, cleaned, words
 
 

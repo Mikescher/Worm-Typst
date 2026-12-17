@@ -496,7 +496,7 @@ She wasn’t speaking to us. Another gate opened behind her, and it wasn’t to 
 
 She turned back to us, but she didn’t respond. The portal closed, top to bottom.
 
-“Vehicles,” I said, the instant she was gone. “I can sense some at the end of that path. It’s the fastest way back up that ramp. Go, go!”
+#before-break[“Vehicles,” I said, the instant she was gone. “I can sense some at the end of that path. It’s the fastest way back up that ramp. Go, go!”]
 
 #scenebreak()
 
@@ -546,7 +546,7 @@ And with that, he managed to fight his way forward, out of Grue’s darkness, st
 
 “Armband,” I said, and there was a note of horrified awe to my voice, “Status update.”
 
-The A.I.’s voice crackled, but Grue’s darkness might have been suppressing the electrical charge, because it was intelligible. “#emph[Chevalier is out of action, Rime is present commanding cape for field duty. ] #emph[Legend is out of commission. ] #emph[Capes are to assist defensive lines and fall back when call is given. Earliest possible Scion intervention is twenty-two point eight minutes from the present time, estimated Scion intervention is sixty-five minutes from present time, plus or minus eighteen minutes.]“
+The A.I.’s voice crackled, but Grue’s darkness might have been suppressing the electrical charge, because it was intelligible. “#emph[Chevalier is out of action, Rime is present commanding cape for field duty. ] #emph[Legend is out of commission. ] #emph[Capes are to assist defensive lines and fall back when call is given. Earliest possible Scion intervention is twenty-two point eight minutes from the present time, estimated Scion intervention is sixty-five minutes from present time, plus or minus eighteen minutes.]”
 
 I clenched my jaw. I’d committed to doing #emph[something], but I had no idea what that could be.
 
@@ -554,7 +554,7 @@ I felt a sick feeling in my gut.
 
 “Armband, status of Tattletale?”
 
-“#emph[Out of commission.]“
+“#emph[Out of commission.]”
 
 By all rights, I should have reacted, cried out, declared something. I only felt numb. This was falling apart too quickly.
 

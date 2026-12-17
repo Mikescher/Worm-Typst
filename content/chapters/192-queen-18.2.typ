@@ -225,7 +225,7 @@ Had to get someone to read them for me later.
 
 “Where to?” the driver asked.
 
-“Downtown. I’ll tell you where to stop.”
+#before-break[“Downtown. I’ll tell you where to stop.”]
 
 #scenebreak()
 
@@ -365,7 +365,7 @@ Ballistic sighed. “Besides the ridiculous super strength, durability and the r
 
 “Besides that,” Grue said.
 
-“To put it briefly, if it’s dead, she absorbs it and it becomes a part of her-“
+“To put it briefly, if it’s dead, she absorbs it and it becomes a part of her-”
 
 “Powers included?” I asked.
 

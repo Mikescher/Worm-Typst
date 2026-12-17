@@ -179,7 +179,7 @@ Whimper showed him the books. A murder investigation novel, a young adult story 
 
 He seated himself on a bench where he had a view of both the corridor and the cell block entrance. While others cleared out of the area, Marquis glanced up at Lung, who still watched from the railing above.
 
-He turned his attention to the book, pretending to read while thinking over the situation.
+#before-break[He turned his attention to the book, pretending to read while thinking over the situation.]
 
 #scenebreak()
 
@@ -261,21 +261,21 @@ Teacher smiled, smug.
 
 Glaistig Uaine shifted position, and Marquis wasn’t the only one to give her his full attention. What he could see of her beneath the blackened tatters of her prison-sweats-turned-shroud suggested she was barely a teenager, but that was more due to her power than anything. She’d been one of the first prisoners of the Birdcage, and he suspected she would be one well after he’d died. Not that her megalomanical delusion was #emph[true]\. Rather, it was the fact that nobody dared to pick a fight with her.
 
-When Glaistig Uaine spoke, her voice was eerie, a broken ensemble of a dozen people speaking in sync. “#emph[Beware, Marquis. You will pay a thousandfold times for your arrogance when the armies of the faerie rouse and gather for the last war.]“
+When Glaistig Uaine spoke, her voice was eerie, a broken ensemble of a dozen people speaking in sync. “#emph[Beware, Marquis. You will pay a thousandfold times for your arrogance when the armies of the faerie rouse and gather for the last war.]”
 
 “Rest assured, Glaistig Uaine, you’re scary enough on your own,” Marquis replied, smiling, “I don’t need a whole army of your kind chasing me down.”
 
-“#emph[There will be no chasing, for they are already in position to strike you down the moment they wake, three hundred years hence. You’re nothing more than the dream of the faerie. I can see it, so vivacious, so creative in its movements, even in slumber. I think it might have been an artist. I want it for my collection.]“
+“#emph[There will be no chasing, for they are already in position to strike you down the moment they wake, three hundred years hence. You’re nothing more than the dream of the faerie. I can see it, so vivacious, so creative in its movements, even in slumber. I think it might have been an artist. I want it for my collection.]”
 
 He was glad Amelia didn’t challenge the ‘three hundred years’ thing and the notion that they would still be alive then. The ‘faerie’ didn’t react kindly to such.
 
 “You’ve said as much before, noble Faerie,” he said, “Rest assured, you can have me when I’m dead. In the meantime, I will keep your warning well in mind.”
 
-“#emph[Your daughter, too. Your faerie is kin to the one that sleeps inside the girl. I have no doubt this Amelia is a healer, but that’s only a facet of her true strength. I have decided I will not bargain with you, Marquis.]“
+“#emph[Your daughter, too. Your faerie is kin to the one that sleeps inside the girl. I have no doubt this Amelia is a healer, but that’s only a facet of her true strength. I have decided I will not bargain with you, Marquis.]”
 
 Marquis used his hands to prop himself up as he leaned back. “A shame, but understandable. You don’t need healing, and your people are a secondary concern.”
 
-“#emph[I will collect them as they fall. But you are mistaken, Marquis. I am not expressing disinterest in her talents. I am saying that I will only deal with her as an equal.]“
+“#emph[I will collect them as they fall. But you are mistaken, Marquis. I am not expressing disinterest in her talents. I am saying that I will only deal with her as an equal.]”
 
 In years of using his power, of breaking his own bones and feeling the pain each time, Marquis had made himself a master at hiding his emotions beneath a mask. Even so, he only barely managed to contain his surprise.
 
@@ -327,7 +327,7 @@ Marquis suppressed the urge to frown. “I think we could.”
 
 Marquis sighed. It was a newbie mistake, to dwell on the idea of escaping, but he hadn’t had the opportunity to counsel her. It was good that she was more animated, expressing interest in something other than regret, but this wasn’t helping their image and it wasn’t good to let people know her full capabilities just yet.
 
-“It’s a hollowed out mountain,” Lab Rat said. “Vacuum, containment foam-“
+“It’s a hollowed out mountain,” Lab Rat said. “Vacuum, containment foam-”
 
 “No,” Teacher cut him off. “You want the #emph[real] answer, healer? It’ll cost.”
 
@@ -351,7 +351,7 @@ Teacher nodded. “A discount is possible. What are you wanting?”
 
 With that, the discussion was underway once more, and Marquis set about subtly setting the other cell block leaders against one another, controlling the conversation while making no promises.
 
-This, he could handle. He felt a quiet relief replace his fear.
+#before-break[This, he could handle. He felt a quiet relief replace his fear.]
 
 #scenebreak()
 
@@ -363,7 +363,7 @@ This, he could handle. He felt a quiet relief replace his fear.
 
 “She collects souls of dead and dying parahumans,” Marquis replied. “Or the souls of any living soul that gets on her bad side. But they’re not souls, really. Teacher says they’re psychic images, photocopies of a single individual’s personality, memories and powers. She can have a handful active and doing what she wants walking around at any given time.”
 
-“They’re not faeries. Or souls, or psychic images. Our powers aren’t part of our bodies, exactly. I would be able to alter them or take them away if they were. What I saw when I touched glass-“
+“They’re not faeries. Or souls, or psychic images. Our powers aren’t part of our bodies, exactly. I would be able to alter them or take them away if they were. What I saw when I touched glass-”
 
 “Glaistig Uaine.”
 
@@ -375,7 +375,7 @@ This, he could handle. He felt a quiet relief replace his fear.
 
 “What a shame.”
 
-“God,” Amelia muttered. “Why did I ask to come here? If I’d realized sooner-“
+“God,” Amelia muttered. “Why did I ask to come here? If I’d realized sooner-”
 
 “Why #emph[did] you ask to come here?”
 
@@ -433,7 +433,7 @@ Marquis turned to his daughter. “If you decide to get it, I would advise a sym
 
 “Except there’s a chance someone will listen and act on it,” Marquis replied.
 
-Amelia nodded and sat down on the bench, then she began explaining what she wanted to the tattoo artist.
+#before-break[Amelia nodded and sat down on the bench, then she began explaining what she wanted to the tattoo artist.]
 
 #scenebreak()
 

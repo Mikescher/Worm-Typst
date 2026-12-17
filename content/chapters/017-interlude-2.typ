@@ -115,7 +115,7 @@ Amy frowned at Victoria, “I’ll heal him. But this is the last time.”
 
 Victoria beamed, “Thank you.”
 
-Amy leaned over the man and touched her hand to his cheek, “Slingshot break to his ribs, fractured clavicle, broken mandible, broken scapula, fractured sternum, bruised lung, broken ulna, broken radius -“
+Amy leaned over the man and touched her hand to his cheek, “Slingshot break to his ribs, fractured clavicle, broken mandible, broken scapula, fractured sternum, bruised lung, broken ulna, broken radius -”
 
 “I get the point,” Victoria said.
 

@@ -203,7 +203,7 @@ Krouse turned off the TV. “St. Mary’s?”
 
 “Not in our world,” Jess said. “And we’re running a lot of risks by going…”
 
-“We don’t have a choice,” Krouse said, looking at Noelle. “We’ll find a map, and we’ll need a car, with half of us unable to walk. Let’s get Noelle to a hospital, ASAP.”
+#before-break[“We don’t have a choice,” Krouse said, looking at Noelle. “We’ll find a map, and we’ll need a car, with half of us unable to walk. Let’s get Noelle to a hospital, ASAP.”]
 
 #scenebreak()
 
@@ -261,13 +261,13 @@ She trailed off.
 
 “Scary.”
 
-“It’s… it’s worse than that, but it wasn’t scary so much as… devastating? I don’t know if I explained it right, but it’s like, I managed to get a little of my #emph[own] strength, break away from my mom’s grasp, and all the pressures she put on me, become my own person. And then I’m standing there on stage, and I feel a bead of sweat run down the inside of my leg and for just three seconds, I-“
+“It’s… it’s worse than that, but it wasn’t scary so much as… devastating? I don’t know if I explained it right, but it’s like, I managed to get a little of my #emph[own] strength, break away from my mom’s grasp, and all the pressures she put on me, become my own person. And then I’m standing there on stage, and I feel a bead of sweat run down the inside of my leg and for just three seconds, I-”
 
 She stopped.
 
 Krouse didn’t want to interrupt, and Marissa was busy talking, so he took over checking the inside of the car windows as they walked. He peered inside the next car. “You thought you’d pissed yourself.”
 
-“…I don’t know why I said that out loud. You fucking mention that ever again, and-“
+“…I don’t know why I said that out loud. You fucking mention that ever again, and-”
 
 “I won’t.”
 
@@ -411,7 +411,7 @@ There was a noise as someone ascended the stairs. Cody burst into the kitchen. �
 
 Krouse shrugged. “#emph[Cope]\.”
 
-Cody turned towards the area where Luke was at the door frame. “Luke. You’re going to stand by and let him act-“
+Cody turned towards the area where Luke was at the door frame. “Luke. You’re going to stand by and let him act-”
 
 “You don’t have any ground to stand on,” Luke said, interrupting. “Not that Krouse is doing much better, destroying those vials before we had a chance to discuss it further, on top of what he’s already pulled, but the worst Krouse has done thus far is lie #emph[by omission]\. You lied to my face. Said you were looking for something to help transport Noelle.”
 
@@ -467,7 +467,7 @@ One by one, they made their way to the cars Krouse and Marissa had brought. It t
 
 All the while, Cody stood in the doorway of the house, staring.
 
-It was only after Krouse and Marissa had pulled away that Cody made his way to his car and followed.
+#before-break[It was only after Krouse and Marissa had pulled away that Cody made his way to his car and followed.]
 
 #scenebreak()
 
@@ -481,7 +481,7 @@ Krouse went out of his way to avoid putting himself in front of the camera. He b
 
 “She’s waited #emph[way] too long already!”
 
-“#emph[Stay calm and be patient. The staff at this facility are strictly limited to the volunteers who were willing to undergo the quarantine procedure themselves. As such, this facility is currently understaffed.]“
+“#emph[Stay calm and be patient. The staff at this facility are strictly limited to the volunteers who were willing to undergo the quarantine procedure themselves. As such, this facility is currently understaffed.]”
 
 Was it an automated message? No. He didn’t get that vibe.
 
@@ -531,13 +531,13 @@ The other nurse had arrived with a stretcher. The pair checked Noelle over, then
 
 Krouse sank into his seat. It was out of his hands now. He could finally let himself relax just a little, finally-
 
-“#emph[Sir?]“
+“#emph[Sir?]”
 
 It was the intercom by the camera.
 
 Hesitant, he stood, then he stepped closer, still avoiding the camera.
 
-“#emph[Please take these papers and distribute them to your companions.]“
+“#emph[Please take these papers and distribute them to your companions.]”
 
 Krouse took the stack of paper. They were stacked together in packs of six.
 
@@ -545,19 +545,19 @@ Krouse took the stack of paper. They were stacked together in packs of six.
 
 “What?”
 
-“#emph[Do you require further explanation of the D.D.I.D. measures?]“
+“#emph[Do you require further explanation of the D.D.I.D. measures?]”
 
 “What measures?”
 
-“#emph[To be processed out of the quarantine area, individuals are required to undergo ten months of twice-weekly checkups with a rotating body of quarantine processing agents. Eight of those months will also involve weekly sessions of counseling and psychiatric evaluation.]“
+“#emph[To be processed out of the quarantine area, individuals are required to undergo ten months of twice-weekly checkups with a rotating body of quarantine processing agents. Eight of those months will also involve weekly sessions of counseling and psychiatric evaluation.]”
 
 “Ten months?”
 
-“#emph[Ten months, correct. Further, anyone processing out of quarantine is required to accept a tattoo marking their D.D.I.D. status. Each such individual will be placed on a list, with twice-weekly checkups with quarantine processing agents continuing indefinitely. Attendance at any official or non-official function with more than ten individuals present requires permission from a quarantine processing agent, a minimum of forty-eight hours in advance. The individual in charge of the function should be notified #emph[of your D.D.I.D. status ]upon your arrival. Any employers should be notified of your D.D.I.D. status at the first opportunity. Anyone selling or renting property to you should be notified of your D.D.I.D. status at the first opportunity. Financial institutions should-“]
+“#emph[Ten months, correct. Further, anyone processing out of quarantine is required to accept a tattoo marking their D.D.I.D. status. Each such individual will be placed on a list, with twice-weekly checkups with quarantine processing agents continuing indefinitely. Attendance at any official or non-official function with more than ten individuals present requires permission from a quarantine processing agent, a minimum of forty-eight hours in advance. The individual in charge of the function should be notified #emph[of your D.D.I.D. status ]upon your arrival. Any employers should be notified of your D.D.I.D. status at the first opportunity. Anyone selling or renting property to you should be notified of your D.D.I.D. status at the first opportunity. Financial institutions should-”]
 
 “Stop.”
 
-“#emph[The remainder of details are noted on the sheets provided. This counter can answer any further questions. The operator overseeing the quarantine area can answer any further questions. As noted on the sheet, the operator can be contacted-“]
+“#emph[The remainder of details are noted on the sheets provided. This counter can answer any further questions. The operator overseeing the quarantine area can answer any further questions. As noted on the sheet, the operator can be contacted-”]
 
 “Stop. Shut up,” Krouse said.
 
@@ -569,11 +569,11 @@ Krouse turned to leave.
 
 Krouse turned back. “What?”
 
-“#emph[Regarding the care of the young woman, will you be paying the balance?]“
+“#emph[Regarding the care of the young woman, will you be paying the balance?]”
 
 “I don’t have any money.”
 
-“#emph[Understood. If you will provide the name of your financial institution-]“
+“#emph[Understood. If you will provide the name of your financial institution-]”
 
 #emph[My financial institution… a world away.]
 
@@ -586,7 +586,7 @@ It dawned on Krouse, belatedly, that he was a person without an identity. His dr
 
 “That’s ridiculous,” Krouse said. He thought of the credit card he’d taken from the drawer. If he used that… No. Too dangerous. But there had been any number of stores that had been left abandoned. “I can pay cash, if given a chance to go collect it.”
 
-“#emph[These measures were put in place to ensure that we are able to track anyone undergoing quarantine processing, as well as those who may be attempting to circumvent processing. We will require a credit card or a bank account number.]“
+“#emph[These measures were put in place to ensure that we are able to track anyone undergoing quarantine processing, as well as those who may be attempting to circumvent processing. We will require a credit card or a bank account number.]”
 
 “If I don’t?” he asked. “My stuff got destroyed in the attack.”
 
@@ -594,11 +594,11 @@ It dawned on Krouse, belatedly, that he was a person without an identity. His dr
 
 “And my girlfriend?”
 
-“#emph[The patient will not be processed, either.]“
+“#emph[The patient will not be processed, either.]”
 
 “If I say I don’t have the money, and I can’t pay her fee?”
 
-#emph[“We will request financial information from the patient at the first opportunity]\.#emph[“]
+#emph[“We will request financial information from the patient at the first opportunity]\.#emph[”]
 
 Noelle, Krouse was almost certain, didn’t have a wallet on her. No, they’d left her purse in Luke’s apartment, and that was in shambles.
 
@@ -608,7 +608,7 @@ Noelle, Krouse was almost certain, didn’t have a wallet on her. No, they’d l
 
 “If you can’t?” He searched for an excuse, “She was confused, before she went unconscious. She might have hit her head. If I can’t give you that information and #emph[she] can’t give it to you, what then?”
 
-“#emph[Then the department will pay. But quarantine processing will not continue until you have provided identification and financial information to verify your identity.]“
+“#emph[Then the department will pay. But quarantine processing will not continue until you have provided identification and financial information to verify your identity.]”
 
 Krouse returned to his seat, set his hands on his head.
 
@@ -628,7 +628,7 @@ Krouse spoke in a low voice, “I mean we don’t get out of this quarantine are
 
 “There’s got to be a way around it.”
 
-“No. I don’t think there are. They’re on the watch for that stuff. For anyone trying to slip past the system. So we either need to take #emph[ten months ]to process out of here, with enough psychiatric counseling and talks with quarantine officers that we’re bound to slip up somewhere, #emph[and] we’d have to get flawless I.D. that’s going to meet the standards for their checks-“
+“No. I don’t think there are. They’re on the watch for that stuff. For anyone trying to slip past the system. So we either need to take #emph[ten months ]to process out of here, with enough psychiatric counseling and talks with quarantine officers that we’re bound to slip up somewhere, #emph[and] we’d have to get flawless I.D. that’s going to meet the standards for their checks-”
 
 “Which is impossible,” Cody said. He’d approached and was listening.
 
@@ -640,7 +640,7 @@ He fell silent, and the others read the papers detailing the quarantine protocol
 
 It was two hours before the male nurse returned to the lobby with news about Noelle.
 
-Krouse didn’t even finish listening before dashing for the door.
+#before-break[Krouse didn’t even finish listening before dashing for the door.]
 
 #scenebreak()
 
@@ -660,28 +660,28 @@ Heading inside through the side door, he locked it behind him and made his way t
 
 #indented(1)[#emph[#strong[Canister A:] F-1-6-1-1, #emph[‘Deus’, ]85% mixture. \
 Added: C-0-0-7-2, ‘Balance’, 15% mixture. \
-#emph[ To be consumed by Client 1]]]
+#emph[#h(1.5em)To be consumed by Client 1]]]
 
 #indented(1)[#strong[Canister B:] R-0-9-3-6, ‘Jaunt’, 70% mixture. \
-#emph[ Added: C-0-0-7-2, ‘Balance’, 30% mixture. \
-#emph[#emph[ To be consumed by Client 2]] \
+#emph[#h(1.5em)Added: C-0-0-7-2, ‘Balance’, 30% mixture. \
+#emph[#emph[#h(1.5em)To be consumed by Client 2]] \
 ] \
 #strong[Canister C:] C-2-0-6-2, ‘Prince’, 55% mixture. \
-#emph[ Added: O-0-1-2-1, ‘Aegis’, 30% mixture.] \
-#emph[ Added: C-0-0-7-2, ‘Balance’, 15% mixture. \
-#emph[#emph[ To be consumed by Client 3]] \
+#emph[#h(1.5em)Added: O-0-1-2-1, ‘Aegis’, 30% mixture.] \
+#emph[#h(1.5em)Added: C-0-0-7-2, ‘Balance’, 15% mixture. \
+#emph[#emph[#h(1.5em)To be consumed by Client 3]] \
 ] \
 #strong[Canister D:] M-0-0-4-2, ‘Vestige’, 75% mixture. \
-#emph[ Added: C-0-0-7-2, ‘Balance’, 25% mixture \
-#emph[#emph[ To be consumed by Client 4]]]]
+#emph[#h(1.5em)Added: C-0-0-7-2, ‘Balance’, 25% mixture \
+#emph[#emph[#h(1.5em)To be consumed by Client 4]]]]
 
 #indented(1)[#emph[#strong[Canister E:] X-0-7-9-6, ‘Division’, 80% mixture. \
-#emph[ Added: C-0-0-7-2, ‘Balance’, 20% mixture \
-#emph[#emph[ To be consumed by Client 5]] \
+#emph[#h(1.5em)Added: C-0-0-7-2, ‘Balance’, 20% mixture \
+#emph[#emph[#h(1.5em)To be consumed by Client 5]] \
 ]] \
 #emph[#strong[Canister F:] E-0-7-1-2, ‘Robin’, 60% mixture. \
-#emph[ Added: C-0-0-7-2, ‘Balance’, 40% mixture \
-#emph[#emph[ To be consumed by Client 6]] \
+#emph[#h(1.5em)Added: C-0-0-7-2, ‘Balance’, 40% mixture \
+#emph[#emph[#h(1.5em)To be consumed by Client 6]] \
 ]]]
 
 “Can’t even say what they do, huh?” he asked. “Because you want to leave maximum room for us to screw up, is that right?”
@@ -794,7 +794,7 @@ Then he swapped himself and his car with the one that was now on the street.
 
 They didn’t have keys to that car that was now blocking the driveway. It would buy him time.
 
-He shifted gears and drove.
+#before-break[He shifted gears and drove.]
 
 #scenebreak()
 
@@ -862,7 +862,7 @@ He set the canister down on the short table beside the bed.
 
 “Screw the others. Cody, at least, can go fuck himself,” Krouse said.
 
-“No, Krouse. I… there’s too many things, too many warnings, and stuff you guys were saying about poison-“
+“No, Krouse. I… there’s too many things, too many warnings, and stuff you guys were saying about poison-”
 
 He could hear footsteps in the hall.
 
@@ -872,7 +872,7 @@ He drew the vial, then found a paper cup by the sink. He poured half into the cu
 
 “See?” He handed her the glass vial
 
-“Krouse-“
+“Krouse-”
 
 #emph[Someone’s going to come in any second now]\.
 
@@ -882,7 +882,7 @@ He drew the vial, then found a paper cup by the sink. He poured half into the cu
 
 “If it happens,” Krouse said, “Blame me.”
 
-“I don’t-“
+“I don’t-”
 
 “Please,” he said, the word barely above a whisper. He hadn’t realized he was saying it out loud before the word had left his mouth.
 

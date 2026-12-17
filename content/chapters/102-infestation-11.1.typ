@@ -81,7 +81,7 @@ I could understand it, too. He’d been struggling to fix things, watching peopl
 
 He’d gotten powers. He’d started to put plans into motion so he could do just that.
 
-“Welcome home, pet,” he spoke, and he didn’t speak in Coil’s voice. The voice I heard was my father’s.
+#before-break[“Welcome home, pet,” he spoke, and he didn’t speak in Coil’s voice. The voice I heard was my father’s.]
 
 #scenebreak()
 

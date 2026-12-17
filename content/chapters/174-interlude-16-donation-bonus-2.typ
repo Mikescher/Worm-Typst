@@ -249,7 +249,7 @@ He frowned. “The Undersiders?”
 
 He tapped his fingers on his armrest, thinking. “I’ll see what I can do.”
 
-“#emph[Please.]#emph[“]
+“#emph[Please.]#emph[”]
 
 “I don’t want to spoil your code. This isn’t my field of study. It’s not even something I’ve dabbled in. As a rule, anything I do to change it is going to make things less elegant.”
 
@@ -431,7 +431,7 @@ He leaned back in his seat.
 
 “It’s not that. Can you load up the earliest archive of data you have?”
 
-“#emph[I’ll have to clear away one of the other files.]#emph[“]
+“#emph[I’ll have to clear away one of the other files.]#emph[”]
 
 “Do it. They’re useless. They’re the same thing as the most recent set.”
 
@@ -513,7 +513,7 @@ The speakers produced the sound of a sigh. “#emph[We won’t put the note on a
 
 “#emph[I’m almost certain they already know whatever we stand to find out. I suppose it’s unavoidable, given how close we are on so many levels, but you’re getting drawn into another fight, with an enemy that may be on the same level as the Nine or even the Endbringers. An enemy I can’t afford to fight face to face.”]
 
-“Who?#emph[“]
+“Who?#emph[”]
 
-“#emph[I’m obligated to follow the laws of the land. To obey the local government, no matter who they are. When we’re done here, whether we stop the Nine outright, see them escape yet again or lose the fight, you should ask me about Cauldron.]“#emph[ \
+“#emph[I’m obligated to follow the laws of the land. To obey the local government, no matter who they are. When we’re done here, whether we stop the Nine outright, see them escape yet again or lose the fight, you should ask me about Cauldron.]”#emph[ \
 ]

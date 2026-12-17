@@ -115,7 +115,7 @@ Rebecca nodded. Her eyes flickered over the photographs.
 
 Rebecca extended a hand to touch the photos, but it was herself she looked at. Her fingers so bony, her skin mottled yellow with bruising around the knuckles. #emph[I’m already a monster]\.
 
-She tapped the photo. “If… if it was just this? If you were offering to save my life and make me one of those monsters? I’d still accept.”
+#before-break[She tapped the photo. “If… if it was just this? If you were offering to save my life and make me one of those monsters? I’d still accept.”]
 
 #scenebreak()
 
@@ -175,7 +175,7 @@ When she turned around, the girl in the school uniform was whispering in the Doc
 
 The Doctor spoke, “Two years, then you decide if you want to stay.”
 
-Rebecca looked down at the concrete dust that had settled in the lines and folds of her hands, met the Doctor’s eyes and nodded.
+#before-break[Rebecca looked down at the concrete dust that had settled in the lines and folds of her hands, met the Doctor’s eyes and nodded.]
 
 #scenebreak()
 
@@ -357,7 +357,7 @@ Alexandria nodded.
 
 “Of course.”
 
-Maybe, she realized, it was because every memory of her family was tinged with the feelings of despair, of loss. With the Doctor, she had #emph[hope]\.
+#before-break[Maybe, she realized, it was because every memory of her family was tinged with the feelings of despair, of loss. With the Doctor, she had #emph[hope]\.]
 
 #scenebreak()
 
@@ -417,7 +417,7 @@ Her eyes widened. Not individual powers. Those were all the same power. She pres
 
 #emph[How do we even fight something like that]?
 
-But she knew they didn’t have a choice. She threw herself back into the thick of the fight.
+#before-break[But she knew they didn’t have a choice. She threw herself back into the thick of the fight.]
 
 #scenebreak()
 
@@ -441,7 +441,7 @@ Turning further right, she saw Hero looking at her, almost accusatory. She turne
 
 “Ladies and Gentlemen,” the Vice President spoke into the microphone, “Let me introduce the founding members of the Protectorate of the United States of America!”
 
-Invincible as she might be, she thought her heart might burst as it swelled with pride, the crowd cheering with such force that the stage shook.
+#before-break[Invincible as she might be, she thought her heart might burst as it swelled with pride, the crowd cheering with such force that the stage shook.]
 
 #scenebreak()
 
@@ -451,21 +451,21 @@ Alexandria and Hero were last to arrive on the scene, entering through the windo
 
 “We’ve got her cornered?” Hero whispered.
 
-“Think so,” Legend replied, his voice as quiet. ”We’ve got teams covering the drainage and plumbing below the building, and the entire place is surrounded.“
+“Think so,” Legend replied, his voice as quiet. “We’ve got teams covering the drainage and plumbing below the building, and the entire place is surrounded.”
 
-“She hasn’t tried to leave?” Hero asked. ”Why not?“
+“She hasn’t tried to leave?” Hero asked. “Why not?”
 
-Legend couldn’t maintain eye contact. ”She has a victim.“
+Legend couldn’t maintain eye contact. “She has a victim.”
 
-Alexandria spoke, stabbing one finger in Legend’s direction, “You had better be fucking kidding me, or I swear-“
+Alexandria spoke, stabbing one finger in Legend’s direction, “You had better be fucking kidding me, or I swear-”
 
-“Stop, Alexandria. It was the only way to guarantee she’d stay put. If we moved too soon, she’d run, and it would be a matter of time before she racked up a body count elsewhere.“
+“Stop, Alexandria. It was the only way to guarantee she’d stay put. If we moved too soon, she’d run, and it would be a matter of time before she racked up a body count elsewhere.”
 
 #emph[I’m in this to save lives]\. #emph[Sacrificing someone for the sake of the plan? ]She knew it made sense, that it was even necessary, but it left her shaken, a sick feeling in the pit of her stomach.
 
-“Then let’s move,” she responded, “The sooner the better.“
+“Then let’s move,” she responded, “The sooner the better.”
 
-“We’re trying an experimental measure,” Legend spoke, “It’s meant to contain, not kill. Drive her towards main street. We have more trucks over there.“
+“We’re trying an experimental measure,” Legend spoke, “It’s meant to contain, not kill. Drive her towards main street. We have more trucks over there.”
 
 They operated with a practiced ease. Legend blasted down the door and Alexandria was the first through.
 
@@ -501,7 +501,7 @@ Saw, in her one remaining good eye, the chunks of her own face that were falling
 
 It had been so long since she’d felt pain.
 
-Legend called out the order and buried her in containment foam, hiding her from sight.
+#before-break[Legend called out the order and buried her in containment foam, hiding her from sight.]
 
 #scenebreak()
 
@@ -567,7 +567,7 @@ Alexandria couldn’t quite bring her to believe it.
 
 “Or we need your project to work out,” Alexandria replied.
 
-The Doctor frowned. “Or that. We still have to find the right individual. Or #emph[make] him.”
+#before-break[The Doctor frowned. “Or that. We still have to find the right individual. Or #emph[make] him.”]
 
 #scenebreak()
 
@@ -611,7 +611,7 @@ So long as they lived, they could have hope. Living was the most important thing
 
 #emph[And here I am, administering poison with a smile on my face]\.
 
-She turned and walked away.
+#before-break[She turned and walked away.]
 
 #scenebreak()
 
@@ -621,7 +621,7 @@ She turned and walked away.
 
 Legend sighed, “More than one. William Manton and his link to Siberian, the tattoo on his right hand, our end of the world scenario and the role Jack plays as the catalyst. Too many to count.”
 
-“None of this has to be addressed #emph[today],” Alexandria said. ”Why don’t you go home? We’ll consider the situation and come up with a plan and some likely explanations.”
+“None of this has to be addressed #emph[today],” Alexandria said. “Why don’t you go home? We’ll consider the situation and come up with a plan and some likely explanations.”
 
 Legend nodded. A small smile touched his lips.
 

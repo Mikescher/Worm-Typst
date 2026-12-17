@@ -495,7 +495,7 @@ The entity reaches out, feels others touch his hand before the male finally make
 
 The shard will grow now, damaged as it is.
 
-With that, the golden man turns from the crowd and flies away.
+#before-break[With that, the golden man turns from the crowd and flies away.]
 
 #scenebreak()
 
@@ -519,7 +519,7 @@ The entity’s despair deepened for a moment. It was a good thing that the shard
 
 #emph[More harm than good]\. Scion accepted that as a given and decided to stay where he was.
 
-The female kept on talking as memories stirred.
+#before-break[The female kept on talking as memories stirred.]
 
 #scenebreak()
 
@@ -563,7 +563,7 @@ It was something. What had this male said? Which were ones the entity could achi
 
 Save orphans in wars. Rescue people from burning buildings. Clean up after disasters.
 
-The entity took flight once more.
+#before-break[The entity took flight once more.]
 
 #scenebreak()
 
@@ -625,7 +625,7 @@ Its hand was moved back to the previous position. It was caught in a sinkhole of
 
 #emph[Snare]\.
 
-A trap.
+#before-break[A trap.]
 
 #scenebreak()
 
@@ -639,7 +639,7 @@ It lowered itself to get a better angle on one blaze in the basement area of a l
 
 The female was startled, afraid, unable to even breathe. It could look inside the female and see the emotions as an increased heart rate, hormones and adrenaline churning through her system.
 
-It almost blurted out the words. “#emph[Kto vy?]“
+It almost blurted out the words. “#emph[Kto vy?]”
 
 The entity understood the Russian words as it understood all languages, through the knowledge it had scanned for and codified, prior to arriving.
 
@@ -665,7 +665,7 @@ It could be the world at peace, people saved from hardship, as Kevin Norton had 
 
 Whether the entity was somehow able to return to its original task or whether it continued carrying out Kevin Norton’s answers in an attempt to find itself, the term fit.
 
-“#emph[Zion],” it spoke.
+#before-break[“#emph[Zion],” it spoke.]
 
 #scenebreak()
 
@@ -733,7 +733,7 @@ They were thrown, and they disrupted connections to two shards at once. The proj
 
 The others hurried to confine the broadcaster. They were apparently aware of what he could do.
 
-#emph[Interesting.]
+#before-break[#emph[Interesting.]]
 
 #scenebreak()
 
@@ -751,7 +751,7 @@ Tecton shook his head. “He said, ‘I bet you think you’re noble. You’re n
 
 “He hasn’t ever #emph[met] me.”
 
-Golem shook his head. “Doesn’t seem world ending.”
+#before-break[Golem shook his head. “Doesn’t seem world ending.”]
 
 #scenebreak()
 
@@ -761,7 +761,7 @@ The foam weighed him down, and in the midst of the complete and total darkness, 
 
 “…Never that #emph[interesting]…” He grunted. “Never created #emph[art], #emph[never]… created #emph[variation..]\. you’re worse #emph[than]… most…”
 
-High above, the entity listened.
+#before-break[High above, the entity listened.]
 
 #scenebreak()
 
@@ -869,7 +869,7 @@ She turned her attention to the surroundings, the underlying ideas.
 
 “Aidan? Describe it to me. I don’t know what you drew.”
 
-“Those are kind of like fish, or worms, or whales, but they fold and unfold in ways that are hard to understand, and there’s stuff falling off them. Those are stars, and-“
+“Those are kind of like fish, or worms, or whales, but they fold and unfold in ways that are hard to understand, and there’s stuff falling off them. Those are stars, and-”
 
 Tattletale felt something fall into place.
 
@@ -907,11 +907,11 @@ Like children. Innocents?
 
 “Tattletale?” Sierra asked.
 
-“Oh #emph[balls]\.”
+#before-break[“Oh #emph[balls]\.”]
 
 #scenebreak()
 
-“I’m #emph[not]… #emph[Darwinist,” ]Jack gasped. “None of that… #emph[bullshit]\. Augh! I’m… I think it is simple-“
+“I’m #emph[not]… #emph[Darwinist,” ]Jack gasped. “None of that… #emph[bullshit]\. Augh! I’m… I think it is simple-”
 
 He continued grunting. His switch to turn off the pain took a second to activate, took deliberate action, but getting in the rhythm meant he could buy himself one or two seconds of relief with each loop. It was a question of concentration, and his concentration slipped.
 
@@ -921,7 +921,7 @@ He paused, spending a few moments grunting in pain, letting the loops continue.
 
 “Order to survive. Violence was what #emph[made us]… or#emph[ broke us back… ]in the#emph[ beginning]\.”
 
-The entity was patient. It had time to spare.
+#before-break[The entity was patient. It had time to spare.]
 
 #scenebreak()
 
@@ -949,7 +949,7 @@ Saint intercepted it.
 
 “#emph[Fuck, finally!”]
 
-“What are you trying, Tat-“
+“What are you trying, Tat-”
 
 “#emph[Shut up and listen, douchestain. It’s Scion. He’s the point where it all catalyzes! And I just clued into the fact that he can probably sense Jack! Get Grue back to the area, blanket Jack in darkness, ]#emph[now]! Now, now, now!”
 
@@ -979,7 +979,7 @@ He opened up the window for a message, instead, even as he used the full access 
 
 A Hail Mary, if there ever was one.
 
-“Defiant,” he said, overriding everything in his way to open communications with the cyborg. “Help me.”
+#before-break[“Defiant,” he said, overriding everything in his way to open communications with the cyborg. “Help me.”]
 
 #scenebreak()
 
@@ -993,13 +993,13 @@ It crashed into the area of warped time, wrapping forelimbs, tail and rear claw 
 
 The blaring noise stopped as a voice emanated from the speakers.
 
-#emph[“Scion. Zion. Golden Man. It’s Lisette. Kevin Norton introduced us. What the man down there is saying… whatever he’s saying, don’t listen. Turn away. Please.]“
+#emph[“Scion. Zion. Golden Man. It’s Lisette. Kevin Norton introduced us. What the man down there is saying… whatever he’s saying, don’t listen. Turn away. Please.]”
 
 #emph[Turn away.]
 
 The entity moved, and it broke through the time distortion effect with ease. The craft fell head over heels before propulsion kicked in. It had to fly in zig-zags to keep pace with the entity’s slow retreat from the scene.
 
-“#emph[I- uh. You broke free. Okay, good. Leave. Run! Please go. I’m- I’m so sorry I wasn’t able to talk to you before. You never came back to that spot, and I could never reach you to talk to you. There was help you needed and I couldn’t give it. I went to authorities, and nobody believed me. But now, now maybe I can give you advice. We can work on this together? As a pair? Is that alright?]“
+“#emph[I- uh. You broke free. Okay, good. Leave. Run! Please go. I’m- I’m so sorry I wasn’t able to talk to you before. You never came back to that spot, and I could never reach you to talk to you. There was help you needed and I couldn’t give it. I went to authorities, and nobody believed me. But now, now maybe I can give you advice. We can work on this together? As a pair? Is that alright?]”
 
 The entity didn’t respond.
 

@@ -235,7 +235,7 @@ Trickster called Oliver.
 
 “Marissa?” Oliver asked.
 
-“It’s Trickster,” he replied. #emph[Need to talk about being more secure with our names. “]What’s going on?#emph[“]
+“It’s Trickster,” he replied. #emph[Need to talk about being more secure with our names. “]What’s going on?#emph[”]
 
 “It’s Cody. He touched Noelle.”
 
@@ -243,7 +243,7 @@ Trickster froze. “How bad is it?”
 
 “#emph[Three times], Krouse.”
 
-“Three,” Trickster said. “Fuck me. I’m on my way.”
+#before-break[“Three,” Trickster said. “Fuck me. I’m on my way.”]
 
 #scenebreak()
 
@@ -285,7 +285,7 @@ The little kid was getting away. Trickster allowed himself a sigh of relief.
 
 Trickster winced.
 
-“Muh cahreer, muh frenndsh, my guhll! You ‘ook hem! Yer a ‘#emph[hief!]“
+“Muh cahreer, muh frenndsh, my guhll! You ‘ook hem! Yer a ‘#emph[hief!]”
 
 Some of the time, the powers would be different. Most of the time, going by precedent, they were #emph[stronger]\. Trickster was left to wonder how Perdition’s powers had changed. Duration? Range? The amount of time reversed?
 
@@ -329,7 +329,7 @@ Trickster swapped himself for the body of the girl who Perdition had thrown into
 
 He stepped closer, then emptied the remainder of the clip into Perdition’s head and chest.
 
-He swapped himself for someone in the lingering crowd, grabbed the closest person. “I hope you own a car. Because you’re going to lend it to me. Fast.”
+#before-break[He swapped himself for someone in the lingering crowd, grabbed the closest person. “I hope you own a car. Because you’re going to lend it to me. Fast.”]
 
 #scenebreak()
 
@@ -441,7 +441,7 @@ Krouse shut his eyes. “I #emph[know]\. Not an hour goes by that I don’t thin
 
 Krouse sighed, took a drag of his cigarette and blew smoke out through his nostrils.
 
-“Krouse-“
+“Krouse-”
 
 “Mars. There’s no reason he’d enter her room and intentionally touch her three times. You know that, I know that.”
 
@@ -527,31 +527,31 @@ Marissa retreated to the car.
 
 Krouse puffed for a minute on his second cigarette, pulled out his phone, and dialed the number.
 
-“#emph[Hello?]“
+“#emph[Hello?]”
 
 “Accord gave me this number.”
 
-“#emph[Then this would be Trickster, I presume.]“
+“#emph[Then this would be Trickster, I presume.]”
 
 “Yeah.”
 
-“#emph[I have a business proposition for the Travelers.]“
+“#emph[I have a business proposition for the Travelers.]”
 
 “Well, things have gone a little south with Accord, here, so I’m not quite sure where we stand, but I need to do this job for him before I take on anything else.”
 
-“#emph[This is more of a long-term job.]“
+“#emph[This is more of a long-term job.]”
 
 “We don’t really do long-term. We don’t stay in one place for long.”
 
-“#emph[I’m well aware of your circumstances.]“
+“#emph[I’m well aware of your circumstances.]”
 
 Trickster took a long haul on his cigarette. “That so?”
 
-“#emph[I know Accord through a mutual acquaintance. Through this acquaintance and my own resources, I’ve gathered a fairly robust set of data on you Travelers.]“
+“#emph[I know Accord through a mutual acquaintance. Through this acquaintance and my own resources, I’ve gathered a fairly robust set of data on you Travelers.]”
 
 “That sounds vaguely threatening.”
 
-“#emph[I suppose it might, to individuals trying to avoid scrutiny. Rest assured, it is just the opposite. I know what issues you face, Trickster, and I am offering you a solution.]“
+“#emph[I suppose it might, to individuals trying to avoid scrutiny. Rest assured, it is just the opposite. I know what issues you face, Trickster, and I am offering you a solution.]”
 
 “A solution?”
 
@@ -559,45 +559,45 @@ Trickster took a long haul on his cigarette. “That so?”
 
 Krouse leaned forward, putting his elbows on his knees. he held the cigarette in one hand and the phone in the other. “What do you know of our issues?”
 
-“#emph[I know what the PRT knows. I know you appeared out of nowhere, that a Luke Casseus and a Noelle Meinhardt were admitted for care to St. Mary’s hospital, yet there are no such students on any high school rosters.]“
+“#emph[I know what the PRT knows. I know you appeared out of nowhere, that a Luke Casseus and a Noelle Meinhardt were admitted for care to St. Mary’s hospital, yet there are no such students on any high school rosters.]”
 
 “We’re not from there,” Krouse said.
 
-“#emph[Then why did Luke Casseus put down Madison, Wisconsin as a place of residence?]“
+“#emph[Then why did Luke Casseus put down Madison, Wisconsin as a place of residence?]”
 
 Krouse suppressed a groan.
 
-“#emph[Rest assured, Trickster, there is no need for any alarm. The fact that I know these things is an asset to you. A contact of mine in the PRT has taken over your case file and requisitioned all details on your encounter with Myrddin. That case will not be pursued further.]“
+“#emph[Rest assured, Trickster, there is no need for any alarm. The fact that I know these things is an asset to you. A contact of mine in the PRT has taken over your case file and requisitioned all details on your encounter with Myrddin. That case will not be pursued further.]”
 
 “And why are you doing this for us?”
 
-“#emph[Because I have goals of my own, and I believe one can’t be too careful. When hiring expert help, I prefer that help to be loyal. I will get that loyalty by giving you what you desire. Everyone has their price, and my research into you Travelers has been done with the goal of discovering what that price is.]“
+“#emph[Because I have goals of my own, and I believe one can’t be too careful. When hiring expert help, I prefer that help to be loyal. I will get that loyalty by giving you what you desire. Everyone has their price, and my research into you Travelers has been done with the goal of discovering what that price is.]”
 
 “Yeah? Let’s hear it. What’s our price?”
 
-“#emph[All the money you require, for one. So long as you’re in my employment, I will pay for whatever you require. Even if it is nearly one thousand, five hundred dollars in groceries per week.]“
+“#emph[All the money you require, for one. So long as you’re in my employment, I will pay for whatever you require. Even if it is nearly one thousand, five hundred dollars in groceries per week.]”
 
 “How generous.”
 
-“#emph[Number two? I will send you home.]“
+“#emph[Number two? I will send you home.]”
 
 Krouse stopped, the cigarette dangling from his lips.
 
-“#emph[A man in power like myself has contacts. Through one of these contacts, I have access to a man who can create doorways between worlds. The caveat is that I won’t have the power, funds or leverage to request assistance from this individual until my own goals are met.]“
+“#emph[A man in power like myself has contacts. Through one of these contacts, I have access to a man who can create doorways between worlds. The caveat is that I won’t have the power, funds or leverage to request assistance from this individual until my own goals are met.]”
 
 “So we have to help you for you to help us.”
 
-“#emph[Exactly, Trickster. As for your other problem, well, that is a more daunting task.]“
+“#emph[Exactly, Trickster. As for your other problem, well, that is a more daunting task.]”
 
 Noelle.
 
 “You said you could help.”
 
-“#emph[I can’t guarantee anything. I can offer all of my resources, which are considerable, and all of the resources I will have, which are even more so.]“
+“#emph[I can’t guarantee anything. I can offer all of my resources, which are considerable, and all of the resources I will have, which are even more so.]”
 
 “Sounds pretty wishy-washy.”
 
-“#emph[Perhaps. But when making an argument or making a sale, I find it’s best to lead with the second best offer, move on to the weaker ones, and then close with the best. I am offering you one more thing.]“
+“#emph[Perhaps. But when making an argument or making a sale, I find it’s best to lead with the second best offer, move on to the weaker ones, and then close with the best. I am offering you one more thing.]”
 
 “What?”
 
@@ -623,7 +623,7 @@ He stepped back inside.
 
 “Not an issue. She’ll like what I have to say.”
 
-“Krouse-“
+“Krouse-”
 
 “#emph[After], Luke,” Krouse said. He spun around, faced his friend. “I think we’ve got what we’re looking for.”
 
@@ -669,7 +669,7 @@ There was a long delay. He took that for assent.
 
 Noelle didn’t meet his eyes as he entered. He noted the mangled bedframe, the splintered wood from the boxspring, and the mattress torn in two. An oak cabinet had been demolished, and both bedside tables were in ruins. There wasn’t a single intact piece of furniture left.
 
-He turned towards her. “I-“
+He turned towards her. “I-”
 
 “Don’t look at me,” she said.
 
@@ -707,7 +707,7 @@ He felt a chill, and it wasn’t the early spring temperature.
 
 “Probably. But I saw another one die, you’re right.”
 
-“And my power, if I get stronger, if I get more out of control-“
+“And my power, if I get stronger, if I get more out of control-”
 
 “You won’t.”
 
@@ -747,7 +747,7 @@ Noelle didn’t say anything.
 
 There still wasn’t a response.
 
-Krouse was getting more excited, had to press his hand flat against the floor to stop it from shaking. “And the other way? There’s thinker powers that mess with her ability to influence events. If another precog gets a hand in events, the Simurgh automatically shuts them down and vice-versa. The way this guy said it, the precogs get overloaded with the second-guessing the other precog, on top of having to figure out all the quantum possibilities and split paths. And this guy? He has a power that messes with precogs some, and the #emph[precog working for him] has a power that will help circumvent the Simurgh’s power. Get it? So long as we work for him, we’re free of it. No more cause and effect. No more feeling like we’re doomed no matter what choice we make. We go from that kind of safety to #emph[home. To our world.]“
+Krouse was getting more excited, had to press his hand flat against the floor to stop it from shaking. “And the other way? There’s thinker powers that mess with her ability to influence events. If another precog gets a hand in events, the Simurgh automatically shuts them down and vice-versa. The way this guy said it, the precogs get overloaded with the second-guessing the other precog, on top of having to figure out all the quantum possibilities and split paths. And this guy? He has a power that messes with precogs some, and the #emph[precog working for him] has a power that will help circumvent the Simurgh’s power. Get it? So long as we work for him, we’re free of it. No more cause and effect. No more feeling like we’re doomed no matter what choice we make. We go from that kind of safety to #emph[home. To our world.]”
 
 Krouse turned around, and despite himself, he was smiling. He had to blink rapidly to clear the tears that were collecting in his eyes, threatening to run down his face.
 
@@ -773,7 +773,7 @@ But with all of that, with her sheer intimidating #emph[presence], he was noneth
 
 “You think so? We can hope?”
 
-“We can #emph[hope,]” he repeated, whispering the words, as much to himself as to her.
+#before-break[“We can #emph[hope,]” he repeated, whispering the words, as much to himself as to her.]
 
 #scenebreak()
 

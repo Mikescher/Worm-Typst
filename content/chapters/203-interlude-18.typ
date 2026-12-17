@@ -97,7 +97,7 @@ Noelle hugged him, and for once she was able to forget all her doubts and insecu
 
 “We’re going to nationals!” Cody whooped.
 
-“That was you,” Krouse whispered to her. “You made the difference. You won.”
+#before-break[“That was you,” Krouse whispered to her. “You made the difference. You won.”]
 
 #scenebreak()
 
@@ -213,13 +213,13 @@ It would be all too easy to just snap her tongue at him. Catch him, swallow him.
 
 She held off. Instead, she faced Eidolon and the other flying cape.
 
-Trickster adjusted his hat and did the same. The two of them against the world.
+#before-break[Trickster adjusted his hat and did the same. The two of them against the world.]
 
 #scenebreak()
 
 “It’s not you, it’s me,” she said.
 
-Krouse folded his arms. ”You can’t blame me at least a little?”
+Krouse folded his arms. “You can’t blame me at least a little?”
 
 “No,” Noelle said, shaking her head. #emph[If I could only explain, I would… ]She could feel her throat seize up. Worrying that her voice might crack if she spoke at the normal volume, she lowered her voice to a hush as she said, “You’ve been great.”
 
@@ -233,7 +233,7 @@ She’d relapsed because of it, and recovering was proving to be a long, hard ro
 
 “I’m okay with it. I enjoy spending time with you, and I didn’t get any impression you were having that bad of a time, either.”
 
-“But we don’t- we aren’t-” She stared down at her feet. ”We’re stalled. It isn’t fair to you.”
+“But we don’t- we aren’t-” She stared down at her feet. “We’re stalled. It isn’t fair to you.”
 
 “#emph[That’s] what you’re worried about?”
 
@@ -261,7 +261,7 @@ She could see his expression change to bewilderment at her reaction. He spread h
 
 It took her a long time to find the words.
 
-“Someone said, a little while ago,” Noelle spoke without looking at Krouse, “That I can’t really forge a good relationship with #emph[others] until I have a good relationship with #emph[myself.]“
+“Someone said, a little while ago,” Noelle spoke without looking at Krouse, “That I can’t really forge a good relationship with #emph[others] until I have a good relationship with #emph[myself.]”
 
 “You don’t?” He asked. “#emph[I] think you’re fantastic, if that counts for anything.”
 
@@ -285,7 +285,7 @@ He continued, “If you really feel like us dating is making things worse in the
 
 “Okay,” he said. He paused very deliberately. She didn’t take the invitation to speak.
 
-He sighed, ”Listen, I get the feeling today is a bad day. Don’t know why it is, but it is. And that happens. Fine. But I’m not willing to end this if it’s because the stars aligned wrong. So I’m asking you to tell me that you’re worse off because we’re together. Not asking for an explanation, just-”
+He sighed, “Listen, I get the feeling today is a bad day. Don’t know why it is, but it is. And that happens. Fine. But I’m not willing to end this if it’s because the stars aligned wrong. So I’m asking you to tell me that you’re worse off because we’re together. Not asking for an explanation, just-”
 
 #emph[Can’t do this. Can’t break it off. Not when he’s being this good about it. Not when it’s making the both of us this miserable. ]
 
@@ -301,7 +301,7 @@ Her feelings were a chaotic storm. Relief, quiet joy, fear, misery, self loathin
 
 #emph[I’m not well], she thought.
 
-”Want me to walk you home?” His voice was gentle.
+“Want me to walk you home?” His voice was gentle.
 
 She nodded mutely, unable to find the words to speak. A simple five word confession would simultaneously explain everything and spoil the tone of their relationship. She knew it, knew she was being irrational, that her recent relapse was making her that way, was making her nasty and emotional and unpredictable.
 
@@ -309,7 +309,7 @@ How could he not notice? The way she picked at her food, the way Marissa got on 
 
 She simultaneously loved and hated him, in that moment. He was the best thing in the world for her, and the worst thing in the world for her, both at the same time.
 
-And it wasn’t fair to him, putting that on his shoulders.
+#before-break[And it wasn’t fair to him, putting that on his shoulders.]
 
 #scenebreak()
 
@@ -433,7 +433,7 @@ It wasn’t her desire, not really. It was her body’s.
 
 #emph[Not talking to you, ]she thought. “I have two conditions. Don’t harm Trickster, and make it a #emph[nice] memory this time.”
 
-Then she let her defenses down. Her other self took over, and it wasn’t #emph[her] memory that she experienced.
+#before-break[Then she let her defenses down. Her other self took over, and it wasn’t #emph[her] memory that she experienced.]
 
 #scenebreak()
 
@@ -451,7 +451,7 @@ But for this one entity, which existed as part of the whole, there was a target 
 
 All to serve this cycle.
 
-With the help of the collective, this one could see its objective. A single living being. This one encoded that being, the time and place in its very makeup. It would be ready.
+#before-break[With the help of the collective, this one could see its objective. A single living being. This one encoded that being, the time and place in its very makeup. It would be ready.]
 
 #scenebreak()
 
@@ -543,7 +543,7 @@ Eidolon gave her a wary look. “Meinhardt.”
 
 “Okay,” Noelle said.
 
-Then she turned to run, leaving Trickster behind.
+#before-break[Then she turned to run, leaving Trickster behind.]
 
 #scenebreak()
 

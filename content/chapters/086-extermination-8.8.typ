@@ -82,10 +82,7 @@ Zigzag \/ Bennie Debold and Geoff Schearn]
 
 It was shorter than the other lists, the last list of names, so there was space at the bottom. Someone had used the empty space to etch words into the marble. It was crude work, with scuff marks around each notch where the tool had been off target. The letters were all in capital letters, all straight lines – the ‘o’s were squares, the ‘B’s two triangles joined at one corner.
 
-#indented(1)[KOOROW BULLIT \
-MILK STUMPY \
-BROOTUS JOODUS \
-AXIL GINGIR]
+#indented(1)[#word-columns([KOOROW], [BULLIT], [MILK], [STUMPY], [BROOTUS], [JOODUS], [AXIL], [GINGIR])]
 
 How long had it taken her? She would have had to come late at night, well after the crowd had left, sat there with a chisel, hammer and flashlight, painstakingly chipped the letters into the marble. If she even had a chisel. She might have done it with a screwdriver or something else she had at hand.
 

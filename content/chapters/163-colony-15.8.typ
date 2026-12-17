@@ -103,7 +103,7 @@ If I died, Parian could take over my territory. I had the feeling I could trust 
 
 I took in another deep breath, then sighed. #emph[For Dinah]\. In any other circumstance, I’d back down, leave Coil’s employ. But I was willing to brave this if it meant keeping her and her freedom in my reach.
 
-I dialed Trickster.
+#before-break[I dialed Trickster.]
 
 #scenebreak()
 

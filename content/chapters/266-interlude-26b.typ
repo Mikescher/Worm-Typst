@@ -169,7 +169,7 @@ There was a pause.
 
 Theo nodded.
 
-“But on the subject of #emph[Weaver], I don’t think it would be nearly as good or welcome. I’d even recommend you back down. I can arrange training schedules with the others, if you want to maintain your regimen. Work on your versatility.#emph[“]
+“But on the subject of #emph[Weaver], I don’t think it would be nearly as good or welcome. I’d even recommend you back down. I can arrange training schedules with the others, if you want to maintain your regimen. Work on your versatility.#emph[”]
 
 “I appreciate the offer-”
 
@@ -265,7 +265,7 @@ Weaver caught his legs, flying between them, catching his knees in the crooks of
 
 But it was necessary. If she could just impart #emph[one ]useful lesson, it could make all the difference. Some technique, some of her ruthlessness… #emph[something]\.
 
-Anything would do.
+#before-break[Anything would do.]
 
 #scenebreak()
 
@@ -321,7 +321,7 @@ It was a cue, an #emph[order]\. The Nine began advancing, a crowd of them.
 
 “D-” Golem started to speak, but his face was too ruined. Couldn’t see out of one eye, and that cut to his chin made even moving his jaw too painful.
 
-“#emph[Red]\. #emph[Eleven.]“
+“#emph[Red]\. #emph[Eleven.]”
 
 He didn’t even have to think about it.
 
@@ -529,7 +529,7 @@ Golem nodded.
 
 “Okay,” she said.
 
-“Golem,” Tecton said. “I know I’m not your team leader anymore, but-“
+“Golem,” Tecton said. “I know I’m not your team leader anymore, but-”
 
 He realized how hunched over he was. With excruciating effort, he managed to pull himself to an upright posture, meeting Tecton’s eyes.
 
@@ -541,7 +541,7 @@ He realized how hunched over he was. With excruciating effort, he managed to pul
 
 “We let him come,” Weaver said. “Parian?”
 
-“On it.” Parian hopped down from the dog’s back. Spools of thread unfurled, each tipped with a needle.
+#before-break[“On it.” Parian hopped down from the dog’s back. Spools of thread unfurled, each tipped with a needle.]
 
 #scenebreak()
 

@@ -203,7 +203,7 @@ My eyes fell on the bugs that crawled on the back of my hand. Not even a whisper
 
 #emph[Yeah, didn’t think I’d get a reply. Guess we’ll see]\.
 
-The ship’s acceleration kicked in, and the bugs took flight.
+#before-break[The ship’s acceleration kicked in, and the bugs took flight.]
 
 #scenebreak()
 
@@ -219,7 +219,7 @@ I turned the computer off and strode out of the ship. Rachel was waiting for me 
 
 “#emph[Winter means Crimson too, doesn’t it?]” Golem asked.
 
-“Probably. Probably means-“
+“Probably. Probably means-”
 
 #emph[“]We see you,” The words were like a whisper, barely audible. #emph[“]See you standing there. Oh, I do hope you’re not Theodore. Tell me you aren’t, because it means we get to play all we want.”
 
@@ -233,11 +233,11 @@ It was a sinuous sound, seductive in how convincing it was. Every time she spoke
 
 She was somewhere in the area. The question was how she’d gotten a sense of our voices so quickly. There was supposed to be a limit to how quickly she could pick up on that stuff just from overhearing us.
 
-“#emph[Confirm, team leader],” Golem said, over the channel. “#emph[And can we use the password system we talked about?]“
+“#emph[Confirm, team leader],” Golem said, over the channel. “#emph[And can we use the password system we talked about?]”
 
 “Queen. Password system is a go. What do you need confirmation on?”
 
-“#emph[Ring.] #emph[Enemy headcount.]“
+“#emph[Ring.] #emph[Enemy headcount.]”
 
 “Stag. No headcount given, I think that’s Screamer fucking with you. Others include Winter, probably Crimson, and probably Cherish, if she’s finding us like she is. All allied capes, be advised, we’re putting passwords into effect. Stay calm, don’t panic.”
 
@@ -245,13 +245,13 @@ She was somewhere in the area. The question was how she’d gotten a sense of ou
 
 The Dragonfly took off as I made my way closer to the site. #emph[Outside] of the area, there were people reacting. Some fled, others were taking cover, followed by disparate voices.
 
-“#emph[Haymaker. I’m engaging,]” Golem said. “#emph[Recommendation?]“
+“#emph[Haymaker. I’m engaging,]” Golem said. “#emph[Recommendation?]”
 
 Screamer interrupted, “#emph[Getting advice is against the spirit of this challenge, isn’t it, Theodore? You are Theodore, aren’t you? I think you should confirm for us]\.”
 
 “Mantis,” I said, voicing the password, “Don’t respond to her. It’s what she wants. Take out Cherish ASAP, if she’s here, Screamer after that.”
 
-“#emph[I’m hurt]\. #emph[I rate second after the new girl who barely lasted a month?]“
+“#emph[I’m hurt]\. #emph[I rate second after the new girl who barely lasted a month?]”
 
 “#emph[Have to find them first],” Golem said.
 
@@ -265,7 +265,7 @@ And steeple wasn’t one of them.
 
 “Steeple?” I asked.
 
-“#emph[I’m drawing a mental blank,]” Golem responded. “#emph[It works, doesn’t it? Pinkie.]“
+“#emph[I’m drawing a mental blank,]” Golem responded. “#emph[It works, doesn’t it? Pinkie.]”
 
 Screamer wasn’t stupid, but was she #emph[that] smart? The ‘stag’ should have thrown her off regarding our pattern.
 
@@ -286,7 +286,7 @@ Golem was walking on rooftops at the edge of the effect, and he was surrounded b
 
 The vantage point put him high enough that he could stand above the mist without being #emph[in] it. From the moment he engaged, he’d have to move fast. He’d have to be indirect-
 
-“#emph[Weaver],” Golem said, interrupting my thoughts. “#emph[Iron fist. She’s offering to tell me where Jack is.]“
+“#emph[Weaver],” Golem said, interrupting my thoughts. “#emph[Iron fist. She’s offering to tell me where Jack is.]”
 
 “We expected this,” I answered. Iron fist was the ‘king’ in our chess sequence of passwords. #emph[“]Crab. Get the info and go.”
 
@@ -294,11 +294,11 @@ The vantage point put him high enough that he could stand above the mist without
 
 “#emph[Concessions?]” Golem had left his channel open.
 
-“#emph[Let’s ensure your friends aren’t in a good state to mop up. We’ll start with this Weaver. Why don’t you cut off your toes, Weaver? Keep you from running after us.]“
+“#emph[Let’s ensure your friends aren’t in a good state to mop up. We’ll start with this Weaver. Why don’t you cut off your toes, Weaver? Keep you from running after us.]”
 
 I frowned.
 
-“#emph[Oh, you’ve got an alternative? Something you can cut off or throw away? Yes. Let’s put off the self-mutilation and have you throw that off the edge of a building.]“
+“#emph[Oh, you’ve got an alternative? Something you can cut off or throw away? Yes. Let’s put off the self-mutilation and have you throw that off the edge of a building.]”
 
 Chances were good that she was in Cherish’s company, getting information from the source.
 
@@ -340,7 +340,7 @@ In the midst of a small duplex, there were two young women huddled together on a
 
 She had to be almost as good a multitasker as me to take all of that in.
 
-“#emph[Tattletale here. Wormtongue]\.#emph[ Doing damage control]\. #emph[I’ve got your video feed, so you can spell things out for me if you want to give the signal.]“
+“#emph[Tattletale here. Wormtongue]\.#emph[ Doing damage control]\. #emph[I’ve got your video feed, so you can spell things out for me if you want to give the signal.]”
 
 I spelled out the word ‘thanks’.
 
@@ -364,7 +364,7 @@ And in that same moment, Cherish cottoned on to what we were doing.
 
 “They’re attacking,” Cherish said.
 
-Screamer’s voice reached all of us. “#emph[Cocky, cocky.]“
+Screamer’s voice reached all of us. “#emph[Cocky, cocky.]”
 
 Screamer turned her head, swatted at the bugs that crawled on her face, and then spoke, silent to the insect’s hearing.
 
@@ -382,7 +382,7 @@ Crimson made his way outside. His flesh would be engorged, purple-red, the veins
 
 Winter hung back with the hostages.
 
-I wrote out the information with bugs. Tattletale relayed it. “#emph[Crimson Incoming. Quisling]\. #emph[Got confirmation and you’re good to go. ] #emph[Six stories, elbow deep.]“
+I wrote out the information with bugs. Tattletale relayed it. “#emph[Crimson Incoming. Quisling]\. #emph[Got confirmation and you’re good to go. ] #emph[Six stories, elbow deep.]”
 
 Golem turned his head, no doubt in response to the warning, then turned back to my diagram.
 
@@ -404,7 +404,7 @@ No password?
 
 “Tecton, confirm.”
 
-“#emph[Confirm what?]“
+“#emph[Confirm what?]”
 
 And a chuckle from Screamer, just in my ear.
 
@@ -598,7 +598,7 @@ I didn’t dare hope it would #emph[stay] this simple. We still needed to find a
 
 I could only hope that intel didn’t include the fact that Golem had help.
 
-“#emph[Chevalier here. We have reports that they’re showing themselves for the next locations]\.#emph[“]
+“#emph[Chevalier here. We have reports that they’re showing themselves for the next locations]\.#emph[”]
 
 I met Golem’s eyes.
 

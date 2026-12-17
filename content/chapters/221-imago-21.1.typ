@@ -259,7 +259,7 @@ I sighed.
 
 “No,” I said. “It’s fine.”
 
-Subtlety wasn’t what I had in mind.
+#before-break[Subtlety wasn’t what I had in mind.]
 
 #scenebreak()
 

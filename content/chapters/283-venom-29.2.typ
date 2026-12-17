@@ -301,7 +301,7 @@ King of Cup’s screams reached a fever pitch. I turned to look, wincing.
 
 Do what? I didn’t know.
 
-“S-“
+“S-”
 
 All at once, the chaos was replaced by stillness.
 

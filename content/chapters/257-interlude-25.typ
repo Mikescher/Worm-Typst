@@ -136,7 +136,7 @@ By the time the fourth repeat had finished, he was all set up. He started dancin
 
 There.
 
-Something to occupy herself with, for the next year and a half.
+#before-break[Something to occupy herself with, for the next year and a half.]
 
 #scenebreak()
 
@@ -222,7 +222,7 @@ He followed obediently. “Where’s my Catherine? She’s my…”
 
 “You’re seven. You’re thinking of your sisters.”
 
-“I’m confused,” he almost mewled the words. “It hurts, so much of it hurts to think about. I- I let a lot of people down. I can feel their disappointment like… like it’s pressing in on me from all sides. I can’t hide from it and I can’t stop myself from caring. I-“
+“I’m confused,” he almost mewled the words. “It hurts, so much of it hurts to think about. I- I let a lot of people down. I can feel their disappointment like… like it’s pressing in on me from all sides. I can’t hide from it and I can’t stop myself from caring. I-”
 
 “Hush,” she said. “It all gets better when you wall yourself in, doesn’t it?”
 
@@ -370,7 +370,7 @@ She debated firing her hollow needles at the woman’s back. But if she missed, 
 
 The woman entered the bank, and Bonesaw hurried across the street to follow.
 
-But her quarry was gone.
+#before-break[But her quarry was gone.]
 
 #scenebreak()
 
@@ -466,7 +466,7 @@ Her mother’s final words rang through Riley’s head, the last words she’d b
 
 #emph[Be a good girl]\.
 
-She’d be good. She’d be polite and cheerful and she’d do her chores and she would mind her manners and she’d eat all of her dinner and she’d keep her hair nice and she wouldn’t swear and…
+#before-break[She’d be good. She’d be polite and cheerful and she’d do her chores and she would mind her manners and she’d eat all of her dinner and she’d keep her hair nice and she wouldn’t swear and…]
 
 #scenebreak()
 
@@ -542,7 +542,7 @@ Sighing, she turned away. She took the time to dress in the clothes she’d boug
 
 “Mm hmm.”
 
-“The Darkness. You’d like it, it comes from a good pedigree. It’s about a mafia-“
+“The Darkness. You’d like it, it comes from a good pedigree. It’s about a mafia-”
 
 A woman entered the store, and Eli jumped as though he’d been caught doing something wrong.
 
@@ -554,7 +554,7 @@ The woman’s face was grave as she handed over the paper.
 
 Eli took the time to read it. “I think everyone in town knows about this, Mrs. Hemston.”
 
-“Can I put it up anyways? If someone passes through and sees it-“
+“Can I put it up anyways? If someone passes through and sees it-”
 
 Eli shifted, uncomfortable. “I don’t see any reason you couldn’t. My dad wouldn’t say no.”
 
@@ -576,7 +576,7 @@ Eli hesitated. “Riley, I was thinking, if you wanted to come over and watch th
 
 “You know why,” she said. She walked down the aisle to grab some snacks. Gummy candies, more Frooty Toots, some more milk.
 
-“I wouldn’t, you know I-“
+“I wouldn’t, you know I-”
 
 “You’d be a gentleman, I’m sure,” she replied. The funny thing was, she #emph[was] sure. She knew her monsters.
 
@@ -680,7 +680,7 @@ Maybe the family thing was the passenger’s. Maybe the art was too.
 
 But Eli? It wasn’t perfect. It wasn’t normal. But if the passenger had never made contact, and she’d still lived a life a little like the one she lived now, she could see herself being Eli’s friend.
 
-That in mind, she made her decision.
+#before-break[That in mind, she made her decision.]
 
 #scenebreak()
 
@@ -726,7 +726,7 @@ A part of her wished she could reach inside and find that carefree perspective, 
 
 This wouldn’t be a penance. That would suggest penitence. But it’d be #emph[just], as best as she could figure.
 
-She started cutting.
+#before-break[She started cutting.]
 
 #scenebreak()
 
@@ -788,7 +788,7 @@ She’d hoped the winter clothes would hide any of the reversions she’d made.
 
 Before, he might have protested, feigned confusion. He’d changed, much as she had.
 
-Now, he only nodded a little. “I will.”
+#before-break[Now, he only nodded a little. “I will.”]
 
 #scenebreak()
 

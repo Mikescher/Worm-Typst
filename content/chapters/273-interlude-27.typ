@@ -101,7 +101,7 @@ Eidolon fell, tumbling head over heels.
 
 #emph[Perhaps High Priest is fitting]\.
 
-#emph[My life, always in the hands of greater powers.]
+#before-break[#emph[My life, always in the hands of greater powers.]]
 
 #scenebreak()
 
@@ -289,7 +289,7 @@ For all of his loyalty, his devotion to the mission, he found it ominous, in a w
 
 Staggering a little, as if he were wounded, he made his way to a standing position.
 
-#emph[Obeying, being a good soldier. Acknowledging the greater good.]
+#before-break[#emph[Obeying, being a good soldier. Acknowledging the greater good.]]
 
 #scenebreak()
 
@@ -455,7 +455,7 @@ But he did anyways. He focused on the other ear canal.
 
 Scion shifted to one side, whirling around to face Eidolon.
 
-#emph[I’m not strong enough]\.
+#before-break[#emph[I’m not strong enough]\.]
 
 #scenebreak()
 
@@ -465,7 +465,7 @@ They gathered where they had met innumerable times in the past, but they were qu
 
 Legend stayed by the door, not taking a seat at the table.
 
-“Bound to happen eventually,” the Number Man spoke. “The odds-“
+“Bound to happen eventually,” the Number Man spoke. “The odds-”
 
 “Don’t,” Alexandria said.
 
@@ -481,7 +481,7 @@ He stared down at the opaque pane.
 
 “It changes a great deal,” Legend said. “Forgive me for asking, but are you #emph[sorry]?”
 
-“Not in the slightest,” the Doctor said. “What we’ve done, it’s always been with a singular goal in mind. We knew it would be ugly, but-“
+“Not in the slightest,” the Doctor said. “What we’ve done, it’s always been with a singular goal in mind. We knew it would be ugly, but-”
 
 “You created the Siberian,” Legend said. “The Siberian killed Hero. Every action has effects. Stupid, #emph[mindless] arrogance, and look at what it cost you. Hero’s death spelled the end of our best years, countless members of the Wards and Protectorate were disillusioned.”
 
@@ -499,7 +499,7 @@ He stared down at the opaque pane.
 
 “You unknowingly participated in our greater scheme,” the Doctor spoke. “If it’s any consolation, your conscience was strong enough that there wasn’t a good way to bring you fully on board. Whether we’re branded as the heroes or the villains of history will depend on the outcome of this war.”
 
-“I’m not sure I can believe that,” Legend said. He ran his hands through his wavy brown hair. Beads of sweat stuck to the strands. “I have to go #emph[home]\. Look my husband and child in the eyes. Are they- will they #emph[know?]“
+“I’m not sure I can believe that,” Legend said. He ran his hands through his wavy brown hair. Beads of sweat stuck to the strands. “I have to go #emph[home]\. Look my husband and child in the eyes. Are they- will they #emph[know?]”
 
 Contessa spoke, stepping forward. “Alexandria handled the situation masterfully. We can curtail this information with some swift action and discouragement. A few weeks of activity and people will stop trying so eagerly to spread the word.”
 
@@ -579,7 +579,7 @@ Legend hesitated.
 
 “Fine,” he said.
 
-#emph[Being replaced,] Eidolon thought, #emph[a tool to be used by others. I agreed to it, but…]
+#before-break[#emph[Being replaced,] Eidolon thought, #emph[a tool to be used by others. I agreed to it, but…]]
 
 #scenebreak()
 
@@ -641,7 +641,7 @@ He almost swore out loud. “Less riddles, more answers, please. Unless you’re
 
 “This isn’t constructive.”
 
-“It can be, but I won’t repeat myself a third time. Binaries. Everything represented on the other side of the mirror. Not perfect reflections, but reflections nonetheless.#emph[“]
+“It can be, but I won’t repeat myself a third time. Binaries. Everything represented on the other side of the mirror. Not perfect reflections, but reflections nonetheless.#emph[”]
 
 “What’s my reflection, then?”
 
@@ -783,7 +783,7 @@ Running.
 
 #emph[Nearly as strong as I was in the beginning]\.
 
-He nearly felt like #emph[himself]\.
+#before-break[He nearly felt like #emph[himself]\.]
 
 #scenebreak()
 
@@ -875,7 +875,7 @@ He nodded.
 
 His hands were stiff to move as he brought them to his sides and unlocked the wheelchair’s wheels. The scars on his wrists were only part of it. The nerve damage from the seizures he’d had several times a day since birth were the rest.
 
-He avoided the eyes of the people around him as the Doctor took hold of the wheelchair’s handles, guiding him to his destination.
+#before-break[He avoided the eyes of the people around him as the Doctor took hold of the wheelchair’s handles, guiding him to his destination.]
 
 #scenebreak()
 

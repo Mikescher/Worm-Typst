@@ -317,7 +317,7 @@ Other than opening its mouth to spray the foam and turning its head, Azazel hadn
 
 With my swarm, I signaled Regent and Imp: ‘Good job. Come back fast.’
 
-Without Bentley, I couldn’t cover enough ground. Couldn’t run. I found a hiding spot by the mall entrance instead. From the spot, I used my swarm to covertly keep an eye on Azazel, praying that whatever Dragon was doing was consuming her attention. Praying that she wasn’t about to override the simple head game I’d pulled on her hyperadvanced mecha-suit.
+#before-break[Without Bentley, I couldn’t cover enough ground. Couldn’t run. I found a hiding spot by the mall entrance instead. From the spot, I used my swarm to covertly keep an eye on Azazel, praying that whatever Dragon was doing was consuming her attention. Praying that she wasn’t about to override the simple head game I’d pulled on her hyperadvanced mecha-suit.]
 
 #scenebreak()
 
@@ -407,7 +407,7 @@ It sounded like a joke, the way Tattletale put it, but the deeper meaning was cl
 
 “Yeah,” Tattletale said.
 
-“I was going to go out,” I said, “Uncostumed, don’t worry, but um-“
+“I was going to go out,” I said, “Uncostumed, don’t worry, but um-”
 
 Didn’t want to say #emph[where] I was going on a line the heroes might be listening in on.
 
@@ -419,7 +419,7 @@ A pause. No doubt while she checked with Coil.
 
 “I can go? It won’t cause issues?”
 
-“No issues. So long as you-“
+“No issues. So long as you-”
 
 “I know,” I cut her off. So long as I left the costume at home.
 

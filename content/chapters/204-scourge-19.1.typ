@@ -27,7 +27,7 @@ The point was clear. I was supposed to give up. I #emph[really] should have give
 
 If I wasn’t able to do something on my own, maybe a weapon? Some tool? My thoughts were confused and disordered, but I searched through them, as if I could remember if I’d stashed some tool or weapon on my person.
 
-No, something else, I was supposed to have another weapon, though my instinct told me it wasn’t anywhere I could reach, and that was #emph[normal]\. I searched for it-
+#before-break[No, something else, I was supposed to have another weapon, though my instinct told me it wasn’t anywhere I could reach, and that was #emph[normal]\. I searched for it-]
 
 #scenebreak()
 
@@ -38,8 +38,8 @@ No, something else, I was supposed to have another weapon, though my instinct to
 
 #emph[Most of the construction of this place had taken place after Coil had found out about Noelle. He’d known there was the possibility that she would go rogue.]
 
-#emph[Tattletale stepped up to the doorway, drew her gun, and fired, gunning down a Grue that had been vomited out. Blood spattered and he went limp. \
-]
+#before-break[#emph[Tattletale stepped up to the doorway, drew her gun, and fired, gunning down a Grue that had been vomited out. Blood spattered and he went limp. \
+]]
 
 #scenebreak()
 
@@ -59,7 +59,7 @@ Madison opened the locker, and the rancid smell of it wafted around me. I would 
 
 Sophia shoved me inside, planting one foot between my shoulder blades as she hauled back on the rope. My unbroken fingers scrabbled for purchase, found only trash and cotton that tore when I tried to grab it. Bugs bit at my flesh and there was nothing I could do to stop them.
 
-Bugs? There was something I thought I should know, something-
+#before-break[Bugs? There was something I thought I should know, something-]
 
 #scenebreak()
 
@@ -68,7 +68,7 @@ Bugs? There was something I thought I should know, something-
 
 #emph[The grenade detonated just before it made contact, billowing with smoke and radiating enough heat to kill the bugs that were finding their way into the underground base. Other bugs could see the shifting radiance of the flames.]
 
-#emph[Tattletale shouted, “Rachel! Now!”]
+#before-break[#emph[Tattletale shouted, “Rachel! Now!”]]
 
 #scenebreak()
 
@@ -86,7 +86,7 @@ Mannequin stood in the center of the room. He had four arms, each ending in thre
 
 Around him, the factory. Machinery churned, pumps and pistons and levers moved, and furnaces glowed to cast long shadows, casting Mannequin in a crimson light. The people from my territory were there too, along with Sierra, Charlotte, Lisa, Brian, Rachel, my dad, and my teachers. Each of them fought to hide in the shadows and the corners, but there wasn’t enough room.
 
-I carefully assessed the tools I had at my disposal. My gun, my knife, my baton. In a more general sense, there were my bugs. I called for them-
+#before-break[I carefully assessed the tools I had at my disposal. My gun, my knife, my baton. In a more general sense, there were my bugs. I called for them-]
 
 #scenebreak()
 
@@ -104,7 +104,7 @@ I carefully assessed the tools I had at my disposal. My gun, my knife, my baton.
 
 #emph[The perspective of the scene shifted abruptly as the Skitter bid every bug in the area, Noelle’s included, to turn toward Rachel.]
 
-#emph[Rachel clenched her fists.]
+#before-break[#emph[Rachel clenched her fists.]]
 
 #scenebreak()
 
@@ -168,7 +168,7 @@ My costume was more tatters than actual fabric. It wasn’t like there were spid
 
 They were close. Nine of them. I couldn’t run without making noise.
 
-The cockroaches, then. I reached for them-
+#before-break[The cockroaches, then. I reached for them-]
 
 #scenebreak()
 
@@ -250,7 +250,7 @@ The cockroaches, then. I reached for them-
 
 #emph[Miss Militia moved to obey. Too late.]
 
-#emph[Shatterbird screamed, using her power of her own free will for the first time since we’d captured her.]
+#before-break[#emph[Shatterbird screamed, using her power of her own free will for the first time since we’d captured her.]]
 
 #scenebreak()
 

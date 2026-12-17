@@ -231,7 +231,7 @@ Mannequin wrenched his hand back, as if to make it clear that he had #emph[let] 
 
 The villain picked up the knife, examined it, then pressed the button to test it. The last thing Colin saw before darkness consumed his vision was the bastard using the weapon on the wall beside the window, dust billowing where it made contact.
 
-In the last seconds of consciousness, he heard Dragon’s voice, as if from a far away place. “No! No, no no! Colin! Stay awake! I need you!”
+#before-break[In the last seconds of consciousness, he heard Dragon’s voice, as if from a far away place. “No! No, no no! Colin! Stay awake! I need you!”]
 
 #scenebreak()
 

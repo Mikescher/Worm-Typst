@@ -221,7 +221,7 @@ There was a long pause.
 
 “Christ,” he said. “I’m not telling you to leave. I’m just-”
 
-“You’re making it clear I #emph[should]#emph[. ]And you’re probably right.#emph[“]
+“You’re making it clear I #emph[should]#emph[. ]And you’re probably right.#emph[”]
 
 “I’m frustrated, and I went too far. That’s not what I’m trying to say.”
 

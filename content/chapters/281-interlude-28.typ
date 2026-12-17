@@ -135,7 +135,7 @@ The intended target is far, far away.
 
 Things were getting blurry, indistinct.
 
-Change targets-
+#before-break[Change targets-]
 
 #scenebreak()
 
@@ -163,7 +163,7 @@ His presence blinded, dark. Blurring the images.
 
 #emph[Can’t see. Can’t-]
 
-#emph[Moving on.]
+#before-break[#emph[Moving on.]]
 
 #scenebreak()
 
@@ -475,7 +475,7 @@ Exalt nodded.
 
 “Get me a shirt, at least. And a doctor to take out these tubes.”
 
-#emph[This way. Something’s going on over there.]
+#before-break[#emph[This way. Something’s going on over there.]]
 
 #scenebreak()
 
@@ -645,7 +645,7 @@ For an instant, Defiant couldn’t sit still, restless with welling emotion. “
 
 “#emph[We’ll make them pay,]” he said. “#emph[One way or the other.]”
 
-“#emph[I know. Yes. They-“]
+“#emph[I know. Yes. They-”]
 
 She cut off.
 
@@ -671,7 +671,7 @@ Dragon’s silence wrenched his heart. She couldn’t bring herself to agree wit
 
 #emph[Focus. Don’t get caught up in watching.]
 
-#emph[Right.]
+#before-break[#emph[Right.]]
 
 #scenebreak()
 
@@ -845,7 +845,7 @@ Footsteps sounded behind him. Legend?
 
 Glaistig Uaine.
 
-She started to speak, but the connection broke.
+#before-break[She started to speak, but the connection broke.]
 
 #scenebreak()
 

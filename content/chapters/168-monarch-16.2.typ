@@ -67,7 +67,7 @@ I nodded. “We can leave her there as a saboteur, maybe, or just have her in pl
 
 “Disguises?” Sundancer asked.
 
-“No. Not disguises. Let’s hurry. We’re working with a hard time limit, we have to travel on foot, and we’re going to be forced to stay out of the open as we travel.”
+#before-break[“No. Not disguises. Let’s hurry. We’re working with a hard time limit, we have to travel on foot, and we’re going to be forced to stay out of the open as we travel.”]
 
 #scenebreak()
 
@@ -315,7 +315,7 @@ I’d left myself a message? When?
 
 “The fuck?” Regent asked.
 
-“I dunno,” I said. “But we didn’t get the hostage we’d planned on taking, so I think we should go, if nobody else has a better idea.”
+#before-break[“I dunno,” I said. “But we didn’t get the hostage we’d planned on taking, so I think we should go, if nobody else has a better idea.”]
 
 #scenebreak()
 

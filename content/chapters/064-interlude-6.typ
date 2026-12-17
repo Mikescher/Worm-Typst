@@ -71,7 +71,7 @@ Had she been able, that might have been the moment she lost it. She would have s
 
 But she wasn’t able. She was bound and gagged. Two men that were bigger and stronger than her placed their arms under her armpits, practically carrying her out of the courtroom. A third person in uniform, a burly woman, walked briskly beside them, preparing a syringe. Panic gripped her, and with her having no way to express it, do anything with it, the hysteria only compounded itself, making her panic more. Her thoughts dissolved into a chaotic haze.
 
-Even before the syringe of tranquilizers was jammed into her neck, Paige Mcabee fainted.
+#before-break[Even before the syringe of tranquilizers was jammed into her neck, Paige Mcabee fainted.]
 
 #scenebreak()
 
@@ -157,7 +157,7 @@ Lung shook his head. When he spoke, there was no Boston accent in his voice. The
 
 “What? I couldn’t hear that,” the girl, Bakuda, grinned with a hint of mania to her expression, “Your voice is too fucking high pitched for my range of hearing! You pathetic… halfbreed… eunuch!”
 
-“Enough!” he roared, again slamming his head against the wall of the truck. “I will kill you, Bakuda, for these insults! I will tear your arm from your socket and I will shove it-“
+“Enough!” he roared, again slamming his head against the wall of the truck. “I will kill you, Bakuda, for these insults! I will tear your arm from your socket and I will shove it-”
 
 “Pissed off?!” she interrupted him, practically screeching, “Good! Use it! Heat the motherfucking metal. The metal strip around the edges!”
 
@@ -349,7 +349,7 @@ Lung and Bakuda were carried off in different directionis. Paige was the last to
 
 “I am sorry, Paige Mcabee,” Dragon’s tinny voice sounded, as the arm set her down. “Good luck.”
 
-The ground beneath her shifted, and then she descended.
+#before-break[The ground beneath her shifted, and then she descended.]
 
 #scenebreak()
 
@@ -389,7 +389,7 @@ He found Bakuda in a cell all to herself. The walls of the prison were all metal
 
 “Bakuda,” he spoke.
 
-“Lung! This place is amazing!” she grinned maniacally, her scarred lips spread wide, “I thought it would suck, but it’s… it’s like being inside the fucking Mona Lisa of architecture. Genius shit. She wasn’t lying about this place being inside a vacuum, but what’s amazing is what happens when you breach the outside. See, she didn’t make this place tough. It’s #emph[fragile]\. Like she built the most complex house of cards ever. You knock a hole in the wall, and you’re not only pretty much guaranteed to off yourself, but the change in air pressure changes the room configuration, seals off the space so the breach doesn’t affect anyone in other rooms. And even if you stop the main bits from sliding down, the drop in air pressure carries into the next room, and #emph[that] room seals off. I could spend a decade figuring out how she did this. And that’s the simplest part of it. In busier areas-“
+“Lung! This place is amazing!” she grinned maniacally, her scarred lips spread wide, “I thought it would suck, but it’s… it’s like being inside the fucking Mona Lisa of architecture. Genius shit. She wasn’t lying about this place being inside a vacuum, but what’s amazing is what happens when you breach the outside. See, she didn’t make this place tough. It’s #emph[fragile]\. Like she built the most complex house of cards ever. You knock a hole in the wall, and you’re not only pretty much guaranteed to off yourself, but the change in air pressure changes the room configuration, seals off the space so the breach doesn’t affect anyone in other rooms. And even if you stop the main bits from sliding down, the drop in air pressure carries into the next room, and #emph[that] room seals off. I could spend a decade figuring out how she did this. And that’s the simplest part of it. In busier areas-”
 
 “I do not care about this,” Lung interrupted her breathless rambling.
 

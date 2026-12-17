@@ -95,7 +95,7 @@ I heard the growling of Bitch’s dogs. They weren’t full size, but they were 
 
 “No,” Grue spoke, on the other side of the swarm. “Fuck. Let her go.”
 
-I turned and fled.
+#before-break[I turned and fled.]
 
 #scenebreak()
 

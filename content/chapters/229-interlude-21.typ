@@ -582,7 +582,7 @@ The question had come from Bitch. She was tense, rigid, her jaw set, eyes narrow
 
 “What are we waiting #emph[for]?” Grue asked. “A signal?”
 
-“If we #emph[don’t] get a signal,” Tattletale said, “We act.”
+#before-break[“If we #emph[don’t] get a signal,” Tattletale said, “We act.”]
 
 #scenebreak()
 
@@ -762,7 +762,7 @@ The Japanese-American girl frowned. “And #emph[this] is what you want to do?�
 
 “Your people?” Lily started to glance around, then stopped. “Not #emph[these] people. Your family, friends. From Dolltown.”
 
-Sabah nodded. Her heart was heavy with the thought alone. “And because I need to be a part of the Undersiders if they’re going to listen to me, and I need them to listen to me if I’m going to influence them, keep them on a straighter path. To protect people from them, and to protect #emph[them] from #emph[themselves.]“
+Sabah nodded. Her heart was heavy with the thought alone. “And because I need to be a part of the Undersiders if they’re going to listen to me, and I need them to listen to me if I’m going to influence them, keep them on a straighter path. To protect people from them, and to protect #emph[them] from #emph[themselves.]”
 
 “And that’s all worth giving up the life you want to lead?”
 

@@ -440,7 +440,7 @@ I didn’t like it, but I’d do it.
 
 He was still staring at me, his question lingering. #emph[I asked you to be lenient]\.
 
-“I was,” was all I said.
+#before-break[“I was,” was all I said.]
 
 #scenebreak()
 

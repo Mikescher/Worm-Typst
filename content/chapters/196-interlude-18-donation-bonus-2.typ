@@ -205,7 +205,7 @@ Justin looked the boy over. He’d lost a little weight, though he wouldn’t lo
 
 But that stance…
 
-Justin suppressed a sigh. #emph[Those one thousand people are fucked.]
+#before-break[Justin suppressed a sigh. #emph[Those one thousand people are fucked.]]
 
 #scenebreak()
 
@@ -311,7 +311,7 @@ Peter gave them a funny look. “I… I’m not sure I understand.”
 
 “What methods have they tried?” Justin asked. “The governments.”
 
-“Anything? Everything. Drug induced panic attacks. Kidnappings. Torture. Some with willing participants, some even with participants in the dark. The Queensland Trials-“
+“Anything? Everything. Drug induced panic attacks. Kidnappings. Torture. Some with willing participants, some even with participants in the dark. The Queensland Trials-”
 
 “Stop,” Kayden said. Peter stopped. “Participants in the dark? And nothing worked?”
 
@@ -337,7 +337,7 @@ Peter shrugged. “There’s theories. There’s the specific trigger theory, wh
 
 “#emph[Please] explain,” Kayden said, shooting Justin a look.
 
-“It means there’s someone or something that’s deciding who gets powers and when. There’s subtheories… Aesthetic analogue, where they’re saying the powers tend to relate to the trigger event somehow, so obviously someone’s doing it on purpose. Uh. Intelligent #emph[powers], where they say #emph[the powers ]are sentient and they’re making the call on their own. Ties into other areas of study, and it’s a favorite of mine. There’s the-“
+“It means there’s someone or something that’s deciding who gets powers and when. There’s subtheories… Aesthetic analogue, where they’re saying the powers tend to relate to the trigger event somehow, so obviously someone’s doing it on purpose. Uh. Intelligent #emph[powers], where they say #emph[the powers ]are sentient and they’re making the call on their own. Ties into other areas of study, and it’s a favorite of mine. There’s the-”
 
 “This isn’t helping us,” Justin cut in.
 
@@ -501,7 +501,7 @@ Justin gave the boy his best dispassionate look.
 
 “He hasn’t solved your problem,” Justin said. He was dimly aware of his other selves engaging with the enemy as they moved into the building. One fought them in the stairwell, immune to any strike or bullet, yet fully capable of pushing a man down the stairs, into the people behind him, fully capable of strangling a man.
 
-Peter shifted positions nervously. His voice rose in pitch as he spoke, “I don’t know what you want. I can’t give you an answer because there #emph[aren’t any!]“
+Peter shifted positions nervously. His voice rose in pitch as he spoke, “I don’t know what you want. I can’t give you an answer because there #emph[aren’t any!]”
 
 “#emph[Think],” Justin suggested.
 
@@ -575,7 +575,7 @@ He could see her expression shift in time with the realization. “You didn’t.
 
 “I did. And you won’t go back for him.”
 
-“Like hell I won’t. He saved Aster when Jack was going to kill her, he might have saved #emph[me] in the process. I owe him-“
+“Like hell I won’t. He saved Aster when Jack was going to kill her, he might have saved #emph[me] in the process. I owe him-”
 
 “-And we’re paying him back by leaving him.”
 

@@ -71,7 +71,7 @@ I didn’t have any bugs on my person. I’d been concerned about a pat-down at 
 
 I was stuck.
 
-“#emph[May I have your attention please?]” Principal Howell’s voice sounded from speakers throughout the school. “#emph[The school is now being locked down. For your own safety, please remain in your classrooms. Students not in an assigned classroom should proceed in a calm and orderly fashion to the nearest seating area. Students in the north wing of the school will need to make their way to the auditorium. Students in the south wing should gather in the cafeteria. Remain calm and rest assured: there is no immediate danger.]“
+“#emph[May I have your attention please?]” Principal Howell’s voice sounded from speakers throughout the school. “#emph[The school is now being locked down. For your own safety, please remain in your classrooms. Students not in an assigned classroom should proceed in a calm and orderly fashion to the nearest seating area. Students in the north wing of the school will need to make their way to the auditorium. Students in the south wing should gather in the cafeteria. Remain calm and rest assured: there is no immediate danger.]”
 
 The noose was constricting around me. The students would be contained in select areas, and classrooms would be cleared one by one. If the Protectorate was involved, I wasn’t even sure I could find a proper hiding spot. Didn’t Kid Win have some ability to see through walls or detect heat signatures with his goggles?
 

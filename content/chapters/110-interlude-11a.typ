@@ -351,7 +351,7 @@ Siberian smiled, her hands tracing Bentley’s snout, the exposed muscles and ho
 
 Bitch looked around the empty, flooded streets as Siberian was doing. She didn’t answer.
 
-“Maybe you can be happy like this. A dog, collar around your neck, a fenced in territory. You’ll never #emph[really] understand what they’re all talking about. The best you can hope for is a pat on the head when you’re good, when you do as you should, maybe some companionship whenever you’re a #emph[good girl. ]But maybe that’s what you want.#emph[“]
+“Maybe you can be happy like this. A dog, collar around your neck, a fenced in territory. You’ll never #emph[really] understand what they’re all talking about. The best you can hope for is a pat on the head when you’re good, when you do as you should, maybe some companionship whenever you’re a #emph[good girl. ]But maybe that’s what you want.#emph[”]
 
 “As opposed to what?”
 

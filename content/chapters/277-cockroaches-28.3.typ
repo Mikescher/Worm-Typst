@@ -559,7 +559,7 @@ The half-thought I’d had during my goodbye to Panacea fell into place.
 
 A plan.
 
-I stepped through the portal to board the Dragonfly.
+#before-break[I stepped through the portal to board the Dragonfly.]
 
 #scenebreak()
 
@@ -577,7 +577,7 @@ I was silent. The clouds above and landscape below were a blur, the individual d
 
 “Leave me alone, seriously.”
 
-“What you’re saying doesn’t make #emph[sense]!” Shadow Stalker snarled. “Not here, not like #emph[this!]“
+“What you’re saying doesn’t make #emph[sense]!” Shadow Stalker snarled. “Not here, not like #emph[this!]”
 
 “It actually makes the #emph[most] sense,” Tattletale said. “But that’s a different story altogether. One that needs some explanation.”
 

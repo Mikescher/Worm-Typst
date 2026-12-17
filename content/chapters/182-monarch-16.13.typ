@@ -245,7 +245,7 @@ I coughed lightly. “The market’s a good spot. His people were at the south e
 
 “There a butcher still in service anywhere?” Grue asked.
 
-“We’ll figure something out,” I replied.
+#before-break[“We’ll figure something out,” I replied.]
 
 #scenebreak()
 
@@ -309,7 +309,7 @@ The gun barrel prodded me, and I stood. I walked with the gun pressed between my
 
 Imp moved her mask to spit on the ground, just to my right. It was a bit of a shock to find her standing there.
 
-“Farewell, Under-“
+“Farewell, Under-”
 
 “Wait.” I said. Raising my voice made me cough.
 
@@ -481,7 +481,7 @@ One of his soldiers approached the kneeling Tattletale. He undid the gag and fre
 
 “I suppose it was too much to expect that you’d let her go,” I said. My heart pounded in my chest. I wasn’t exactly feeling top-notch, so simply standing was feeling like a bit of a challenge. Fighting back, acting? No. No use. “Her name is Charlotte. She’s staying in the red brick house a block to the east of my dad’s place. She has a laptop, but she doesn’t know what I put on it.”
 
-“Very well. Men? Ready-“
+“Very well. Men? Ready-”
 
 “-You’re not going to check?”
 
@@ -497,7 +497,7 @@ When the smoke cleared, for lack of a better term, we were still standing. There
 
 Roughly half of the soldiers that surrounded us were holding the other half hostage. A few had managed to get shots off, but a quick feel-around with my bugs verified that nobody had been hurt enough to be knocked to the ground. Most of the bullets had gone over our heads.
 
-“What is this?” Calvert asked. “Travelers-“
+“What is this?” Calvert asked. “Travelers-”
 
 “Don’t do a thing, Travelers,” Grue boomed out, in his eerie, hollow voice. “Someone remove Tattletale’s bindings.”
 
@@ -565,7 +565,7 @@ She was in the form of a girl, but wore a simple mask. “Someone’s got to sta
 
 “Everything you have is #emph[mine ]already,” Tattletale cut in. “You’ve been dethroned, C-man. I’m going to rule as the mastermind behind the scene in Brockton Bay, organize the territories, pay the bills. My partners will see to the territories themselves. I suppose I won’t be head of the PRT, but I’m suspicious we’ll be able to work out a truce of sorts with the good guys. Hopefully we’ll get someone more sensible than Piggot and less shady than you.”
 
-“Trickster,” Calvert said. “I can put you in touch with the woman who can cure her. Someone who knows as much or more about Parahumans than anyone on the planet. It won’t be free, but I can subsidize the costs. But I have to be #emph[alive] to-“
+“Trickster,” Calvert said. “I can put you in touch with the woman who can cure her. Someone who knows as much or more about Parahumans than anyone on the planet. It won’t be free, but I can subsidize the costs. But I have to be #emph[alive] to-”
 
 Trickster collapsed to the ground. Sundancer and Genesis turned, confused, and Ballistic caught Genesis with a spray of pellets. She dissipated into gory wisps of whatever substance formed her body.
 
@@ -639,7 +639,7 @@ I nodded into his shoulder.
 
 We turned away. With my swarm sense I was able to recognize Minor, Tattletale’s man, helmetless, opening the doors of one van for us. I took a seat.
 
-It wasn’t Tattletale or Grue that sat down beside me, but Rachel. She took my hand in hers, held it fiercely. I wasn’t sure what to make of it, so I simply accepted it.
+#before-break[It wasn’t Tattletale or Grue that sat down beside me, but Rachel. She took my hand in hers, held it fiercely. I wasn’t sure what to make of it, so I simply accepted it.]
 
 #scenebreak()
 
@@ -681,7 +681,7 @@ It didn’t sound like an accusation. More the words of someone who had been for
 
 “I’m sorry,” I said. “I’m sorry it took so long.”
 
-She shook her head, “I’m the one who’s sorry, you were trying hard and I set you up, so you’d go the way where your friends tried to kill you. I shouldn’t have-“
+She shook her head, “I’m the one who’s sorry, you were trying hard and I set you up, so you’d go the way where your friends tried to kill you. I shouldn’t have-”
 
 “Hey, it’s okay. It offered us the best chances in the end, right?”
 

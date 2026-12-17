@@ -261,7 +261,7 @@ There was a long pause.
 
 He lit his hand on fire. My mangled arm went up in flames.
 
-I broke eye contact. I might have screamed. I wasn’t sure.
+#before-break[I broke eye contact. I might have screamed. I wasn’t sure.]
 
 #scenebreak()
 
@@ -298,13 +298,13 @@ Lung turned his head. Rachel did too.
 
 #emph[Good hearing]\.
 
-“You’re awake,” Rachel said. “Fucking tell me, did he-“
+“You’re awake,” Rachel said. “Fucking tell me, did he-”
 
 “#emph[He did good,]” I said.
 
 She fell silent.
 
-“#emph[The others are here, and you don’t need to climb through the hole in the ceiling. You can climb over the rubble in the stairwell and still stand upright.]“
+“#emph[The others are here, and you don’t need to climb through the hole in the ceiling. You can climb over the rubble in the stairwell and still stand upright.]”
 
 “Mm,” Lung made a noncommittal grunt.
 

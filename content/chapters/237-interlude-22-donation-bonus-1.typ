@@ -196,7 +196,7 @@ All dead or dying, with no blood spilled. Technically.
 
 Kenta waited, holding Arata’s hand as the boy slowly died, then he straightened.
 
-#emph[Idiots], he thought, with a degree of anger. It had been foolish to escalate the fight after seeing what the woman was capable of. He’d be more careful of who he fought in the future.
+#before-break[#emph[Idiots], he thought, with a degree of anger. It had been foolish to escalate the fight after seeing what the woman was capable of. He’d be more careful of who he fought in the future.]
 
 #scenebreak()
 
@@ -362,7 +362,7 @@ His enemy couldn’t be killed. Lung had become something more terrifying than t
 
 He sank, feeling a kind of despair. Too tired to move, he touched bottom.
 
-Alexandria found him in the depths and brought him to the surface.
+#before-break[Alexandria found him in the depths and brought him to the surface.]
 
 #scenebreak()
 
@@ -390,11 +390,11 @@ They appeared, descending from above, floating. Two of them this time. They made
 
 At each of their shoulders, there was a number. One-six and two-seven. Not ones he’d met before. No names. No identities.
 
-“#emph[Will you join us?]“
+“#emph[Will you join us?]”
 
 Always, the same questions, always in Chinese. He didn’t answer.
 
-“#emph[The American heroes approached you. What deals did you strike?]“
+“#emph[The American heroes approached you. What deals did you strike?]”
 
 Again, he didn’t answer. He’d tried to tell them the truth, that he’d told the heroes to go away. The Endbringers couldn’t die. There was no point to fighting them. Twice they had approached him with better deals, promising him the world, but he’d turned them down twice in turn. He’d considered the idea of taking the third offer, but then he’d followed his mother to the C.U.I. states and lost touch with the Americans.
 
@@ -424,7 +424,7 @@ It made him feel better than anything in the past long months.
 
 Worst of all, they would take his powers, most of them, and give him others in turn. This was the reason they imprisoned him, the reason they sought to break him.
 
-He would risk it, and accept the offer. He would do whatever they required of him, and then he would kill whoever he needed to and escape.
+#before-break[He would risk it, and accept the offer. He would do whatever they required of him, and then he would kill whoever he needed to and escape.]
 
 #scenebreak()
 
@@ -500,7 +500,7 @@ Lung shook his head. “Leviathan, I beat, if you can even call it an enemy. It 
 
 Bakuda took a seat at the end of the couch. The two whores inched away from her.
 
-She smiled at that. “Alright. You got me.”
+#before-break[She smiled at that. “Alright. You got me.”]
 
 #scenebreak()
 
@@ -580,7 +580,7 @@ Lung remained quiet.
 
 “Shush, C.H.,” Marquis said.
 
-”#emph[It marks change, and it marks a step forward. A chance to fight Endbringers and other threats without sabotage, without worrying who stands beside us, or whether our leadership is compromised.]”
+“#emph[It marks change, and it marks a step forward. A chance to fight Endbringers and other threats without sabotage, without worrying who stands beside us, or whether our leadership is compromised.]”
 
 “Anyone else thinking that we #emph[really] should get a chance to appeal our cases?” someone in the crowd asked. “If the organization is this fucked up, the arrests can’t count.”
 

@@ -71,7 +71,7 @@ She hurried over and stepped close to the Doctor, crossing that border from pack
 
 There was a rush of wind, and the surroundings swam violently for two or three seconds. When the image had resolved again, they stood in the middle section of a long hallway. It looked like a hospital, sterile, white, clean, but it was empty. There were no people, and there was no equipment.
 
-“Welcome to Cauldron,” the Doctor said.
+#before-break[“Welcome to Cauldron,” the Doctor said.]
 
 #scenebreak()
 
@@ -305,7 +305,7 @@ Everything in Jamie’s gut told her there was some small lie or misdirection in
 
 Whatever these favors were, all she could do was hope she could do enough good to counterbalance any wrongs she’d have to commit.
 
-“Alright,” Jamie said. “Sounds like a deal.”
+#before-break[“Alright,” Jamie said. “Sounds like a deal.”]
 
 #scenebreak()
 
@@ -449,7 +449,7 @@ Though she didn’t feel dizzy, she found she lacked the sense of balance to sta
 
 On the other side of the room, the chair hit the wall and shattered.
 
-“Seems you have something. Congratulations,” the Doctor said.
+#before-break[“Seems you have something. Congratulations,” the Doctor said.]
 
 #scenebreak()
 
@@ -491,7 +491,7 @@ She opened her eyes to see two villains, a male and a female standing nearby, wi
 
 “Spoilsport,” the woman said, teasing. “Come on.”
 
-Then they were gone, and Jamie let her head rest on the pavement.
+#before-break[Then they were gone, and Jamie let her head rest on the pavement.]
 
 #scenebreak()
 
@@ -511,7 +511,7 @@ Then they were gone, and Jamie let her head rest on the pavement.
 
 “Just join. That’s all I ask. If nothing else, it would mean you had resources and training to develop your powers and achieve your own goals.”
 
-Jamie frowned, looking at her gloved hand. She had been contemplating joining anyways. It meant one favor out of the way, relatively harmless, which was good, but there was little doubt that Cauldron wanted her in place for a reason.
+#before-break[Jamie frowned, looking at her gloved hand. She had been contemplating joining anyways. It meant one favor out of the way, relatively harmless, which was good, but there was little doubt that Cauldron wanted her in place for a reason.]
 
 #scenebreak()
 
@@ -553,7 +553,7 @@ Legend had taken advantage of that momentary delay to get in position. He caught
 
 “Good job, Battery.” Legend spoke with a smile. “Finally, huh?”
 
-“Finally,” she said.
+#before-break[“Finally,” she said.]
 
 #scenebreak()
 
@@ -647,7 +647,7 @@ It took her a second to process. “No!”
 
 Battery looked at Legend, “Can I maybe get a raise, for putting up with this?”
 
-The leader of the Protectorate folded his arms. “Something can be arranged.”
+#before-break[The leader of the Protectorate folded his arms. “Something can be arranged.”]
 
 #scenebreak()
 
@@ -709,7 +709,7 @@ She smiled. If he only knew this was her shot at some clean, innocent payback. T
 
 And he’d have to put up with it.
 
-She would relish this.
+#before-break[She would relish this.]
 
 #scenebreak()
 
@@ -743,7 +743,7 @@ Assault caught her eye and a slow smile spread across his face, as the little gi
 
 “Jackass,” she muttered.
 
-But she couldn’t stop a smile of her own from spreading across her face.
+#before-break[But she couldn’t stop a smile of her own from spreading across her face.]
 
 #scenebreak()
 

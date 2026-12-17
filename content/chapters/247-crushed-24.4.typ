@@ -715,7 +715,7 @@ I glanced to my right. “Foil. Can you use your power on just the #emph[tip] of
 
 “Explain,” Dispatch said.
 
-“Each of us has a role to play,” I said. “Timing’s essential. So’s luck…”
+#before-break[“Each of us has a role to play,” I said. “Timing’s essential. So’s luck…”]
 
 #scenebreak()
 

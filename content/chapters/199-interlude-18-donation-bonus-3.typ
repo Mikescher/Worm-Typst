@@ -270,7 +270,7 @@ Jessica closed the book. None of this was so unusual, capable of explaining the 
 
 “Because I have no reason to be,” Jessica lied, meeting the girl’s eyes.
 
-#emph[The truth is that it’s because I’ve spent more time in the company of monsters than Legend], she thought. #emph[Trust me, honey, you aren’t the scariest I’ve run into, not by half]\.
+#before-break[#emph[The truth is that it’s because I’ve spent more time in the company of monsters than Legend], she thought. #emph[Trust me, honey, you aren’t the scariest I’ve run into, not by half]\.]
 
 #scenebreak()
 
@@ -409,7 +409,7 @@ There was a long pause.
 
 “Psychobabble,” he said, smiling a little.
 
-“Sorry,” she said, returning the smile with one of her own.
+#before-break[“Sorry,” she said, returning the smile with one of her own.]
 
 #scenebreak()
 
@@ -475,17 +475,17 @@ She thought of Sveta. “It sounds like you’re being unfairly harsh on yoursel
 
 “Water off my back. Honest. It doesn’t bother me.”
 
-“Is there anything-“
+“Is there anything-”
 
 She stopped as his phone rang.
 
-“Sorry,” he looked genuinely guilty as he reached for the phone, “Way things are-“
+“Sorry,” he looked genuinely guilty as he reached for the phone, “Way things are-”
 
 “I totally understand. Please, go ahead.”
 
 He answered. “Weld here… yes. Skitter? With Parian. I understand. No, I get it. We’ll see if we can track her.”
 
-He was already out of her seat. “If it’s okay-“
+He was already out of her seat. “If it’s okay-”
 
 “Go. You have a team to lead.”
 
@@ -493,7 +493,7 @@ He was already out of her seat. “If it’s okay-“
 
 “That could be arranged. Go,” she said.
 
-He was at the door when she called after him, “and Weld, I want you to pick a #emph[proper] name!”
+#before-break[He was at the door when she called after him, “and Weld, I want you to pick a #emph[proper] name!”]
 
 #scenebreak()
 
@@ -501,7 +501,7 @@ He was at the door when she called after him, “and Weld, I want you to pick a 
 
 “Fuck them! Fuck her!”
 
-“Lily-“
+“Lily-”
 
 “Fuck! Fuck!” Lily paced.
 
@@ -517,7 +517,7 @@ Jessica felt her heart sink. “Who?”
 
 “Parian. Skitter got to her.”
 
-“The Rogue your teammate mentioned. Was she hurt, or killed, or-“
+“The Rogue your teammate mentioned. Was she hurt, or killed, or-”
 
 “Turned.”
 
@@ -607,7 +607,7 @@ Lily’s cell phone rang. She pulled away, breaking the hug, but she didn’t an
 
 “Can’t. Not like this.”
 
-“May I? I’m not sure if it’s against the rules, but-“
+“May I? I’m not sure if it’s against the rules, but-”
 
 “Yes. Please. But-” Lily paused, and the cell phone rang again before she spoke, “Don’t mention I was there? With Parian? I wasn’t supposed to be.”
 
@@ -619,11 +619,11 @@ Jessica nodded and answered. “Mrs. Yamada answering for Flechette.”
 
 “Oh god,” Lily said, eyes going wide.
 
-“#emph[The one attached to the PRT headquarters. Flechette knows where.]“
+“#emph[The one attached to the PRT headquarters. Flechette knows where.]”
 
 “We’re in the building,” Jessica said. “I understand if you’re busy, but could you contact me in my office, when you have a free moment?”
 
-“#emph[I will.]“
+“#emph[I will.]”
 
 Jessica hung up and returned the cell phone. “The hospital in this building. It’s Triumph.”
 
@@ -653,7 +653,7 @@ The phone rang five minutes later.
 
 “They’re losing faith.”
 
-“I know.”
+#before-break[“I know.”]
 
 #scenebreak()
 
@@ -727,7 +727,7 @@ Kid Win shook his head.
 
 “It’s not that. I… I guess I’m saying I’m done here.” He reached into his pocket and withdrew a pair of headphones. “No offense. But I feel like having thirty minutes to kick back and take some notes on stuff is going to be a hell of a lot better for my mental health than talking. No offense.”
 
-She #emph[was] offended, but she didn’t say so.
+#before-break[She #emph[was] offended, but she didn’t say so.]
 
 #scenebreak()
 
@@ -848,7 +848,7 @@ Was she serious, or was it a challenge?
 
 “Just like that. Believe it or not, I’ve handled worse things than a young woman torn between fatalism and wanting to help her friends stick together. I can’t tell you anything about your teammates, but I #emph[can] arm you with some tools, so your field-therapy is more effective. If that part of you is better equipped, maybe it’ll get a bit of an edge in that tug of war that’s going on inside your head. Sound good?”
 
-Vista nodded.
+#before-break[Vista nodded.]
 
 #scenebreak()
 
@@ -856,7 +856,7 @@ Vista nodded.
 
 Jessica fumbled to find the ringing phone. She had to move the pizza box and the bag of chips to reach it, reclined back on her bed the second she hit the call button, muting the television. The pants she’d put on only for long enough to answer the door and pay the delivery guy slipped to the floor.
 
-“Yeah,” she said, suppressing a sigh. “No, I’m not busy. Isn’t he Richmond’s patient, though? He’s away? Fuck me. Okay. I’ll be there in an hour.”
+#before-break[“Yeah,” she said, suppressing a sigh. “No, I’m not busy. Isn’t he Richmond’s patient, though? He’s away? Fuck me. Okay. I’ll be there in an hour.”]
 
 #scenebreak()
 
@@ -876,7 +876,7 @@ The Wards were okay, at least. #emph[Physically]\.
 
 Nobody came to her office all day. Too much to be done.
 
-Waiting nervously, restless in her inability to offer any assistance at all in a crisis like this, she headed up to the roof and bummed a cigarette from one of the interns, smoking for the first time since grad school.
+#before-break[Waiting nervously, restless in her inability to offer any assistance at all in a crisis like this, she headed up to the roof and bummed a cigarette from one of the interns, smoking for the first time since grad school.]
 
 #scenebreak()
 

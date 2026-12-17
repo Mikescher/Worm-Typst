@@ -335,7 +335,7 @@ He shook his head. “More specific. If they don’t act now, what happens in th
 
 “Yeah.”
 
-“Keep the ramifications and the scale of your actions in mind at all times. Use that strategic brain of yours. Above all, be patient.”
+#before-break[“Keep the ramifications and the scale of your actions in mind at all times. Use that strategic brain of yours. Above all, be patient.”]
 
 #scenebreak()
 
@@ -437,7 +437,7 @@ I frowned.
 
 “I’ve kind of come to hate that word. ‘Fix’,” I said.
 
-“You don’t think-“
+“You don’t think-”
 
 “I don’t,” I interrupted him. “We can’t fix ‘us’, society can’t be fixed. It’s impossible.”
 
@@ -471,7 +471,7 @@ I nodded. “Talk to you in a bit?”
 
 When I approached Revel and Tecton and the others, I cast a glance back. My dad was still sitting on the bench.
 
-It wasn’t perfect, but it was a step forward. It had to count for something.
+#before-break[It wasn’t perfect, but it was a step forward. It had to count for something.]
 
 #scenebreak()
 

@@ -229,7 +229,7 @@ Coil looked at Brian.
 
 Coil nodded. “I’ll see what we can prepare.”
 
-Lisa smiled a little, using only the one side of her mouth.
+#before-break[Lisa smiled a little, using only the one side of her mouth.]
 
 #scenebreak()
 

@@ -392,7 +392,7 @@ I didn’t respond, taking off. Rude, maybe, but taking the time to respond was 
 
 I waited until the phone reached Tattletale’s hands, then drew closer to the fighting, and the capes who were closer to the battlefront. When Rime was in my power’s reach, I contacted her.
 
-“#emph[Tattletale thinks she has a lead on Behemoth’s objective. Mobilizing thinkers to find it.]“
+“#emph[Tattletale thinks she has a lead on Behemoth’s objective. Mobilizing thinkers to find it.]”
 
 I was nearly drowned out by the chaos of the fighting. Behemoth was standing partially inside a building, and it was blazing, pieces of it falling down with every heavy impact the heroes delivered.
 

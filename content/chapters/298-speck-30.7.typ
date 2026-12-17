@@ -427,7 +427,7 @@ I let the clairvoyant step through the portal, onto the shard I’d just abandon
 
 I broke contact.
 
-The last thing I saw before I passed out was the door closing.
+#before-break[The last thing I saw before I passed out was the door closing.]
 
 #scenebreak()
 
@@ -451,7 +451,7 @@ The woman spoke. The words didn’t make sense, but I #emph[understood] them#emp
 
 Where the words themselves were nonsensical, my brain tried to parse them anyways, and they found a degree of sense in my head.
 
-“#emph[You knew it would come to this.]“
+“#emph[You knew it would come to this.]”
 
 I didn’t move, staring.
 
@@ -465,7 +465,7 @@ If we fought here, I’d lose again. Especially like this. I’d try something, 
 
 A feeling of #emph[defeat] settled on my shoulders.
 
-“#emph[Water?] #emph[If you speak, I’ll understand.]“
+“#emph[Water?] #emph[If you speak, I’ll understand.]”
 
 “Yes,” I said.
 
@@ -477,7 +477,7 @@ I drank greedily.
 
 “Hearing the two… first two names makes me feel… shadows of feelings.” Talking was hard.
 
-“#emph[I imagine so,]” she said. “#emph[We walked very similar roads. We’ve done ugly things for a greater good.]“
+“#emph[I imagine so,]” she said. “#emph[We walked very similar roads. We’ve done ugly things for a greater good.]”
 
 “You still-” I started. Then I shut my mouth. Why had I talked? I hadn’t meant to.
 
@@ -491,7 +491,7 @@ Not me. The passenger. I had to relax. Allow myself to speak.
 
 “You still do ug-ly things. I saw you with T-teacher. You work with him now. As before, still do now.”
 
-“#emph[I’m not so sure,]” she said. “#emph[There’s less of a mission, now. I have no cause anymore, and I hope that means I don’t lose sight of the little things.]“
+“#emph[I’m not so sure,]” she said. “#emph[There’s less of a mission, now. I have no cause anymore, and I hope that means I don’t lose sight of the little things.]”
 
 I didn’t have a response to that.
 
@@ -499,11 +499,11 @@ Instead, she volunteered a little more. “#emph[I’m thinking I’ll try to do
 
 I stared down at my knees. I was still sore from my unconscious posture on the hard ground. She was talking about the future, and I didn’t have one.
 
-“#emph[I keep on asking myself the same questions over and over again],” she said. “#emph[Maybe you can answer. Was it worth it?]“
+“#emph[I keep on asking myself the same questions over and over again],” she said. “#emph[Maybe you can answer. Was it worth it?]”
 
 I stared down at my hand. It was shaking, but it wasn’t from fear.
 
-“#emph[Would you do it all over again? Knowing what you know now? Knowing that you end up here, at gunpoint?]“
+“#emph[Would you do it all over again? Knowing what you know now? Knowing that you end up here, at gunpoint?]”
 
 “I… know I’m supposed to say yes,” the words made their way past my lips. “But no. Some-somewhere along way, it became no.”
 

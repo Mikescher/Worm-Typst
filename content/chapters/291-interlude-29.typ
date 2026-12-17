@@ -74,7 +74,7 @@ It can use its strengths, the Warrior’s strengths, and the host’s natures to
 
 Already, this entity is forming a model, a simulacrum of the host species, mapping out how things might unfold. While the Warrior is preparing to shed its shards and litter the world, this entity is plotting a strategic approach.
 
-It cannot make out what form it or the other entity will take, but it can still view the situation in part. It sets the criteria for an optimal future, for optimal study, and then it looks to a future that matches this criteria.
+#before-break[It cannot make out what form it or the other entity will take, but it can still view the situation in part. It sets the criteria for an optimal future, for optimal study, and then it looks to a future that matches this criteria.]
 
 #scenebreak()
 
@@ -138,7 +138,7 @@ The expressions of the three men are grim. The other heroes, at the edges of the
 
 “We’ll need your help,” Partisan said.
 
-“You’ll have it,” the entity said. “But there are other places needing our help, too. Against #emph[these], and against other things. Some are in the middle of full-scale wars as I speak. We’ll assist you, we’ll stop these superweapons-“
+“You’ll have it,” the entity said. “But there are other places needing our help, too. Against #emph[these], and against other things. Some are in the middle of full-scale wars as I speak. We’ll assist you, we’ll stop these superweapons-”
 
 “If these ones can be stopped,” Partisan said.
 
@@ -198,7 +198,7 @@ The entity glanced his way, acknowledging him. Its focus, however, was on Arsena
 
 That is, he would, if the entity didn’t intervene. The entity passed by him, and it leveraged a power. Wiping a memory, setting a block in place. The same blocks that prevented accord between the Wardens and the Shepherds. The same blocks that prevented Partisan’s special sight from seeing the entity’s power at work.
 
-With that, the task was done. The entity stepped out onto the balcony, then took flight, the Warrior flying behind it.
+#before-break[With that, the task was done. The entity stepped out onto the balcony, then took flight, the Warrior flying behind it.]
 
 #scenebreak()
 
@@ -240,7 +240,7 @@ In the doing, it alters one of the third entity’s powers, replacing its own ab
 
 In that very instant, it recognizes that it has made a grave error. The simulated world and the glimpse of the optimal future are already gone from its grasp. Too late.
 
-The perspective changes, breaking away, distant, confused, detached. The impact was too hard.
+#before-break[The perspective changes, breaking away, distant, confused, detached. The impact was too hard.]
 
 #scenebreak()
 
@@ -248,7 +248,7 @@ A girl woke from a dream.
 
 She started to scream, but a man, her uncle, placed a hand over her mouth. It was the hand, as much as the full-body ache she experienced that silenced her.
 
-“#emph[Hush],” he said, in their language. “#emph[The monstrous ones are out there.]“
+“#emph[Hush],” he said, in their language. “#emph[The monstrous ones are out there.]”
 
 She nodded, still delirious, lost in the magnitude of what she had seen.
 
@@ -268,7 +268,7 @@ Except she couldn’t allow herself to start remembering.
 
 “#emph[She hasn’t changed,” ]her uncle said.
 
-“#emph[We both saw the phantom, the night-thing, leap out at her.]“
+“#emph[We both saw the phantom, the night-thing, leap out at her.]”
 
 She needed to dream. The next steps would achieve that.
 
@@ -286,7 +286,7 @@ Her uncle was only getting to his feet now. Every action was mechanical, spelled
 
 Seven involved uncorking the right bottles. Eight involved obtaining a specific amount of powder, moving her hand in a careful, precise way, so the exact right amount piled up in her cupped palm. She dashed it into a half-full mug and drank, just as her uncle reached her, putting his hands on her shoulders, shaking her.
 
-Step nine was to wait for sleep to reach her. She only needed to dream, and she would be able to escape the forgetting.
+#before-break[Step nine was to wait for sleep to reach her. She only needed to dream, and she would be able to escape the forgetting.]
 
 #scenebreak()
 
@@ -324,11 +324,11 @@ She could see each individual step, looking forward to see what it entailed. She
 
 Five hundred and thirty-three steps.
 
-“#emph[Forta],” her uncle spoke. “#emph[You’re awake.]“
+“#emph[Forta],” her uncle spoke. “#emph[You’re awake.]”
 
 She spun around.
 
-He kept his distance. “#emph[A madness possessed you. Has it passed?]“
+He kept his distance. “#emph[A madness possessed you. Has it passed?]”
 
 Had it passed?
 
@@ -336,7 +336,7 @@ Five hundred and fifty-four steps. Why more than before?
 
 She couldn’t bring herself to respond.
 
-“#emph[You moved like someone else was inside you. Escaped Ruggero and me like we weren’t even there.]“
+“#emph[You moved like someone else was inside you. Escaped Ruggero and me like we weren’t even there.]”
 
 “I remember,” she said. She remembered so much. She understood it all, and she couldn’t explain it-
 
@@ -368,9 +368,9 @@ Her uncle stiffened as she approached, but she laid a hand on his arm. She tugge
 
 #emph[Saving him]?
 
-The answer appeared in her mind. “#emph[Go, uncle. Run as far away as you can. Don’t eat or drink anything for three days. It’s all tainted. Poisoned with the same thing that is making people into monsters.]“
+The answer appeared in her mind. “#emph[Go, uncle. Run as far away as you can. Don’t eat or drink anything for three days. It’s all tainted. Poisoned with the same thing that is making people into monsters.]”
 
-His eyes widened. “#emph[You will come with me.]“
+His eyes widened. “#emph[You will come with me.]”
 
 She shook her head.
 
@@ -564,7 +564,7 @@ Home was gone. Tainted. She could find her uncle, but…
 
 “I need food,” Fortuna said. “I have no home to go to, so I need shelter.”
 
-“I-“
+“I-”
 
 “I will take you back to your home.”
 
@@ -576,7 +576,7 @@ The woman nodded. “Yes, of course. And you’ll explain?”
 
 “There is one more of these things somewhere out there.”
 
-Yet she could reach out with her power to try to look for it, and all she could see was the fog.
+#before-break[Yet she could reach out with her power to try to look for it, and all she could see was the fog.]
 
 #scenebreak()
 
@@ -626,7 +626,7 @@ It was doable.
 
 Then she turned her attention to the next step, and it dawned on her just how they would be amassing this army. She thought of the monsters that had torn her parents apart, the infection that had ravaged her community and home. Stray bits of the godling had done that to them. It had killed people, turned others into monsters, drove yet others mad.
 
-But it had given abilities to her. It would give abilities to others.
+#before-break[But it had given abilities to her. It would give abilities to others.]
 
 #scenebreak()
 
@@ -682,11 +682,11 @@ She still couldn’t bring herself to answer.
 
 The Doctor took a moment to reply. “Another name?”
 
-Contessa nodded.
+#before-break[Contessa nodded.]
 
 #scenebreak()
 
-“#emph[It’s a sight unlike any we’ve ever seen. A man made of gold, floating above the ocean. Sightings continue to be reported around the world as he travels. Who is he, and why is he here? Some speculate he is Jes-]“
+“#emph[It’s a sight unlike any we’ve ever seen. A man made of gold, floating above the ocean. Sightings continue to be reported around the world as he travels. Who is he, and why is he here? Some speculate he is Jes-]”
 
 Contessa muted the television.
 
@@ -706,7 +706,7 @@ Contessa nodded.
 
 “You’re the one with the ability to see the future,” the Doctor said, her voice gentle. “What do we do?”
 
-“I don’t #emph[know]!” Contessa said. “I- when it comes to him, I’m just a child. I’m useless, blind. I’ve only got some glimpses of him to work with. I know how important it is, but, I feel paralyzed, I feel, feel-“
+“I don’t #emph[know]!” Contessa said. “I- when it comes to him, I’m just a child. I’m useless, blind. I’ve only got some glimpses of him to work with. I know how important it is, but, I feel paralyzed, I feel, feel-”
 
 “Okay,” the Doctor said. “Okay. What if I made the decisions from here on out? You tell me if I’m going down the wrong path, give me direction where it’s needed.
 
@@ -742,7 +742,7 @@ Contessa nodded.
 
 “I’m actually not that much of a scientist,” the Doctor said. “But I do know that if we want to get a sample size worth talking about, we need to test a lot.”
 
-“Which means we start by preparing more vials.”
+#before-break[“Which means we start by preparing more vials.”]
 
 #scenebreak()
 
@@ -822,7 +822,7 @@ The Doctor allowed herself a smile. Her eyes met Contessa’s.
 
 #emph[One step forward]\.
 
-“You’re heroes, as far as I’m concerned,” the blond man said.
+#before-break[“You’re heroes, as far as I’m concerned,” the blond man said.]
 
 #scenebreak()
 
@@ -1064,7 +1064,7 @@ Minutes passed before she found her feet. She made her way up the hill. Easily. 
 
 Until she reached the top, and found only the view in front of her. No doorway.
 
-#emph[Not so lucky]\.
+#before-break[#emph[Not so lucky]\.]
 
 #scenebreak()
 

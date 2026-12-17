@@ -29,7 +29,7 @@ I shook my head. “My bugs #emph[would] get tired. That leaves Shatterbird.”
 
 “I can only fly with one person, #emph[maybe] two,” Regent and Shatterbird spoke in unison.
 
-“What if you aren’t flying?” I asked.
+#before-break[“What if you aren’t flying?” I asked.]
 
 #scenebreak()
 

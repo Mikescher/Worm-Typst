@@ -79,7 +79,7 @@ They didn’t make a move. The floor of the panic room was being finely etched w
 
 All together, the bulges on the tendrils unfurled into tiny, metallic flowers, framing the doorway.
 
-“She’s having one of her bad days, doctor,” the woman who had been on the other side of the radio called back. “She’s not feeling very talkative as a result. If you have something to say, say it to me. I go by Faultline.”
+#before-break[“She’s having one of her bad days, doctor,” the woman who had been on the other side of the radio called back. “She’s not feeling very talkative as a result. If you have something to say, say it to me. I go by Faultline.”]
 
 #scenebreak()
 
@@ -203,7 +203,7 @@ If they’d let him go so easily, there might have been others. But it suggested
 
 Which meant her crew had reason to be interested.
 
-“Keep talking,” she said. “Let’s talk about some of the other jobs.”
+#before-break[“Keep talking,” she said. “Let’s talk about some of the other jobs.”]
 
 #scenebreak()
 
@@ -517,7 +517,7 @@ Maddie glanced around, then nodded. “When… when they tested you, did they gi
 
 “Layered doll,” Faultline said. Matryoshka nodded. “Let’s go. We’ll leave the quarantine area, get you some proper food while we talk. If need be, we’ll come back and see if we can find more people. If you wanted to guide us for a return trip, maybe direct us to others, I could pay you. Get you on your feet in the outside world.”
 
-Matroyshka smiled a little at that.
+#before-break[Matroyshka smiled a little at that.]
 
 #scenebreak()
 

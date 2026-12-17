@@ -340,7 +340,7 @@ I set bugs on the minute and hour hands of a clock. It was both a curse and a bl
 
 “This is big,” Clockblocker said.
 
-“I’m just saying, you’d think things get #emph[calmer ]when the kingpin- #emph[queenpin]-“#emph[ \
+“I’m just saying, you’d think things get #emph[calmer ]when the kingpin- #emph[queenpin]-”#emph[ \
 ]
 
 “Crime lord,” Clockblocker said, “It’s easier.”

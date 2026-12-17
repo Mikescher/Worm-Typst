@@ -69,7 +69,7 @@ Group one down.
 
 I finished my tea, then made a face. The teabag had leaked grit, and some had settled into the bottom of my cup. Bitter.
 
-I put the empty cup down at the base of my chair, and then I turned my attention to the second group.
+#before-break[I put the empty cup down at the base of my chair, and then I turned my attention to the second group.]
 
 #scenebreak()
 
@@ -241,7 +241,7 @@ I put everything onto a tray and went to find the room where Sierra would be sea
 
 She was lying on the bunk bed, already fast asleep.
 
-Quietly, I set the serving tray down on one of the luggage trunks at one corner of the room, collected my own tea and went upstairs to the second floor.
+#before-break[Quietly, I set the serving tray down on one of the luggage trunks at one corner of the room, collected my own tea and went upstairs to the second floor.]
 
 #scenebreak()
 

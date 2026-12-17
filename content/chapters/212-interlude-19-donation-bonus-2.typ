@@ -432,9 +432,9 @@ Easy to be one of the scariest people around if you’re one of the only people 
 Replied on July 7th, 2011: \
 Makes you wonder what she’s like in real life. Who’s the woman behind the mask (assuming woman from height)? What’s her day job?]
 
-#indented(1)[► #strong[Antigone \
+#before-break[#indented(1)[► #strong[Antigone \
 ]Replied on July 7th, 2011: \
-She lives in the North end (apparently, first sighting, current location), slightly-above average height woman. Slender. Personality? No idea. What do we even know of her personality?]
+She lives in the North end (apparently, first sighting, current location), slightly-above average height woman. Slender. Personality? No idea. What do we even know of her personality?]]
 
 #scenebreak()
 

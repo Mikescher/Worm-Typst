@@ -175,7 +175,7 @@ Shadow Stalker turned and walked through the door.
 
 Regent looked at us, shrugged. “Good enough?”
 
-“She might be mad enough to come after someone else in our group, but yeah. Good,” Grue said. “Let’s go deliver the stuff.”
+#before-break[“She might be mad enough to come after someone else in our group, but yeah. Good,” Grue said. “Let’s go deliver the stuff.”]
 
 #scenebreak()
 
@@ -267,7 +267,7 @@ Dinah shook her head, her hair flying out to either side. “#emph[Everyone]\. I
 
 “Try,” he urged her.
 
-“Sometimes it’s in two years. Sometimes it’s in eight. Sometimes in between. But if he’s alive, something happens, and everyone on Earth starts to die. Not that everyone doesn’t die anyways but they die really fast when that something happens, all one after another, and in a year almost everyone is dead. So I said everyone, if that makes sense and a few live but they die pretty soon after anyways and-“
+“Sometimes it’s in two years. Sometimes it’s in eight. Sometimes in between. But if he’s alive, something happens, and everyone on Earth starts to die. Not that everyone doesn’t die anyways but they die really fast when that something happens, all one after another, and in a year almost everyone is dead. So I said everyone, if that makes sense and a few live but they die pretty soon after anyways and-”
 
 “Shh, pet. I think we understand what you’re saying. Quiet now, unless you think of something important. We need to consider this.”
 
@@ -317,7 +317,7 @@ The man took the laptop, swallowed, and then offered a quick bob of his head. Th
 
 “We should contact the local heroes,” Grue spoke. “Let them know what’s up.”
 
-Coil nodded, slowly, “I’ll look into it. That said, I think the numbers illustrate one thing. You are not equipped to fight that group. If you encounter them, you-“
+Coil nodded, slowly, “I’ll look into it. That said, I think the numbers illustrate one thing. You are not equipped to fight that group. If you encounter them, you-”
 
 “Sixty percent,” Dinah muttered.
 
@@ -415,7 +415,7 @@ I shook my head. She’d told me about his power in confidence.
 
 “Yeah,” I took a deep breath. “Dinah. Your… #emph[pet]\.”
 
-“You want me to release her. I’m afraid-“
+“You want me to release her. I’m afraid-”
 
 I hurried to cut him off, “No.”
 

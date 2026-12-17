@@ -133,7 +133,7 @@ Tecton nodded. He drew in a deep breath, then exhaled. The adrenaline was burnin
 
 He looked at Weaver, where she sat at the far end of the bench. Her old teammate had insisted on coming with her, along with a small cluster of dogs. They’d fallen asleep within two minutes of takeoff. Weaver had been first, her head leaning against her friend’s shoulder. Her friend had been next to drift off, a dog in her lap, others lying underneath the bench.
 
-“We’ll talk to the bosses,” Tecton said. “See about taking Weaver onto the team.”
+#before-break[“We’ll talk to the bosses,” Tecton said. “See about taking Weaver onto the team.”]
 
 #scenebreak()
 
@@ -217,11 +217,11 @@ Pretender chuckled. “I’ve missed you, buddy.”
 
 “And good luck with saving civilization from itself,” Pretender answered. He looked skyward for a moment. “Close the door.”
 
-The portal closed.
+#before-break[The portal closed.]
 
 #scenebreak()
 
-#strong[Connecting to “agChat.ParahumansOnline016.par:6667” (Attempt 1 of 55)] \
+#before-break[#strong[Connecting to “agChat.ParahumansOnline016.par:6667” (Attempt 1 of 55)] \
 #strong[Resolving Host Name] \
 #strong[Connecting…] \
 #strong[Connected.] \
@@ -255,7 +255,7 @@ Aloha: O\_o \
 \@Deadman\@: Verify now or ban. \
 Absolute Annihilation: fuck yea Scion! \
 Arcee: Omg wat? \
-#strong[Iblis]: sending PM with texts.
+#strong[Iblis]: sending PM with texts.]
 
 #scenebreak()
 
@@ -339,7 +339,7 @@ For long minutes, he stared out over the city, watching the sun dip beneath the 
 
 Uncomfortably similar to Dragon’s voice. He felt an ache in his chest.
 
-He hopped down from the nose of the craft, then used his spear to help himself down from the craggy edge of terrain that had been raised up from the earth in the chaos. He strode forward, towards the city proper, calibrating his helmet to help identify any warm bodies.
+#before-break[He hopped down from the nose of the craft, then used his spear to help himself down from the craggy edge of terrain that had been raised up from the earth in the chaos. He strode forward, towards the city proper, calibrating his helmet to help identify any warm bodies.]
 
 #scenebreak()
 
@@ -391,7 +391,7 @@ Kirk blinked.
 
 “I should be the one saying that to you,” the doctor said. “Just… don’t be too disappointed if the answer isn’t what you wanted, okay?”
 
-“Deal,” Kirk answered.
+#before-break[“Deal,” Kirk answered.]
 
 #scenebreak()
 
@@ -407,7 +407,7 @@ Kirk blinked.
 
 “No, Lizbeth. In the comments thread of the poll, a common trend seems to be the feeling that he isn’t or can’t be dead, that the heroes were mistaken, or that this might even provoke a response from the remaining Endbringers.”
 
-“Amazing. We’re just now getting more information…”
+#before-break[“Amazing. We’re just now getting more information…”]
 
 #scenebreak()
 
@@ -477,7 +477,7 @@ There was a pause.
 
 “I’m not afraid, Taylor. If there’s any fear, my love for you outweighs it by far, understand?”
 
-But the phone was already steadily buzzing with a dial tone. The pause was enough.
+#before-break[But the phone was already steadily buzzing with a dial tone. The pause was enough.]
 
 #scenebreak()
 
@@ -554,7 +554,7 @@ edit: \@Logs: don’t get too attached to anyone.]
 Replied on July 26th, 2011: \
 This cuts out at the #underline[most] frustrating times.]
 
-#strong[End of Page. #underline[1], #underline[2], #underline[3], #underline[4], #underline[5] … #underline[38], 39]
+#before-break[#strong[End of Page. #underline[1], #underline[2], #underline[3], #underline[4], #underline[5] … #underline[38], 39]]
 
 #scenebreak()
 
@@ -720,7 +720,7 @@ Weaver glanced at him.
 
 “Make friends with whoever they hire to replace me. Listen to them. You’re allowed to hate them too, but hear them out. Can’t hurt.”
 
-She nodded. She looked down at the card again, then looked up at him. “Can I call this in now? It’s about my dad.”
+#before-break[She nodded. She looked down at the card again, then looked up at him. “Can I call this in now? It’s about my dad.”]
 
 #scenebreak()
 

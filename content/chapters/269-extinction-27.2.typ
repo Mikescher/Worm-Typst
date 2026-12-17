@@ -579,7 +579,7 @@ But not quite enough to act on it.
 
 Not enough to forgive her, not this easily.
 
-Not #emph[her]\.
+#before-break[Not #emph[her]\.]
 
 #scenebreak()
 

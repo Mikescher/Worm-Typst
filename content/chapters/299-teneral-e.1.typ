@@ -328,7 +328,7 @@ Ciara didn’t move, and her shadows remained in place, poised like animals read
 
 While the girl remained still, the three shadows resumed their ordinary business.
 
-“Let’s begin, then,” Ms. Yamada said.
+#before-break[“Let’s begin, then,” Ms. Yamada said.]
 
 #scenebreak()
 

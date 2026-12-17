@@ -99,7 +99,7 @@ The #emph[Thanda] member who was rotating around the Endbringer reached out, and
 
 The Endbringer teleported, and thanks to the Thanda, we were collectively teleported with it. My bugs, #emph[Moord Nag’s ]shadow, and several tinker-made mechanical soldiers were left behind, as we found ourselves on a beach riddled with stones the size of my fist. Silos bigger than most apartment buildings loomed just over the hill.
 
-The fight resumed in heartbeats, capes closing the distance to fight the instant the Thanda deposited them on the ground.
+#before-break[The fight resumed in heartbeats, capes closing the distance to fight the instant the Thanda deposited them on the ground.]
 
 #scenebreak()
 
@@ -111,7 +111,7 @@ I let the phone ring twice more before I made myself check the screen. Tecton.
 
 #emph[I wouldn’t pick up for most others, ]I thought. Hell, I’d have left the phone off if I didn’t fear that there’d be a critical call. I’d seen most of it anyways. I answered the phone.
 
-“#emph[Weaver], #emph[where the fuck] did you go?#emph[“]
+“#emph[Weaver], #emph[where the fuck] did you go?#emph[”]
 
 I smiled a little to myself. It was an eerie, amusing parallel to what he had said in the video, except he was a little more frayed, a little more weary with me.
 
@@ -141,7 +141,8 @@ Target\/Consequence: Noelle? See file #underline[#strong[Echidna]]\. No contact 
 Notes: Scion Victory, ENDBRINGER KILL. \
 Target\/consequence: See file #underline[#strong[Phir]#strong[ Sē]]\.]
 
-#indented(1)[#strong[Flight BA178], November 25th, 2011 \/\/ SimurghNotes: Loss? Plane destroyed, Eidolon\/Pretender drive off Endbringer. Marks start of guerilla tactics from Simurgh and Leviathan. \
+#indented(1)[#strong[Flight BA178], November 25th, 2011 \/\/ Simurgh \
+Notes: Loss? Plane destroyed, Eidolon\/Pretender drive off Endbringer. Marks start of guerilla tactics from Simurgh and Leviathan. \
 Target\/Consequence: Incognito Chinese Union-Imperial heir. See files: \
 #underline[#strong[America\/CUI conflict 2012 A]] \
 #underline[#strong[UK\/CUI Conflict 2012 A]] \

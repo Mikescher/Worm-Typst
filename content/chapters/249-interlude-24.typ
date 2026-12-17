@@ -179,7 +179,7 @@ Wordless, Chevalier managed the drinks and two plates as he carried them over to
 
 “Memories,” Hannah said, under her breath, nearly inaudible as the room clapped and cheered. She was looking down at the machete that she’d placed across her lap, the paper plate with the cake balanced on the flat of the blade.
 
-Chevalier didn’t respond. His eyes were on the phantom images, barely visible.
+#before-break[Chevalier didn’t respond. His eyes were on the phantom images, barely visible.]
 
 #scenebreak()
 
@@ -322,7 +322,7 @@ And he couldn’t help but notice the gaps. San Diego, Vegas, Brockton Bay. Thre
 
 Defiant, Dragon and Weaver were among the last to arrive. They joined the unofficial capes who’d filled the void that should have been occupied by the San Diego capes.
 
-“The ships have all arrived,” Chevalier said, breaking the silence, starting his speech.
+#before-break[“The ships have all arrived,” Chevalier said, breaking the silence, starting his speech.]
 
 #scenebreak()
 
@@ -420,7 +420,7 @@ Her finger tapped hard on the map she’d printed out. “Location, pacing. They
 
 “You’re crediting them with more intelligence than they have.”
 
-“Are you telling me that because you #emph[really] think they’re dumb, or because you don’t want to-“
+“Are you telling me that because you #emph[really] think they’re dumb, or because you don’t want to-”
 
 Chevalier could sense the attacker by the movement of the shadows. He whirled around, only to find himself face to face with a cloud of the ‘shadows’.
 
@@ -468,7 +468,7 @@ He didn’t get a chance to see anything further. He felt the strength go out of
 
 The laser. How?
 
-He had only a moment to adjust the balances in his power, so the blade and armor wouldn’t crash through the floor and tear down half of the building.
+#before-break[He had only a moment to adjust the balances in his power, so the blade and armor wouldn’t crash through the floor and tear down half of the building.]
 
 #scenebreak()
 

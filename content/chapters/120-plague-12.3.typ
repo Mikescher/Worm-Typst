@@ -21,7 +21,7 @@ I tried to help her out. “Look, we #emph[do] know that Coil is smart, he’s p
 
 “That doesn’t excuse how thoroughly he just screwed us, without even #emph[trying] to help us out.”
 
-I shook my head. “I don’t think he’s #emph[completely ]screwed us over. We know Coil’s got at least one undercover agent, Trainwreck-“
+I shook my head. “I don’t think he’s #emph[completely ]screwed us over. We know Coil’s got at least one undercover agent, Trainwreck-”
 
 Tattletale interrupted to say, “He’s got a whole lot more than one.”
 
@@ -111,7 +111,7 @@ Grue started us off. “Number one, we know that they were here to recruit. Who 
 
 “The, uh, sixth member of the Travelers is the next recruit, I guess,” Trickster admitted. “Crawler hit Coil’s place.”
 
-“Sixth?” I asked. “If there’s four of you, then-“
+“Sixth?” I asked. “If there’s four of you, then-”
 
 “We have two group members who don’t see any combat. They spend most or all of their time at Coil’s headquarters. I understand if that raises a lot of questions, but I –#emph[we]– would really appreciate it if you guys could leave it at that for now. I’m thinking we’ll introduce you to the others soon.”
 
@@ -185,7 +185,7 @@ Trickster nodded once.
 
 Noelle had long brown hair and she wore a red sweatshirt. She looked like someone who was ill. She was horribly pale, she had dark circles under her sunken eyes, and her lips were chapped. I was reminded of drug addicts in an early stage of addiction, where they were deteriorating because the drugs took a higher priority than taking care of themselves. Was Coil drugging her too?
 
-”Noelle, “ Trickster said, “You’ve asked to be included more. I thought you’d be okay with this?”
+“Noelle,” Trickster said, “You’ve asked to be included more. I thought you’d be okay with this?”
 
 She nodded.
 
@@ -275,7 +275,7 @@ Sundancer muttered something to Ballistic, but I couldn’t make it out.
 
 “Go on,” Trickster encouraged her.
 
-“The rules are unfair. Half of our opponents are pretty blatantly cheating. But we have to deal with them anyways. So either we cheat back-“
+“The rules are unfair. Half of our opponents are pretty blatantly cheating. But we have to deal with them anyways. So either we cheat back-”
 
 “Which we can’t.”
 
@@ -325,13 +325,13 @@ Regent, Bitch and Grue, for their parts, were left looking bewildered.
 
 “So the question becomes,” Grue thought aloud, “Who can we beat in an #emph[indirect] confrontation, capture and control?”
 
-“Jack, Bonesaw-“ I said.
+“Jack, Bonesaw-” I said.
 
 Grue shook his head. “They know they’re vulnerable. Either they’ll be watching their backs or the others will watch their backs for them.”
 
 Regent said, “Siberian is out, and while we might #emph[theoretically] be able to catch and contain Crawler or Mannequin, I dunno if we could keep them still long enough for me to use my power on them. #emph[If] I can. Their bodies are different.”
 
-I counted the enemies off on one hand, “Leaving Cherish-“
+I counted the enemies off on one hand, “Leaving Cherish-”
 
 Regent shook his head, “She knows me, has measures in place.”
 

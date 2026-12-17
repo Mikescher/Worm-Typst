@@ -169,7 +169,7 @@ Chances were good that they were pissed. Jack excepted, maybe. He’d seemed to 
 
 “What are you thinking, then?” Sundancer asked.
 
-“Coil,” I said, “You got some surveillance gear for Tattletale, right? Can I see it?”
+#before-break[“Coil,” I said, “You got some surveillance gear for Tattletale, right? Can I see it?”]
 
 #scenebreak()
 
@@ -195,7 +195,7 @@ I shook my head. I was gathering my bugs, the stronger fliers, and drawing out l
 
 “Okay, let’s see,” I muttered.
 
-“#emph[Testing, testing, one, two, three…]“ My swarm managed some semblance of the words I wanted, a mix of buzzing, chirps and clicks to form the right pitch. Some sounds were hard or impossible to make. The ‘puh’, ‘buh’ and ‘muh’ sounds didn’t form, and I struggled to form something that sounded like a ‘t’ in the middle of a word. It was intelligible, but only barely.
+“#emph[Testing, testing, one, two, three…]” My swarm managed some semblance of the words I wanted, a mix of buzzing, chirps and clicks to form the right pitch. Some sounds were hard or impossible to make. The ‘puh’, ‘buh’ and ‘muh’ sounds didn’t form, and I struggled to form something that sounded like a ‘t’ in the middle of a word. It was intelligible, but only barely.
 
 It would have to do.
 
@@ -209,7 +209,7 @@ As Miss Militia stepped outside, I pulled on the headphones, and Trickster did t
 
 “Skitter?” Miss Militia asked.
 
-“#emph[Something like that],” I replied using my swarm. “#emph[I wanted to talk.]“
+“#emph[Something like that],” I replied using my swarm. “#emph[I wanted to talk.]”
 
 “Given what happened the last time you were here, I’m not sure we’re on speaking terms.”
 
@@ -227,15 +227,15 @@ I rephrased, “#emph[Shatterbird and Cherish have been captured. We will delive
 
 “Why?” Miss Militia asked. “Why the offer?”
 
-“#emph[You can put her in secure custody, and we need your help.]“
+“#emph[You can put her in secure custody, and we need your help.]”
 
 “For?”
 
-“#emph[The Nine have captured Grue. We mounted one successful attack this morning, we got two of theirs for one of ours. They will be ready for a rescue attempt. They know our powers. Help us attack. Help us catch them off guard a second time and stop them for good.]“
+“#emph[The Nine have captured Grue. We mounted one successful attack this morning, we got two of theirs for one of ours. They will be ready for a rescue attempt. They know our powers. Help us attack. Help us catch them off guard a second time and stop them for good.]”
 
 “You’re not only asking us to fight the Nine, but you want us to fight alongside notorious villains.”
 
-So I was notorious now? Huh. Couldn’t let that distract me. “#emph[I’m offering you Cherish.]“
+So I was notorious now? Huh. Couldn’t let that distract me. “#emph[I’m offering you Cherish.]”
 
 I could make out Miss Militia shaking her head. “I’ll be blunt, Skitter. I’m not Armsmaster. I don’t have a stake in personal glory or renown. I’m not going to pussyfoot around, either. Put a bullet in her skull and be done with it. There’s a kill order on them, nobody’s going to charge you for murder.”
 
@@ -247,7 +247,7 @@ I could make out Miss Militia shaking her head. “I’ll be blunt, Skitter. I�
 
 “We’ve tried the same strategies we use against Endbringers. Multiple teams, allying with locals. Sometimes we get one of them. Sometimes we get three or four. But we lose people, #emph[lots] of people, in the process. The remaining members of their group always find some way of escaping. The fact that we tried and failed in going all-out gives them #emph[notoriety]\. They bounce back after an attack like that, and they bounce back #emph[hard, ]with creeps, lunatics and killers flocking to them for the chance at that same sort of glory.”
 
-“#emph[The difference between us and Hookwolf is that we’ve succeeded. We have two of them in our custody. You can’t bide your time, organize, and wait for an opportune moment. They have years of experience fighting people who do that. Anything you try, they’ve probably dealt with. We win by catching them off guard with powers they don’t know about, powers they can’t expect and interactions between powers. Calculated recklessness.]“
+“#emph[The difference between us and Hookwolf is that we’ve succeeded. We have two of them in our custody. You can’t bide your time, organize, and wait for an opportune moment. They have years of experience fighting people who do that. Anything you try, they’ve probably dealt with. We win by catching them off guard with powers they don’t know about, powers they can’t expect and interactions between powers. Calculated recklessness.]”
 
 “We can handle that on our own, with more calculation and less recklessness.”
 
@@ -263,19 +263,19 @@ I could make out Miss Militia shaking her head. “I’ll be blunt, Skitter. I�
 
 “If we’re going to offer you help, we should know who we’re interacting with,” he said.
 
-I glanced at Trickster, then back at the image on the screen. “#emph[What do you want to know?]“
+I glanced at Trickster, then back at the image on the screen. “#emph[What do you want to know?]”
 
 “We’ve talked with the people in your territory. Between what they say and what came out at the hospital, I can’t help but wonder at your motives.”
 
-“#emph[There’s someone specific I want to help. If I can improve the lives of others at the same time, then all the better.]“
+“#emph[There’s someone specific I want to help. If I can improve the lives of others at the same time, then all the better.]”
 
 “So where do you stand, then? Where do you see yourself in terms of the sliding scale of good and evil, heroes and villains?”
 
-I almost laughed, and some of my humor must have translated in a mental direction to my bugs, because they started making a noise that wasn’t speech. I stopped them. It wouldn’t have sounded much like laughter anyways. “#emph[All of the above? None of the above? Does it matter? Some of us wear the villain label with pride, because they want to rebel against the norms, because it’s a harder, more rewarding road to travel, or because being a ‘hero’ often means so very little. But few people really want to see themselves as being bad or evil, whatever label they wear. I’ve done things I regret, I’ve done things I’m proud of, and I’ve walked the roads in between. The sliding scale is a fantasy. There’s no simple answers.]“
+I almost laughed, and some of my humor must have translated in a mental direction to my bugs, because they started making a noise that wasn’t speech. I stopped them. It wouldn’t have sounded much like laughter anyways. “#emph[All of the above? None of the above? Does it matter? Some of us wear the villain label with pride, because they want to rebel against the norms, because it’s a harder, more rewarding road to travel, or because being a ‘hero’ often means so very little. But few people really want to see themselves as being bad or evil, whatever label they wear. I’ve done things I regret, I’ve done things I’m proud of, and I’ve walked the roads in between. The sliding scale is a fantasy. There’s no simple answers.]”
 
 “There can be. You could do what’s right.”
 
-I was getting an inkling of what Bitch referred to as ‘words’. Prattle that meant so very little in the face of what was happening in the present. Was this the kind of irritation, impatience and anger she felt with so many social interactions? I clenched my fist. #emph[ “Speak for yourself. You want to hide here while my group and Hookwolf deal with the brunt of the Nine’s attention. Just like you did with the ABB.]“
+I was getting an inkling of what Bitch referred to as ‘words’. Prattle that meant so very little in the face of what was happening in the present. Was this the kind of irritation, impatience and anger she felt with so many social interactions? I clenched my fist. #emph[ “Speak for yourself. You want to hide here while my group and Hookwolf deal with the brunt of the Nine’s attention. Just like you did with the ABB.]”
 
 “That happened under Armsmaster’s leadership. You can’t blame us for being intelligent about how we go about this.”
 
@@ -284,11 +284,11 @@ I was disappointed my swarm couldn’t convey my anger. “#emph[I can blame you
 
 “Can’t. He’s gone.”
 
-I paused. Did the Nine get him? “#emph[Dead?]“
+I paused. Did the Nine get him? “#emph[Dead?]”
 
 “Escaped from his hospital room. With our attention on the Nine, we don’t have the resources to track him down.”
 
-“#emph[Does he know about the Nine’s threat to hit the city with a plague if he leaves?]“
+“#emph[Does he know about the Nine’s threat to hit the city with a plague if he leaves?]”
 
 “I hope so.”
 
@@ -304,7 +304,7 @@ There was no way I could put myself in their hands without knowing what they tho
 
 I could see him look back at Miss Militia, who shook her head. “Miss Militia runs the local team, so it’s ultimately her call, but… we’ve talked about it, and I agree with her. No. The risks outweigh the potential benefits.”
 
-My heart sank. “#emph[Then one final tip. You should know that Bonesaw’s done some surgery on all of her people. Implanted protection for the more vulnerable parts of their bodies. They’re tougher than they look.]“
+My heart sank. “#emph[Then one final tip. You should know that Bonesaw’s done some surgery on all of her people. Implanted protection for the more vulnerable parts of their bodies. They’re tougher than they look.]”
 
 “Thank you,” Legend said. “You might not believe me, but I wish you the best of luck.”
 

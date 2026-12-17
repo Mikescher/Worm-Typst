@@ -42,6 +42,8 @@ tools/build.py check           # effective dpi of the cover art
 
 `tools/build.py convert` regenerates `content/` from `html/` and overwrites manual
 edits there – fix typos in `content/chapters/` only once the converter is final.
+Misdirected quotes are turned by the converter; single slips of the original go into
+`CORRECTIONS` in `tools/html2typ.py`.
 
 To check the cover geometry, render it with guide lines:
 

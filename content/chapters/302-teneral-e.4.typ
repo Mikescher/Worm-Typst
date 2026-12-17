@@ -527,7 +527,7 @@ But Rachel was already leaving. She heard Miss Militia’s voice, swearing, runn
 
 Didn’t matter. A glance to the rooftops indicated that Biter had arrived. He had a man and a little boy with him.
 
-She pointed, and she could see a nod on Biter’s part.
+#before-break[She pointed, and she could see a nod on Biter’s part.]
 
 #scenebreak()
 

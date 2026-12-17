@@ -227,17 +227,17 @@ There was a knock on the door of the van. Stan opened it to see Marshall with an
 
 “No,” the boy said. “Not exactly. But we sort of knew each other. Had classes together, did group work. And I owe her.”
 
-Stan smiled.
+#before-break[Stan smiled.]
 
 #scenebreak()
 
 “#emph[…take you now to reporter Stan Vickery.”]
 
-“#emph[Thank you, Nick. One thousand and two hundred students made their way to Arcadia High for their first day back at school, earlier on this sunny day. They hoped to readjust and get a taste of normal life after weeks spent away from home, or enduring the long series of incidents to afflict Brockton Bay. Less than halfway through their day, those hopes were dashed.]“
+“#emph[Thank you, Nick. One thousand and two hundred students made their way to Arcadia High for their first day back at school, earlier on this sunny day. They hoped to readjust and get a taste of normal life after weeks spent away from home, or enduring the long series of incidents to afflict Brockton Bay. Less than halfway through their day, those hopes were dashed.]”
 
 A video clip replaced the blond man with the mustache and a face lined by years of stress. A massive metal suit, looming at the far end of the school’s parking lot, a mechanized dragon.
 
-“#emph[The school became the site of a confrontation between Dragon, a heroine known across the world, and local warlord and leader of the Undersiders, Skitter. Within moments of their meeting on school grounds, Dragon revealed Skitter’s identity as Taylor Hebert, a sixteen year old student. With this revelation came a dozen more questions…]“
+“#emph[The school became the site of a confrontation between Dragon, a heroine known across the world, and local warlord and leader of the Undersiders, Skitter. Within moments of their meeting on school grounds, Dragon revealed Skitter’s identity as Taylor Hebert, a sixteen year old student. With this revelation came a dozen more questions…]”
 
 “Change the channel,” a boy in prison sweats said. “News is boring shit.”
 
@@ -259,11 +259,11 @@ Taylor’s face appeared on the screen in the same moment she hit her limit. She
 
 A second later, they were tackling her. Two guards at once, forcing her to the ground.
 
-She screamed something so incoherent that even #emph[she] would have been hard pressed to interpret it.
+#before-break[She screamed something so incoherent that even #emph[she] would have been hard pressed to interpret it.]
 
 #scenebreak()
 
-“#emph[Who was she? And what motivated these professed heroes to mobilize on a school, risking the lives of students and staff? Skitter herself wondered aloud about their willingness to put hostages within her reach…]“
+“#emph[Who was she? And what motivated these professed heroes to mobilize on a school, risking the lives of students and staff? Skitter herself wondered aloud about their willingness to put hostages within her reach…]”
 
 A clip appeared on the screen. Taylor, sitting on the edge of a counter. She spoke, filled with confidence, almost nonchalant. “#emph[You put me in a room with three hundred people I could theoretically take hostage. Why? You can’t be that confident I wouldn’t hurt someone…]”
 
@@ -275,29 +275,29 @@ Danny shook his head. Kurt looked down the man. He hadn’t even spoken, from th
 
 “#emph[This is bait, isn’t it]?” Taylor’s voice, oddly out of place coming from the television.
 
-“#emph[The tone of the conversation even implied there were unspoken secrets that Skitter was aware of, that the Protectorate sought to silence,]” Stan Vickery spoke, reappearing, with Arcadia High behind him as a backdrop. “#emph[Raising questions about what those secrets might be.]“
+“#emph[The tone of the conversation even implied there were unspoken secrets that Skitter was aware of, that the Protectorate sought to silence,]” Stan Vickery spoke, reappearing, with Arcadia High behind him as a backdrop. “#emph[Raising questions about what those secrets might be.]”
 
 “#emph[…You seriously expect me to keep my mouth shut about all the dirty little secrets I’ve picked up on over the last few months?]” Taylor’s voice, again.
 
 Danny put his face into his hands, pushing his glasses up to his forehead in the process. Kurt rubbed his back, while Lacey looked on, sympathetic.
 
-“#emph[What did Skitter know, and does it relate to the event on the twentieth of June? Why were Defiant and Dragon willing to abandon their pursuit of the Slaughterhouse Nine?]“
+“#emph[What did Skitter know, and does it relate to the event on the twentieth of June? Why were Defiant and Dragon willing to abandon their pursuit of the Slaughterhouse Nine?]”
 
 “Is…” Danny started to speak, but his voice cracked. He paused, then spoke again. “Is this on me?”
 
 “No!” Lacey said. “No, honey.”
 
-#emph[“Those aren’t questions I’d hope to pose any answers to today],” the news reporter said. “#emph[The real question is bigger than that, and smaller at the same time. What forces drive a child from this…]“
+#emph[“Those aren’t questions I’d hope to pose any answers to today],” the news reporter said. “#emph[The real question is bigger than that, and smaller at the same time. What forces drive a child from this…]”
 
-A teenage boy, his eyes downcast. “#emph[She was nice, quiet. I know people won’t believe me when I say it, but she was a genuinely good person. Is. Is a good person. At heart. I’m sorry, Taylor.]“
+A teenage boy, his eyes downcast. “#emph[She was nice, quiet. I know people won’t believe me when I say it, but she was a genuinely good person. Is. Is a good person. At heart. I’m sorry, Taylor.]”
 
-“#emph[To this?]“
+“#emph[To this?]”
 
-It switched to Taylor’s voice, calm, unruffled, accompanied by the same long-distance, low resolution footage of her sitting on the counter in the school cafeteria. “#emph[You’d be surprised what I’m capable of. I’ve mutilated people. Carved out a man’s eyes, emasculated him. I’ve chopped off a woman’s toes. Flayed people alive with the bites of thousands of insects. Hell, what I did to Triumph… he nearly died, choking on insects, the venom of-]“
+It switched to Taylor’s voice, calm, unruffled, accompanied by the same long-distance, low resolution footage of her sitting on the counter in the school cafeteria. “#emph[You’d be surprised what I’m capable of. I’ve mutilated people. Carved out a man’s eyes, emasculated him. I’ve chopped off a woman’s toes. Flayed people alive with the bites of thousands of insects. Hell, what I did to Triumph… he nearly died, choking on insects, the venom of-]”
 
 Kurt turned off the television. Danny was frozen, unmoving, staring down at his hands.
 
-“It was context,” Lacey said, quiet. “She was acting. I’m sure-“
+“It was context,” Lacey said, quiet. “She was acting. I’m sure-”
 
 She broke off as Kurt shook his head. #emph[Doing more damage than good]\.
 
@@ -307,11 +307,11 @@ Danny didn’t respond. He stayed hunched over the kitchen table.
 
 “Unless you want to wait here for her, in case?” Lacey asked.
 
-“She already said goodbye,” Danny replied, pushing against the table to help himself rise to a standing position. “I think that’s it.”
+#before-break[“She already said goodbye,” Danny replied, pushing against the table to help himself rise to a standing position. “I think that’s it.”]
 
 #scenebreak()
 
-“#emph[You’d be surprised what I’m capable of. I’ve mutilated people. Carved out a man’s eyes, emasculated him. I’ve chopped off a woman’s toes. Flayed people alive with the bites of thousands of insects. Hell, what I did to Triumph… he nearly died, choking on insects, the venom of a hundred bee stings making his throat close up.]“
+“#emph[You’d be surprised what I’m capable of. I’ve mutilated people. Carved out a man’s eyes, emasculated him. I’ve chopped off a woman’s toes. Flayed people alive with the bites of thousands of insects. Hell, what I did to Triumph… he nearly died, choking on insects, the venom of a hundred bee stings making his throat close up.]”
 
 “#emph[And what drives dozens of students to reject the heroes of this city in favor of the villain in charge?]” Stan asked.
 
@@ -329,13 +329,13 @@ Beside her successor, Piggot was watching in silence, elbows on the table, hands
 
 “We won’t ignore people’s first amendment rights,” Defiant said.
 
-“#emph[…The PRT and the Protectorate have refused to comment, and the silence is damning, in light of what occurred today,” the reporting continued in the background. “Brockton Bay has become the latest, greatest representation of the troubles the world faces in this new age, and perhaps a representation of the world’s hopes…]“
+“#emph[…The PRT and the Protectorate have refused to comment, and the silence is damning, in light of what occurred today,” the reporting continued in the background. “Brockton Bay has become the latest, greatest representation of the troubles the world faces in this new age, and perhaps a representation of the world’s hopes…]”
 
 “You’re better than this, Dragon,” Piggot spoke. “To the point that I’m left wondering… did you steer all of this in this direction?”
 
 “If you try to place the blame on us,” Defiant replied, “I think you’ll be unpleasantly surprised.”
 
-“#emph[This event],” the reporter spoke, “#emph[Points to something else entirely, a fatal flaw in the system, the latest and greatest representation of the Protectorate’s steady collapse.]“
+“#emph[This event],” the reporter spoke, “#emph[Points to something else entirely, a fatal flaw in the system, the latest and greatest representation of the Protectorate’s steady collapse.]”
 
 Director Tagg, Piggot’s latest successor, picked up the remote and muted the television.
 
@@ -457,11 +457,11 @@ Dragon turned to Defiant, and moved with a careful slowness as she set one hand 
 
 “We get through the next fight,” Defiant said. “Then we clean house.”
 
-“I think that’s an acceptable compromise.”
+#before-break[“I think that’s an acceptable compromise.”]
 
 #scenebreak()
 
-#emph[“#emph[This event],” the reporter spoke, “#emph[Points to something else entirely, a fatal flaw in the system, the latest and greatest representation of the Protectorate’s steady collapse.]“]
+#emph[“#emph[This event],” the reporter spoke, “#emph[Points to something else entirely, a fatal flaw in the system, the latest and greatest representation of the Protectorate’s steady collapse.]”]
 
 “Too rich,” Jack commented, smirking. “Across the board, I love it. Fantastic.”
 
@@ -469,7 +469,7 @@ Hookwolf, pacing on the opposite side of the television, grunted a response.
 
 Bonesaw was crouched by the side of a machine. She watched with hands on hips as Blasto ratcheted in a bolt at the base of a tall, black-handled lever, his movements jerky with the internal and external mechanisms that forced them.
 
-“#emph[The Protectorate declined to comment, and in light of recent events and allegations of deep-seated secrets, their silence is damning.]“
+“#emph[The Protectorate declined to comment, and in light of recent events and allegations of deep-seated secrets, their silence is damning.]”
 
 “Almost ready,” Bonesaw said, her voice sing-song. “You’re next, Hooksie.”
 
@@ -481,7 +481,7 @@ Hookwolf glanced at her, and then at the contraption.
 
 “I’m expected to bring about the end of the world,” Jack said, still watching the television. “But this is rather tepid for my tastes. I’d like to hurry it along, inject some more drama into the affair.”
 
-“…#emph[event at Arcadia High School is sure to draw attention from aross America. We, the public, want answers. The death of Vikare marked the end of the golden age, the end of an era where becoming a superhero was the expectation for anyone and everyone with powers, and even those who decided to work in business or public affairs with their abilities were termed ‘rogues’…]“
+“…#emph[event at Arcadia High School is sure to draw attention from aross America. We, the public, want answers. The death of Vikare marked the end of the golden age, the end of an era where becoming a superhero was the expectation for anyone and everyone with powers, and even those who decided to work in business or public affairs with their abilities were termed ‘rogues’…]”
 
 Bonesaw took ahold of Hookwolf’s hand and led him to his seat. She stepped back, glancing over the contraption. The only light was cast by a small desk lamp and the glow of a computer monitor, an island of light in the middle of an expansive, wide-reaching darkness. Desk, engine, and tinker-designed seats, surrounded by an absolute, oppressive darkness.
 
@@ -489,14 +489,14 @@ Bonesaw took ahold of Hookwolf’s hand and led him to his seat. She stepped bac
 
 Bonesaw hit a button, and the lights began to flicker, the engine beside her starting to hum with a progressively higher pitch. With the flickering of the lights came glimpses of the things beyond. Light on glass and wires.
 
-“I’d rather a Ragnarök than-“#strong[ \
+“I’d rather a Ragnarök than-”#strong[ \
 ]
 
 Bonesaw hauled on a white-handled lever, and Hookwolf’s voice cut off. The flickering of the lights ceased, and the room returned to darkness.
 
 Jack sighed.
 
-“#emph[…threatens to mark a similar occasion…]“
+“#emph[…threatens to mark a similar occasion…]”
 
 Bonesaw stepped over the body of a dead tinker in a lab coat, stopping in front of Jack. “Strip.”
 

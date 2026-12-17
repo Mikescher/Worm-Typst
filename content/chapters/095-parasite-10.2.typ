@@ -179,7 +179,7 @@ Brian shook his head, “Don’t thank me. Alec’s right when he says that we�
 
 I had told myself I would rise above the likes of Sophia and Armsmaster. I was all too aware of their flaws, and first and foremost among them was arrogance, pride.
 
-So I’d swallowed mine.
+#before-break[So I’d swallowed mine.]
 
 #scenebreak()
 
@@ -235,7 +235,7 @@ It took three minutes for the PRT to arrive. I saw the green and white flashing 
 
 “The girl with the horns? Mover three, teleports through shadows,” Shadow Stalker lied. “None of them can escape restraints on their own.”
 
-“But if Grue uses #emph[his] power-“
+“But if Grue uses #emph[his] power-”
 
 Shadow Stalker turned, then fired another dart into Grue. “Satisfied?”
 

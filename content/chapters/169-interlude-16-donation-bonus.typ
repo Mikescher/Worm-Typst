@@ -343,7 +343,7 @@ Didn’t matter. He was dead anyways, knew it beyond a doubt.
 
 One of his squad members collapsed on top of him, blood spraying out onto the front of his helmet.
 
-The darkness took him.
+#before-break[The darkness took him.]
 
 #scenebreak()
 

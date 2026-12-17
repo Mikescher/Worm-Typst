@@ -655,7 +655,7 @@ No. There was a ladder on the other side of the doorway, leading down into a pit
 
 She turned in Defiant’s direction, and Rey caught a glimpse of the hero. He was still caught, and though the blur around his leg was cutting him free, goop was streaming down from the ceiling to connect to his upper body, and he couldn’t destroy that with a ready kick.
 
-She had Rey grip the rungs of the ladder, and they slid down into the pitch black.
+#before-break[She had Rey grip the rungs of the ladder, and they slid down into the pitch black.]
 
 #scenebreak()
 
@@ -677,7 +677,7 @@ Mist emanated from her robotic body, dissolving the strings of slime that had co
 
 “Two suits destroyed. And we don’t yet know what Bonesaw took with her. Jack escaped with some of his team. But we killed four of them, all together.”
 
-“Four,” he said. “We should mobilize now. There’s a limit to how fast and how far they can move, especially with the wounded. Bonesaw went into the subway system, and it will take time for her to get free, but if she gets in contact with their new teleporter-“
+“Four,” he said. “We should mobilize now. There’s a limit to how fast and how far they can move, especially with the wounded. Bonesaw went into the subway system, and it will take time for her to get free, but if she gets in contact with their new teleporter-”
 
 “We’ll mobilize as soon as I’ve freed you, Colin. If I don’t use this body, you’ll be left behind, and neither of us want that.”
 

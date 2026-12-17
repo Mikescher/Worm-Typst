@@ -405,7 +405,7 @@ She didn’t reply. The silence yawned, and his fingertips twitched involuntaril
 
 #emph[Starting a sentence with a conjunction]\. He grit his teeth and smiled, his mask moving to emulate the expression. “Beg pardon.”
 
-“Let’s talk about details,” Skitter said.
+#before-break[“Let’s talk about details,” Skitter said.]
 
 #scenebreak()
 

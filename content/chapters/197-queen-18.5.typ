@@ -233,7 +233,7 @@ The bugs filled the necessary pockets of my costume, then carpeted the exterior,
 
 “#emph[Wanton,]” Tecton said, stressing the pronounciation, “Is a breaker-stranger class cape. He can turn into a localized telekinetic storm. Raymancer is our long-range fighter. The three of us are more close-combat types, but Raymancer manages to make it work.
 
-“Grace is a martial artist. She’s got a power spread. Faster perception of time, enhanced agility, and a striker-class enhancement for select body parts at a time; invulnerability to both powers and general harm, as well as increased effect on contact.#emph[“]\
+“Grace is a martial artist. She’s got a power spread. Faster perception of time, enhanced agility, and a striker-class enhancement for select body parts at a time; invulnerability to both powers and general harm, as well as increased effect on contact.#emph[”]\
 
 “And you? Tinker?” Grue asked.
 
@@ -335,4 +335,4 @@ Worse, she was better at it than I was. She was faster, her senses reached furth
 
 We couldn’t afford to get caught fighting. Not while Noelle hit our other allies.
 
-Still flat on the ground, I choked back the next spell of coughs and touched the button on my armband, “We need reinforcements, #emph[fast]\.#emph[“]
+Still flat on the ground, I choked back the next spell of coughs and touched the button on my armband, “We need reinforcements, #emph[fast]\.#emph[”]

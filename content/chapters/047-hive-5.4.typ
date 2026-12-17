@@ -117,7 +117,7 @@ Mr Gladly nodded, “I do.”
 
 “My daughter deserves fair treatment too, and if even one in ten of these events did occur, it speaks to an ongoing campaign of severe abuse. Does anyone disagree?”
 
-“Abuse is a strong word,” Alan spoke, “You still haven’t #emph[proven-“]
+“Abuse is a strong word,” Alan spoke, “You still haven’t #emph[proven-”]
 
 “Alan,” my dad interrupted him, “Please shut up. This isn’t a courtroom. Everyone at this table knows what these girls did, and you can’t force us to ignore it. Taylor ate dinner at your dining room table a hundred times, and Emma did the same at ours. If you’re implying Taylor is a liar, say it outright.”
 

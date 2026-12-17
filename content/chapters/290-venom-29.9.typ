@@ -304,7 +304,7 @@ But I could hear the distinct sound of her footsteps and the claw-on-metal-floor
 
 “Yeah,” I said.
 
-It was appreciated.
+#before-break[It was appreciated.]
 
 #scenebreak()
 

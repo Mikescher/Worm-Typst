@@ -87,7 +87,7 @@ There was a pause, an exchange of looks between Defiant and Dragon.
 
 A few seconds passed. I glanced at the sun, dipping beneath the mountains to the west.
 
-“#emph[Miss Militia will fill in as an interim PRT director],” a male voice sounded from the speaker at Dragon’s shoulder. Chevalier. “#emph[I’ll ]#emph[arrange it. We have leverage, with the current state of emergency and the issues that are liable to come up with the announcement that we can make use of the portal.]“
+“#emph[Miss Militia will fill in as an interim PRT director],” a male voice sounded from the speaker at Dragon’s shoulder. Chevalier. “#emph[I’ll ]#emph[arrange it. We have leverage, with the current state of emergency and the issues that are liable to come up with the announcement that we can make use of the portal.]”
 
 “And I’ll remain hands off, unless I’m replaced or I have no other choice?” Miss Militia said.
 
@@ -105,7 +105,7 @@ I dialed Tattletale’s number.
 
 When Tattletale #emph[didn’t] pick up on the first ring, I felt my heart jump into my throat. She’d never done that.
 
-“‘#emph[Lo],” Tattletale said. I let myself breathe a sigh of relief. She continued, “#emph[Call display says PRT Phone server. Who am I talking to?]“#emph[ \
+“‘#emph[Lo],” Tattletale said. I let myself breathe a sigh of relief. She continued, “#emph[Call display says PRT Phone server. Who am I talking to?]”#emph[ \
 ]
 
 “It’s me,” I said.
@@ -142,7 +142,7 @@ When Tattletale #emph[didn’t] pick up on the first ring, I felt my heart jump 
 
 “That’ll do, then, I guess.” I said, giving the heroes a thumbs up.
 
-“#emph[You said] #emph[they’re weaker, huh? ]#emph[So it’s true. I didn’t want to use my power to verify… but the rumor mill is right? Alexandria bit it?]“
+“#emph[You said] #emph[they’re weaker, huh? ]#emph[So it’s true. I didn’t want to use my power to verify… but the rumor mill is right? Alexandria bit it?]”
 
 “Yes. I-” I stopped.
 
@@ -333,7 +333,7 @@ Mr. Calle stepped up beside me, placing one hand on my shoulder in an uncharacte
 
 Dragon handed him a sleek keyboard, pointing to a screen. He started typing.
 
-“I’ll credit you this, Ms. Hebert,” my lawyer said, as he typed away, tabbing to different windows to draw up pages he could copy-paste from. “You manage a great deal of grief and chaos in very short spans of time.”
+#before-break[“I’ll credit you this, Ms. Hebert,” my lawyer said, as he typed away, tabbing to different windows to draw up pages he could copy-paste from. “You manage a great deal of grief and chaos in very short spans of time.”]
 
 #scenebreak()
 
@@ -353,7 +353,7 @@ I shook my head. “No.”
 
 I nodded. I still had Miss Militia’s phone. I dialed Tattletale.
 
-“#emph[Yo?]“
+“#emph[Yo?]”
 
 “Turn on the TV,” I said. “And call them off. Unless something goes horribly wrong, this is it.”
 
@@ -487,7 +487,7 @@ The eyes and cameras on me made me feel like I was deep in the ocean, a crushing
 
 A lump welled in my throat. I knew I didn’t have many more words left before I wouldn’t be able to speak.
 
-“This is what I want to do, above all else,” I said, and I said it to the Undersiders. “Given the chance, I’ll serve the people. As I fought Leviathan, the Slaughterhouse Nine and other evils, I’ll fight to the last gasp to protect all of you. When-“
+“This is what I want to do, above all else,” I said, and I said it to the Undersiders. “Given the chance, I’ll serve the people. As I fought Leviathan, the Slaughterhouse Nine and other evils, I’ll fight to the last gasp to protect all of you. When-”
 
 A howling in the distance interrupted me.
 
@@ -511,7 +511,7 @@ I cast one last glance at the van, then entered Dragon’s ship.
 
 I didn’t respond.
 
-“You know you can’t stay here. There’s a conflict of-“
+“You know you can’t stay here. There’s a conflict of-”
 
 Dragon reached out and pressed an index finger against the ‘mouth’ of his mask.
 

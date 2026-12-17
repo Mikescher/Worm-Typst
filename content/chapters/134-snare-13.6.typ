@@ -349,7 +349,7 @@ My bugs served as a navigation system, feeling out the shapes of our surrounding
 
 Bitch rode just to Cherish’s left, Regent rode just to the right, and Genesis rolled right over the girl. Cherish caught like glue, suffered an unfortunate few seconds of being dragged over the road’s surface, and was then drawn into Genesis’ bubble of a body.
 
-My bugs gave me a sense of the Nine’s locations, and my decoys gave them pause once or twice. We could track them more easily than they could do the reverse, and we were soon far enough away that I couldn’t sense them.
+#before-break[My bugs gave me a sense of the Nine’s locations, and my decoys gave them pause once or twice. We could track them more easily than they could do the reverse, and we were soon far enough away that I couldn’t sense them.]
 
 #scenebreak()
 

@@ -167,7 +167,7 @@ A collection of my bugs died all at once, the sphere dropping to the pavement be
 
 I’d encountered this before. Armsmaster’s electric pulse, the one he’d used with his halberd.
 
-“And I #emph[really] hate tinkers who share their work.#emph[“]
+“And I #emph[really] hate tinkers who share their work.#emph[”]
 
 As I glanced over my shoulder, I could see the drones flowing into the sky in waves. I ordered Atlas back to my lair to keep him safe. I didn’t want to risk him, didn’t want to get shot out of the air while flying and I wasn’t able to bring Grue along, wasn’t #emph[willing ]to leave him behind.
 
@@ -241,7 +241,7 @@ Grue hit the drones with his darkness, shutting off the connection to Dragon. We
 
 The blast of hot wind ripped past us. The building obstructed the worst of it, but it was less focused than the former. Again, it stripped away much of Grue’s darkness. He covered them in a fresh layer and we continued running.
 
-Dragon didn’t give chase.
+#before-break[Dragon didn’t give chase.]
 
 #scenebreak()
 
@@ -380,7 +380,7 @@ I could hear the slightest of sighs from Coil. “That can be arranged.”
 
 “Cool.”
 
-“Then that’s settled. I’ve been made aware that Dragon is also making a bid to claim, seize and lock out #emph[digital] goods within the city. Victor has agreed to work with my teams and do what he can to minimize the damage. If there’s nothing else-“
+“Then that’s settled. I’ve been made aware that Dragon is also making a bid to claim, seize and lock out #emph[digital] goods within the city. Victor has agreed to work with my teams and do what he can to minimize the damage. If there’s nothing else-”
 
 “There is something,” Tattletale said.
 

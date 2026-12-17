@@ -135,7 +135,7 @@ The #emph[other] half were little more than mobile roadblocks, and they had been
 
 The benefit of having the Chicago Wards with us was that we could ask for that stuff. Tecton went to Myrddin, Myrddin spoke a word into his armband, and a PRT agent brought our truck to us.
 
-Tecton had been talking about organization and relying on others. I didn’t think it counted for nearly as much as he was saying. Not the PRT, with what I’d seen and the hints at the Triumvirate’s involvement. Still, it was a ride, and I wasn’t about to complain.
+#before-break[Tecton had been talking about organization and relying on others. I didn’t think it counted for nearly as much as he was saying. Not the PRT, with what I’d seen and the hints at the Triumvirate’s involvement. Still, it was a ride, and I wasn’t about to complain.]
 
 #scenebreak()
 
@@ -147,7 +147,7 @@ Ballistic and Sundancer stared as we approached. The heroes were giving them a w
 
 “Wards West! Yo!” Tecton called out.
 
-The large girl turned around. Her voice was deeper than Grue’s when she spoke, “Chicago Wards. Not that I’m one to talk, but you’re missing a few members. They didn’t-“
+The large girl turned around. Her voice was deeper than Grue’s when she spoke, “Chicago Wards. Not that I’m one to talk, but you’re missing a few members. They didn’t-”
 
 “Nobody’s died yet,” Tecton said, extending a hand. She shook it. He said, “Got a couple sitting this one out. Bearach put in for vacation, I think he’s feeling the pressure after the Leviathan hit, and he’s hoping to have a good excuse to miss the next Endbringer hit. I told him he’s not forced to come on these missions, but…”
 
@@ -263,7 +263,7 @@ I extended a hand, but Tattletale didn’t take it. #emph[Right, Scapegoat’s e
 
 “How long will #emph[that] be?” I asked.
 
-“Hour and a half from the time I made the call, about. That was about thirty-five minutes ago-“
+“Hour and a half from the time I made the call, about. That was about thirty-five minutes ago-”
 
 Tattletale stopped as another flash hit. It intersected the ground, but the ground was left intact.
 
@@ -273,7 +273,7 @@ Tecton took a half-step forward, but Gully stopped him. She tapped her shovel ag
 
 Another of Scrub’s explosions struck, and a spherical gouge was cut out at the bottom of the pillar. Tattletale ducked close, grabbing it as it toppled, then hurried back out of Scrub’s range, dragging the column after her.
 
-“Careful!” I told her. “If you’d been hit-“
+“Careful!” I told her. “If you’d been hit-”
 
 “Doesn’t matter,” she said. She rested the cylinder with the vaguely pointed bottom down on the ground, tapped her finger on the top – what had been the road’s surface. “Look.”
 
@@ -305,7 +305,7 @@ She explained, “Looking at this, I’m thinking it’s because the same #emph[
 
 I shivered. It was too much to think about. “Does that apply to other powers? Mine doesn’t really protect me.”
 
-“Ah,” Tattletale grinned. She raised a finger, “But here’s my question to you. What’s your power source? Where are you getting the energy you use to relay and receive information from your bugs in real-time? Keep in mind that so far, the only person who’s been able to intercept, understand and replicate your signals has been #emph[Leet.]“
+“Ah,” Tattletale grinned. She raised a finger, “But here’s my question to you. What’s your power source? Where are you getting the energy you use to relay and receive information from your bugs in real-time? Keep in mind that so far, the only person who’s been able to intercept, understand and replicate your signals has been #emph[Leet.]”
 
 “You’re saying that when I got my powers, my passenger picked a suitable Earth, and I’ve been… what? Leeching power from it?”
 

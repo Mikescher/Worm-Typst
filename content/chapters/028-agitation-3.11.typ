@@ -181,4 +181,4 @@ Tattletale was pointing to Panacea’s upper arm now. It took me two tries to mu
 
 “Yet here the two of you are, and neither of you have powers that work against either of us. All you’ve got is a knife, and if you use it, you both die in the most painful way I think I can get away with.”
 
-“Oh honey, now who’s being stupid? I’ve got the most powerful weapon of all,#emph[“] Tattletale purred, smiling wickedly, “Information.”
+“Oh honey, now who’s being stupid? I’ve got the most powerful weapon of all,#emph[”] Tattletale purred, smiling wickedly, “Information.”

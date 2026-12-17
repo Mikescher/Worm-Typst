@@ -31,7 +31,7 @@ The door slammed shut after him.
 
 She couldn’t justify it. Her heart was pounding. She stared at the plate. Soup and bread: enough food for one person, barely enough for two. She could have said she did it in the hopes that he would feed them more often, but she wasn’t sure she would be telling the truth.
 
-“Let’s… let’s just eat,” she spoke.
+#before-break[“Let’s… let’s just eat,” she spoke.]
 
 #scenebreak()
 
@@ -137,7 +137,7 @@ She shook her head.
 
 He frowned. “I- I don’t know what to say.”
 
-“Welcome back to Brockton Bay, Mr. Barnes.”
+#before-break[“Welcome back to Brockton Bay, Mr. Barnes.”]
 
 #scenebreak()
 
@@ -239,7 +239,7 @@ She hit him again, then again, much like Sarah had with the other man. Except th
 
 When she was done, the weapon disappeared. Sarah hugged her, and she hugged her sister back.
 
-When she cried, it wasn’t the crying of a thirteen year old girl. It was more basic, more #emph[raw:] the uncontrolled, unrestrained wail one might expect of a baby.
+#before-break[When she cried, it wasn’t the crying of a thirteen year old girl. It was more basic, more #emph[raw:] the uncontrolled, unrestrained wail one might expect of a baby.]
 
 #scenebreak()
 
@@ -271,7 +271,7 @@ Carol didn’t like the sound of that, but she wouldn’t say that out loud. It 
 
 Carol couldn’t put a name to the feeling that had just sucker-punched her.
 
-“Give me thirty seconds to change,” she said, standing from her chair.
+#before-break[“Give me thirty seconds to change,” she said, standing from her chair.]
 
 #scenebreak()
 
@@ -518,7 +518,7 @@ Brandish glanced at the kid that they’d stowed in the team’s car. The child 
 
 The window was open a crack, Brandish noted. The girl could probably hear everything they’d been saying. Brandish looked away.
 
-Lady Photon did as she’d so often done, ignoring reason in favor of the emotional appeal. “You grew to love and trust Mark. You could grow to love and trust that little girl, too.”
+#before-break[Lady Photon did as she’d so often done, ignoring reason in favor of the emotional appeal. “You grew to love and trust Mark. You could grow to love and trust that little girl, too.”]
 
 #scenebreak()
 
@@ -532,7 +532,7 @@ Brandish stared at the teenaged girl. Amy couldn’t even look her in the eye. T
 
 Brandish felt choked up as well, but she suppressed the emotion. “Is my daughter dead?”
 
-“#emph[No.]“
+“#emph[No.]”
 
 “Explain.”
 
@@ -560,7 +560,7 @@ Amy shivered. “I… she wouldn’t let me help her, she was so angry, so I cal
 
 #emph[Of course she’s not okay], Brandish thought. #emph[What about this situation makes you think she could be okay?]
 
-“I… I had to wait a while before I could let her out, so I could be sure she had healed completely. I-“
+“I… I had to wait a while before I could let her out, so I could be sure she had healed completely. I-”
 
 Amy stopped as her voice cracked.
 
@@ -574,13 +574,13 @@ Amy glanced at Brandish, who stood with her arms folded, stone-faced.
 
 #emph[Again?]
 
-“So I thought I’d put her in a trance, and make it so she’d forget everything that happened. Everything that I did, and the things that the Slaughterhouse Nine said, and everything that I said to try to make them go away. Empty promises and-“
+“So I thought I’d put her in a trance, and make it so she’d forget everything that happened. Everything that I did, and the things that the Slaughterhouse Nine said, and everything that I said to try to make them go away. Empty promises and-”
 
 Her voice hitched.
 
 “What happened?” Brandish asked, for the Nth time.
 
-“She was lying there, and I wanted to say goodbye. I- I-“
+“She was lying there, and I wanted to say goodbye. I- I-”
 
 Something in Amy’s voice, her tone, her posture, it provided the final piece, clicking into place, making so many things suddenly come together.
 
@@ -594,7 +594,7 @@ A weapon sprung into Brandish’s hand. Not so dissimilar from the first weapon 
 
 Before Amy could protest, Brandish was heading up the stairs, taking them two at a time.
 
-“Carol!” Amy shouted, scrambling up the stairs. There was the sound of her falling on the stairs in her haste to follow, “Stop! Carol! #emph[Mom!]“
+“Carol!” Amy shouted, scrambling up the stairs. There was the sound of her falling on the stairs in her haste to follow, “Stop! Carol! #emph[Mom!]”
 
 Only one door was still open. Brandish entered the room and stopped.
 
@@ -606,7 +606,7 @@ Brandish couldn’t bring herself to move or speak. Amy seemed to take that sile
 
 Lady Photon had made her way upstairs. She entered the room and stopped just in front of Brandish. Her hands went to her mouth. Her words were a whispered, “Oh God.”
 
-Amy kept talking, her voice strangely monotone after her earlier emotion, as if she were a recording. Maybe she was, after a fashion, all of the excuses and arguments she’d planned spilling from her mouth. “I wanted her to be happy. I could adjust. Tweak, expand, change things to serve more than one purpose. I had the extra material from the cocoon. When I was done, I started undoing everything, all the mental and physical changes. I got #emph[so tired], and so scared, so lonely, so I thought we’d take another break, before I was completely finished. I changed more things. More stuff I had to fix. And days passed. I-“
+Amy kept talking, her voice strangely monotone after her earlier emotion, as if she were a recording. Maybe she was, after a fashion, all of the excuses and arguments she’d planned spilling from her mouth. “I wanted her to be happy. I could adjust. Tweak, expand, change things to serve more than one purpose. I had the extra material from the cocoon. When I was done, I started undoing everything, all the mental and physical changes. I got #emph[so tired], and so scared, so lonely, so I thought we’d take another break, before I was completely finished. I changed more things. More stuff I had to fix. And days passed. I-”
 
 Brandish clenched her fists.
 
@@ -628,7 +628,7 @@ And with everything laid bare, there was not a single resemblance to Marquis. Th
 
 She looked like #emph[Carol] had, all those years ago.
 
-The weapon dissipated, and Brandish’s arms dropped limp to her sides.
+#before-break[The weapon dissipated, and Brandish’s arms dropped limp to her sides.]
 
 #scenebreak()
 
@@ -697,7 +697,7 @@ Carol nodded. “Two daughters gone in the blink of an eye.”
 
 “What are you wanting to watch, specifically?”
 
-“Her arrival? I know the prison is segregated, but she’s still-“
+“Her arrival? I know the prison is segregated, but she’s still-”
 
 “It isn’t. There’s a bridge between the male and female sections of the Baumann center.”
 
@@ -727,7 +727,7 @@ It was a surveillance camera image. The camera zoomed in on a door. An elevator 
 
 “It doesn’t really matter. Yes.”
 
-A second later, the sound cut in. An announcement across the prison PA system: “#emph[-one-two, Amy Dallon, AKA Amelia Lavere, AKA Panacea. Cell block E.]“
+A second later, the sound cut in. An announcement across the prison PA system: “#emph[-one-two, Amy Dallon, AKA Amelia Lavere, AKA Panacea. Cell block E.]”
 
 Carol watched as the girl stepped out of the elevator. She pulled off a gas mask and let it drop to the floor. A small crowd was gathering around her, others from her cell block checking out the new resident.
 

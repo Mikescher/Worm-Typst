@@ -111,7 +111,7 @@ I nodded.
 
 “Any insights?”
 
-“Some, but we can talk about that another time. Later today, maybe. My point is, I’m trying to figure you out. So please forgive me if any of my questions seem too simple, or if I’m asking about things I should already know. The next set of questions are a little more serious. Do you #emph[want ]therapy?#emph[“]
+“Some, but we can talk about that another time. Later today, maybe. My point is, I’m trying to figure you out. So please forgive me if any of my questions seem too simple, or if I’m asking about things I should already know. The next set of questions are a little more serious. Do you #emph[want ]therapy?#emph[”]
 
 “It’s kind of obligatory,” I said.
 
@@ -233,7 +233,7 @@ Jessica Yamada made a note on her pad of paper, then set it on the small table t
 
 “Hell yeah. Am I allowed?”
 
-“I’ll need to make a few phone calls.”
+#before-break[“I’ll need to make a few phone calls.”]
 
 #scenebreak()
 

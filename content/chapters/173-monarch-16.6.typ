@@ -163,7 +163,7 @@ He was looking at me. I felt scrutinized, like every movement and every part of 
 
 “Your place?” he asked.
 
-“Yeah.”
+#before-break[“Yeah.”]
 
 #scenebreak()
 
@@ -191,7 +191,7 @@ I saw Charlotte and the kids had plates on their laps. The pork we’d been cook
 
 “Yeah. Please.”
 
-“Seven Dragon suits?” Sierra said. “If they come back-“
+“Seven Dragon suits?” Sierra said. “If they come back-”
 
 “They’re dealt with,” Grue said. Was the surprise on Sierra and Charlotte’s faces because of what Grue had said, or was it the way he’d said it with such confidence in his strange, echoey voice?
 
@@ -277,7 +277,7 @@ Brian swallowed, “I wish I could offer you advice, but Imp and I are at a poin
 
 “No. That’s not bad. You’re more intimidating overall than I am, and yet you’re more approachable than I am. I’m tall, I’ve got broad shoulders, I’ve got the mask, I’ve got the mass of darkness rolling off me. People run when they see me coming for them.”
 
-“My costume isn’t exactly lovey-dovey, either. I’ve got the bugs crawling on me. Sure, I’m smaller, narrower, but-“
+“My costume isn’t exactly lovey-dovey, either. I’ve got the bugs crawling on me. Sure, I’m smaller, narrower, but-”
 
 “The idea of being attacked by you might be spooky, but even if you can hold your own most of the time, people don’t imagine getting in a hand to hand fight with you and feel scared. It’s your #emph[power] that’s scary. Me? I think people look at me and they can imagine me pounding them into a bloody pulp, or worse. My power’s inconvenient, it’s spooky, but it’s not the scary thing.”
 
@@ -333,7 +333,7 @@ Brian sighed. He didn’t look any happier.
 
 “No-” I started, then I sighed. “Maybe, yeah. I don’t want to come off as manipulative or anything. Like I said, I don’t want you to be unhappy, but at the same time I do want the whole team to get by in the meantime.”
 
-“You don’t sound manipulative,” he said. His fork hit the plate with a clatter. “Jesus, this sucks. I know you’re right. I know this is for the good of the team, and if I could just get over this shit-“
+“You don’t sound manipulative,” he said. His fork hit the plate with a clatter. “Jesus, this sucks. I know you’re right. I know this is for the good of the team, and if I could just get over this shit-”
 
 “It’s not that easy. Don’t do yourself a disservice and expect too much.”
 
@@ -345,7 +345,7 @@ Brian sighed. He didn’t look any happier.
 
 “Yeah.”
 
-“So it isn’t just about me trying to adjust. Christ, it’s me having my world turned upside down. It’s others protecting me, others helping me, others covering me in a fight, others taking charge. Aisha’s the one fixing things for me. And you-“
+“So it isn’t just about me trying to adjust. Christ, it’s me having my world turned upside down. It’s others protecting me, others helping me, others covering me in a fight, others taking charge. Aisha’s the one fixing things for me. And you-”
 
 “Me?”
 

@@ -242,7 +242,7 @@ I maintained the pressure, an indiscriminate attack that Calvert couldn’t nece
 
 “#emph[I’m pulling your pins next.]”
 
-“#emph[Crawl up your asshole and leave you some tapeworms.]#emph[“]
+“#emph[Crawl up your asshole and leave you some tapeworms.]#emph[”]
 
 “#emph[I’m behind you.]”
 
@@ -305,7 +305,7 @@ I found the right key and started up the truck.
 
 I’d turned sixteen without realizing it, not long ago. It was fitting that I’d be teaching myself how to drive right about now.
 
-Driving slowly so I wouldn’t call too much attention to the fact that I barely knew what I was doing, I pulled away from the scene.
+#before-break[Driving slowly so I wouldn’t call too much attention to the fact that I barely knew what I was doing, I pulled away from the scene.]
 
 #scenebreak()
 

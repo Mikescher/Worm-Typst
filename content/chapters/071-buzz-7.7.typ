@@ -131,7 +131,7 @@ I winced.
 
 “Later then. Take care of yourself, Skitter” Lisa hung up.
 
-Brian held up the needle and thread, “Let me apologize in advance.”
+#before-break[Brian held up the needle and thread, “Let me apologize in advance.”]
 
 #scenebreak()
 
