@@ -4,5 +4,6 @@
   {"file": "skyline-c-hafen.svg", "title": "C · Hafenstadt", "note": "Brockton Bay: Containerkräne, Silos, Riesenrad, dazu eine Hängebrücke über die Bucht mit Wrack und Leuchtturm."},
   {"file": "skyline-d-hochhaeuser.svg", "title": "D · Hochhäuser", "note": "Dichte Innenstadt mit gestuften Türmen und Fensterbändern, am hellsten erleuchtet."},
   {"file": "skyline-e-nebel.svg", "title": "E · Hafen im Nebel", "note": "Die Hafenstadt mit Dunst zwischen den Reihen und wenigen, größeren Häusern. Am ruhigsten."},
-  {"file": "skyline-f-scherenschnitt.svg", "title": "F · Scherenschnitt", "note": "Fast nur Umrisse, kaum Lichter. In der Bucht stehen die Bohrinsel der Protectorate unter ihrem Kraftfeld und ein gestrandeter Frachter."}
+  {"file": "skyline-f-scherenschnitt.svg", "title": "F · Scherenschnitt", "note": "Fast nur Umrisse, kaum Lichter. In der Bucht stehen die Bohrinsel der Protectorate unter ihrem Kraftfeld und ein gestrandeter Frachter."},
+  {"file": "../skyline-night-panorama.svg", "title": "Vorherige Skyline", "note": "Die Fassung mit den gewürfelten Fenstern."}
 ]

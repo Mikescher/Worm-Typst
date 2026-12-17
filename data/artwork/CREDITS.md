@@ -171,4 +171,4 @@ Two tall front candidates also fit the 1:2.1 shape of spines 6-8: `front/mutated
 
 ## Skyline
 
-`textures/skyline-night-panorama.svg` is drawn by `tools/make_skyline.py`. `textures/skyline-variants/` is drawn by `tools/skyline_variants.py`. `generated/skyline/` holds unused strips made with `gpt-image-2.6-sunburst`; `panorama.webp` is joined from flat-hill, flat-docks, flat-downtown, flat-1 and flat-market.
+`textures/skyline-variants/` is drawn by `tools/make_skyline.py`; `textures/skyline-night-panorama.svg` is an unused earlier one. `generated/skyline/` holds unused strips made with `gpt-image-2.6-sunburst`; `panorama.webp` is joined from flat-hill, flat-docks, flat-downtown, flat-1 and flat-market.
