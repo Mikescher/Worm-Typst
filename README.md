@@ -64,7 +64,7 @@ figure and all positions. Sources are listed in `data/artwork/CREDITS.md`.
 The subject of a front picture reaches over the frame where `front-cutout`, a black and
 white mask of the same size, is white. A new front picture needs a new mask (made with
 [rembg](https://github.com/danielgatis/rembg), model `birefnet-general`) or none at all.
-The skyline is joined from generated strips by `tools/join_skyline.py`.
+`tools/make_skyline.py` draws the skyline; another seed gives another city.
 `tools/generate_art.py` buys new pictures from the OpenAI image API (about 30 USD per
 million output tokens) and reads the key from `OPENAI_API_KEY` or the git-ignored
 `out/openai.key`.
