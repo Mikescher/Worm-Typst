@@ -20,9 +20,11 @@ For personal use only – not for sale or distribution.
 | `cover.toml`             | cover design parameters (fonts, sizes, positions)                |
 | `printers.toml`          | trim size, margins, bleed and spine width per print service      |
 | `template/`              | Typst templates: `interior.typ`, `cover.typ`, `markup.typ`       |
-| `tools/`                 | `html2typ.py` (converter) and `build.py`                         |
+| `tools/`                 | converter, build, decision page and picture generator            |
 | `fonts/`                 | fonts used (all SIL OFL)                                         |
-| `data/`                  | artwork, textures and reference material                         |
+| `data/`                  | artwork, textures and reference material; unused pictures stay   |
+| `options/`               | blurbs and epigraphs to choose from, shown on the decision page  |
+| `docs/`                  | print service research, Lulu projects, decision page             |
 
 ## Build
 
@@ -52,7 +54,16 @@ typst compile --root . --font-path fonts --input volume=1 --input guides=true \
 `docs/art-overview/index.html` shows every cover picture, emblem, blurb, epigraph,
 divider and spine figure that can be chosen, with the current state of the books
 preselected. Open it in a browser; it needs no server and no network.
-`tools/art_overview.py` regenerates it.
+`tools/art_overview.py` regenerates it, and also writes a version for hosting to
+`out/art-overview/`.
+
+## Artwork
+
+`book.toml` sets the pictures, emblem and blurb of each volume, `cover.toml` the spine
+figure and all positions. Sources are listed in `data/artwork/CREDITS.md`.
+`tools/generate_art.py` buys new pictures from the OpenAI image API (about 30 USD per
+million output tokens) and reads the key from `OPENAI_API_KEY` or the git-ignored
+`out/openai.key`.
 
 ## Volumes
 
@@ -70,7 +81,8 @@ preselected. Open it in a browser; it needs no server and no network.
 ## Printing
 
 See [docs/printing-research.md](docs/printing-research.md) for the comparison of Lulu,
-epubli and others. The profile in `book.toml` (`layout.printer`) selects trim size,
+epubli and others, and [docs/lulu.md](docs/lulu.md) for the Lulu projects, their settings
+and how to upload a changed volume. The profile in `book.toml` (`layout.printer`) selects trim size,
 margins and cover geometry from `printers.toml`:
 
 | Profile                     | Trim         | Cover upload | Spine                       |
