@@ -298,9 +298,9 @@ def main():
         png.unlink()
 
     skyline = design["panorama"]["skyline"]
-    skylines = [{"path": skyline, "title": "Jetzige Skyline", "note": ""}]
     folder = ART / "textures" / "skyline-variants"
-    skylines += [v | {"path": str((folder / v["file"]).relative_to(ROOT))} for v in read_json(folder / "index.json", [])]
+    skylines = [v | {"path": str((folder / v["file"]).resolve().relative_to(ROOT))} for v in read_json(folder / "index.json", [])]
+    skylines.sort(key=lambda v: v["path"] != skyline)  # the page marks the first one as the current one
 
     def skyline_row(job):
         i, v = job
