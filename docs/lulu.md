@@ -5,16 +5,16 @@ One project per volume at <https://www.lulu.com/account/projects>, goal "Print Y
 
 | Book | Project ID | Pages | Spine    | Cover (mm)      | Print cost |
 |------|------------|-------|----------|-----------------|------------|
-| I    | `yv4g8qd`  | 616   | 42.88 mm | 392.13 × 273.05 | 20.89 EUR  |
-| II   | `45z8qwy`  | 522   | 36.53 mm | 385.78 × 273.05 | 19.07 EUR  |
-| III  | `w4n7rdg`  | 504   | 36.53 mm | 385.78 × 273.05 | 18.73 EUR  |
-| IV   | `gjed27v`  | 598   | 41.28 mm | 390.52 × 273.05 | 20.54 EUR  |
-| V    | `w4n7rmg`  | 508   | 36.53 mm | 385.78 × 273.05 | 18.80 EUR  |
-| VI   | `p6z57vq`  | 598   | 41.28 mm | 390.52 × 273.05 | 20.54 EUR  |
-| VII  | `w4n7rpg`  | 526   | 36.53 mm | 385.78 × 273.05 | 19.15 EUR  |
-| VIII | `7k28e7m`  | 644   | 44.45 mm | 393.70 × 273.05 | 21.43 EUR  |
+| I    | `yv4g8qd`  | 626   | 42.88 mm | 392.13 × 273.05 | 21.08 EUR  |
+| II   | `45z8qwy`  | 536   | 38.10 mm | 387.35 × 273.05 | 19.34 EUR  |
+| III  | `w4n7rdg`  | 516   | 36.53 mm | 385.78 × 273.05 | 18.96 EUR  |
+| IV   | `gjed27v`  | 612   | 42.88 mm | 392.13 × 273.05 | 20.81 EUR  |
+| V    | `w4n7rmg`  | 522   | 36.53 mm | 385.78 × 273.05 | 19.07 EUR  |
+| VI   | `p6z57vq`  | 614   | 42.88 mm | 392.13 × 273.05 | 20.85 EUR  |
+| VII  | `w4n7rpg`  | 540   | 38.10 mm | 387.35 × 273.05 | 19.42 EUR  |
+| VIII | `7k28e7m`  | 658   | 44.45 mm | 393.70 × 273.05 | 21.70 EUR  |
 
-Spine, cover size and cost are Lulu's figures (December 2026, 159.15 EUR in total, without
+Spine, cover size and cost are Lulu's figures (December 2026, 161.23 EUR in total, without
 shipping).
 
 Settings, the same for all: language English, category Fiction, US Trade 6×9 in, Standard
@@ -32,6 +32,9 @@ Black & White, 60# Cream — Uncoated, Hardcover Case Wrap, Matte, own cover upl
 
 *Review* ends with a button "Confirm and Publish", also for print-only projects. Nothing is
 ordered before that.
+
+The notice about a missing full bleed on the interior can be ignored: nothing on the pages
+reaches the edge.
 
 ## Margins
 
