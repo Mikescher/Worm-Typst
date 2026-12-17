@@ -19,6 +19,7 @@
 #let mm(x) = x * 1mm
 
 #let serif = "EB Garamond"
+#let emoji = (name: "Noto Emoji", covers: regex("[\u{1F600}-\u{1F64F}]"))
 #let display = "Cinzel"
 #let roman(n) = numbering("I", n)
 #let spaced = cfg.layout.paragraph-style == "spaced"
@@ -28,7 +29,7 @@
   author: cfg.book.author,
 )
 
-#set text(font: serif, size: eval(cfg.layout.font-size), lang: "en", region: "US", number-type: "old-style")
+#set text(font: (serif, emoji), size: eval(cfg.layout.font-size), lang: "en", region: "US", number-type: "old-style")
 #set par(
   justify: true,
   leading: 0.62em,
@@ -93,7 +94,12 @@
 #show heading.where(level: 2): it => {
   pagebreak(weak: true)
   v(0.5em)
-  align(center, text(font: serif, weight: 700, size: 1.75em, number-type: "lining", it.body))
+  // the longest titles are a little wider than the line: make them smaller instead of breaking them
+  layout(size => {
+    let title(s) = text(font: serif, weight: 700, size: s, number-type: "lining", it.body)
+    let width = measure(title(1.75em)).width
+    align(center, title(1.75em * calc.min(1, size.width / width)))
+  })
   v(-0.35em)
   line(length: 100%, stroke: 0.6pt)
   v(0.8em)
