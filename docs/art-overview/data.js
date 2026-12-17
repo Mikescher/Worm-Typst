@@ -2,12 +2,12 @@ window.DATA = {
  "printer": "Lulu Hardcover Casewrap, US Trade 6×9 in",
  "boxes": {
   "front": [
-   140.8,
-   223.3
+   136.8,
+   170.0
   ],
   "back": [
-   140.8,
-   88.0
+   136.8,
+   85.0
   ]
  },
  "book": {
@@ -29,11 +29,11 @@ window.DATA = {
      1940,
      3104
     ],
-    "dpi": 350,
+    "dpi": 360,
     "zoom": 1.0,
     "focus": [
      0.5,
-     0.5
+     0.799
     ]
    },
    "back": {
@@ -43,7 +43,7 @@ window.DATA = {
      1664,
      1040
     ],
-    "dpi": 300,
+    "dpi": 309,
     "zoom": 1.0,
     "focus": [
      0.5,
@@ -67,11 +67,11 @@ window.DATA = {
      1664,
      2640
     ],
-    "dpi": 300,
+    "dpi": 309,
     "zoom": 1.0,
     "focus": [
      0.5,
-     0.5
+     0.447
     ]
    },
    "back": {
@@ -81,7 +81,7 @@ window.DATA = {
      1664,
      1040
     ],
-    "dpi": 300,
+    "dpi": 309,
     "zoom": 1.0,
     "focus": [
      0.5,
@@ -105,11 +105,11 @@ window.DATA = {
      1664,
      2640
     ],
-    "dpi": 300,
-    "zoom": 1.0,
+    "dpi": 276,
+    "zoom": 1.12,
     "focus": [
-     0.5,
-     0.5
+     0.622,
+     0.11
     ]
    },
    "back": {
@@ -119,7 +119,7 @@ window.DATA = {
      1664,
      1040
     ],
-    "dpi": 300,
+    "dpi": 309,
     "zoom": 1.0,
     "focus": [
      0.5,
@@ -143,11 +143,11 @@ window.DATA = {
      1664,
      2640
     ],
-    "dpi": 300,
+    "dpi": 309,
     "zoom": 1.0,
     "focus": [
      0.5,
-     0.5
+     0.213
     ]
    },
    "back": {
@@ -157,7 +157,7 @@ window.DATA = {
      1664,
      1040
     ],
-    "dpi": 300,
+    "dpi": 309,
     "zoom": 1.0,
     "focus": [
      0.5,
@@ -181,11 +181,11 @@ window.DATA = {
      1664,
      2640
     ],
-    "dpi": 300,
-    "zoom": 1.0,
+    "dpi": 262,
+    "zoom": 1.18,
     "focus": [
-     0.5,
-     0.5
+     0,
+     0
     ]
    },
    "back": {
@@ -195,7 +195,7 @@ window.DATA = {
      1664,
      1040
     ],
-    "dpi": 300,
+    "dpi": 309,
     "zoom": 1.0,
     "focus": [
      0.5,
@@ -219,11 +219,11 @@ window.DATA = {
      1664,
      2640
     ],
-    "dpi": 300,
+    "dpi": 309,
     "zoom": 1.0,
     "focus": [
      0.5,
-     0.5
+     0.362
     ]
    },
    "back": {
@@ -233,7 +233,7 @@ window.DATA = {
      1664,
      1040
     ],
-    "dpi": 300,
+    "dpi": 309,
     "zoom": 1.0,
     "focus": [
      0.5,
@@ -257,11 +257,11 @@ window.DATA = {
      1664,
      2640
     ],
-    "dpi": 300,
+    "dpi": 309,
     "zoom": 1.0,
     "focus": [
      0.5,
-     0.5
+     0.298
     ]
    },
    "back": {
@@ -271,7 +271,7 @@ window.DATA = {
      1664,
      1040
     ],
-    "dpi": 300,
+    "dpi": 309,
     "zoom": 1.0,
     "focus": [
      0.5,
@@ -295,11 +295,11 @@ window.DATA = {
      1664,
      2640
     ],
-    "dpi": 300,
+    "dpi": 309,
     "zoom": 1.0,
     "focus": [
      0.5,
-     0.5
+     0.341
     ]
    },
    "back": {
@@ -309,7 +309,7 @@ window.DATA = {
      1664,
      1040
     ],
-    "dpi": 300,
+    "dpi": 309,
     "zoom": 1.0,
     "focus": [
      0.5,
@@ -384,16 +384,44 @@ window.DATA = {
    "img": "spines-7"
   }
  ],
+ "before": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "matter": [
+  "page-3-1",
+  "page-3-3",
+  "page-3-6",
+  "page-3-506",
+  "page-3-507",
+  "page-3-5",
+  "page-3-2",
+  "page-3-7",
+  "page-3-508",
+  "page-3-4",
+  "page-3-505",
+  "page-8-646",
+  "page-8-647",
+  "page-8-648",
+  "page-8-645"
+ ],
+ "dossier": false,
  "divider": "data/artwork/divider/d4-motte.svg",
  "pages": {
-  "1": 616,
-  "2": 522,
-  "3": 504,
-  "4": 598,
-  "5": 508,
-  "6": 598,
-  "7": 526,
-  "8": 644
+  "1": 620,
+  "2": 528,
+  "3": 508,
+  "4": 604,
+  "5": 512,
+  "6": 604,
+  "7": 530,
+  "8": 648
  },
  "spineWidths": {
   "1": 42.862,
@@ -402,7 +430,7 @@ window.DATA = {
   "4": 41.275,
   "5": 36.513,
   "6": 41.275,
-  "7": 36.513,
+  "7": 38.1,
   "8": 44.45
  },
  "generated": [
@@ -419,8 +447,8 @@ window.DATA = {
    "note": "Original von ariirf, nur umgefärbt",
    "variant": true,
    "dpi": {
-    "front": 350,
-    "back": 350
+    "front": 360,
+    "back": 360
    }
   },
   {
@@ -436,8 +464,8 @@ window.DATA = {
    "note": "Nach dem Bild von ariirf",
    "variant": true,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -453,8 +481,8 @@ window.DATA = {
    "note": "Nach dem Bild von ariirf",
    "variant": true,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -470,8 +498,8 @@ window.DATA = {
    "note": "Nach dem Bild von ariirf",
    "variant": true,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -487,8 +515,8 @@ window.DATA = {
    "note": "Nach dem Bild von ariirf",
    "variant": true,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -504,8 +532,8 @@ window.DATA = {
    "note": "Nach dem Bild von ariirf",
    "variant": true,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -521,8 +549,8 @@ window.DATA = {
    "note": "Nach dem Bild von ariirf",
    "variant": true,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -538,8 +566,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -555,8 +583,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -572,8 +600,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -589,8 +617,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -606,8 +634,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -623,8 +651,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -640,8 +668,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -657,8 +685,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -674,8 +702,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -691,8 +719,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -708,8 +736,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -725,8 +753,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -742,8 +770,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -759,8 +787,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -776,8 +804,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -793,8 +821,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -810,8 +838,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -827,8 +855,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -844,8 +872,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -861,8 +889,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -878,8 +906,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -895,8 +923,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -912,8 +940,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -929,8 +957,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -946,8 +974,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -963,8 +991,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -980,8 +1008,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -997,8 +1025,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1014,8 +1042,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1031,8 +1059,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -1048,8 +1076,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1065,8 +1093,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1082,8 +1110,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1099,8 +1127,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1116,8 +1144,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -1133,8 +1161,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1150,8 +1178,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1167,8 +1195,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1184,8 +1212,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1201,8 +1229,8 @@ window.DATA = {
    "note": "Mit Figuren aus Worm",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -1218,8 +1246,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1235,8 +1263,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1252,8 +1280,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1269,8 +1297,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1286,8 +1314,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1303,8 +1331,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1320,8 +1348,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -1337,8 +1365,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -1354,8 +1382,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -1371,8 +1399,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -1388,8 +1416,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1405,8 +1433,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1422,8 +1450,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1439,8 +1467,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1456,8 +1484,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1473,8 +1501,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1490,8 +1518,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -1507,8 +1535,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -1524,8 +1552,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -1541,8 +1569,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -1558,8 +1586,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1575,8 +1603,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1592,8 +1620,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1609,8 +1637,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1626,8 +1654,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1643,8 +1671,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1660,8 +1688,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -1677,8 +1705,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -1694,8 +1722,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -1711,8 +1739,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -1728,8 +1756,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1745,8 +1773,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1762,8 +1790,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1779,8 +1807,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1796,8 +1824,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1813,8 +1841,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1830,8 +1858,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -1847,8 +1875,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -1864,8 +1892,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -1881,8 +1909,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -1898,8 +1926,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1915,8 +1943,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1932,8 +1960,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1949,8 +1977,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1966,8 +1994,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -1983,8 +2011,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2000,8 +2028,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -2017,8 +2045,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -2034,8 +2062,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -2051,8 +2079,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -2068,8 +2096,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2085,8 +2113,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2102,8 +2130,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2119,8 +2147,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2136,8 +2164,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2153,8 +2181,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2170,8 +2198,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -2187,8 +2215,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -2204,8 +2232,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -2221,8 +2249,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -2238,8 +2266,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2255,8 +2283,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2272,8 +2300,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2289,8 +2317,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2306,8 +2334,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2323,8 +2351,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2340,8 +2368,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -2357,8 +2385,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -2374,8 +2402,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -2391,8 +2419,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -2408,8 +2436,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2425,8 +2453,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2442,8 +2470,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2459,8 +2487,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2476,8 +2504,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2493,8 +2521,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2510,8 +2538,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -2527,8 +2555,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -2544,8 +2572,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -2561,8 +2589,8 @@ window.DATA = {
    "note": "",
    "variant": false,
    "dpi": {
-    "front": 118,
-    "back": 300
+    "front": 155,
+    "back": 309
    }
   },
   {
@@ -2578,8 +2606,8 @@ window.DATA = {
    "note": "Mit frei erfundener Figur",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2595,8 +2623,8 @@ window.DATA = {
    "note": "Mit frei erfundener Figur",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2612,8 +2640,8 @@ window.DATA = {
    "note": "Mit frei erfundener Figur",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2629,8 +2657,8 @@ window.DATA = {
    "note": "Mit frei erfundener Figur",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2646,8 +2674,8 @@ window.DATA = {
    "note": "Mit frei erfundener Figur",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2663,8 +2691,8 @@ window.DATA = {
    "note": "Mit frei erfundener Figur",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2680,8 +2708,8 @@ window.DATA = {
    "note": "Mit frei erfundener Figur",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2697,8 +2725,8 @@ window.DATA = {
    "note": "Mit frei erfundener Figur",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2714,8 +2742,8 @@ window.DATA = {
    "note": "Mit frei erfundener Figur",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2731,8 +2759,8 @@ window.DATA = {
    "note": "Mit frei erfundener Figur",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2748,8 +2776,8 @@ window.DATA = {
    "note": "Mit frei erfundener Figur",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2765,8 +2793,8 @@ window.DATA = {
    "note": "Mit frei erfundener Figur",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2782,8 +2810,8 @@ window.DATA = {
    "note": "Mit frei erfundener Figur",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2799,8 +2827,8 @@ window.DATA = {
    "note": "Mit frei erfundener Figur",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2816,8 +2844,8 @@ window.DATA = {
    "note": "Mit frei erfundener Figur",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2833,8 +2861,8 @@ window.DATA = {
    "note": "Mit frei erfundener Figur",
    "variant": false,
    "dpi": {
-    "front": 300,
-    "back": 300
+    "front": 309,
+    "back": 309
    }
   },
   {
@@ -2850,8 +2878,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 350,
-    "back": 350
+    "front": 360,
+    "back": 360
    }
   },
   {
@@ -2867,8 +2895,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 350,
-    "back": 350
+    "front": 360,
+    "back": 360
    }
   },
   {
@@ -2884,8 +2912,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 350,
-    "back": 350
+    "front": 360,
+    "back": 360
    }
   },
   {
@@ -2901,8 +2929,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 350,
-    "back": 350
+    "front": 360,
+    "back": 360
    }
   },
   {
@@ -2918,8 +2946,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 350,
-    "back": 350
+    "front": 360,
+    "back": 360
    }
   },
   {
@@ -2935,8 +2963,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 350,
-    "back": 350
+    "front": 360,
+    "back": 360
    }
   },
   {
@@ -2952,8 +2980,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 350,
-    "back": 350
+    "front": 360,
+    "back": 360
    }
   },
   {
@@ -2969,8 +2997,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 350,
-    "back": 350
+    "front": 360,
+    "back": 360
    }
   },
   {
@@ -2986,8 +3014,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 350,
-    "back": 350
+    "front": 360,
+    "back": 360
    }
   },
   {
@@ -3003,8 +3031,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 350,
-    "back": 350
+    "front": 360,
+    "back": 360
    }
   },
   {
@@ -3020,8 +3048,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 350,
-    "back": 350
+    "front": 360,
+    "back": 360
    }
   },
   {
@@ -3037,8 +3065,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 350,
-    "back": 350
+    "front": 360,
+    "back": 360
    }
   },
   {
@@ -3054,8 +3082,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 350,
-    "back": 350
+    "front": 360,
+    "back": 360
    }
   },
   {
@@ -3071,8 +3099,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 350,
-    "back": 350
+    "front": 360,
+    "back": 360
    }
   },
   {
@@ -3088,8 +3116,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 350,
-    "back": 350
+    "front": 360,
+    "back": 360
    }
   },
   {
@@ -3105,8 +3133,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 350,
-    "back": 350
+    "front": 360,
+    "back": 360
    }
   },
   {
@@ -3122,8 +3150,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 350,
-    "back": 350
+    "front": 360,
+    "back": 360
    }
   },
   {
@@ -3139,8 +3167,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 350,
-    "back": 350
+    "front": 360,
+    "back": 360
    }
   },
   {
@@ -3156,8 +3184,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 350,
-    "back": 350
+    "front": 360,
+    "back": 360
    }
   },
   {
@@ -3173,8 +3201,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 350,
-    "back": 350
+    "front": 360,
+    "back": 360
    }
   },
   {
@@ -3190,8 +3218,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 350,
-    "back": 350
+    "front": 360,
+    "back": 360
    }
   },
   {
@@ -3207,8 +3235,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 138,
-    "back": 349
+    "front": 181,
+    "back": 360
    }
   },
   {
@@ -3224,8 +3252,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 138,
-    "back": 349
+    "front": 181,
+    "back": 360
    }
   },
   {
@@ -3241,8 +3269,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 138,
-    "back": 349
+    "front": 181,
+    "back": 360
    }
   },
   {
@@ -3258,8 +3286,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 138,
-    "back": 349
+    "front": 181,
+    "back": 360
    }
   },
   {
@@ -3275,8 +3303,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 138,
-    "back": 349
+    "front": 181,
+    "back": 360
    }
   },
   {
@@ -3292,8 +3320,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 138,
-    "back": 349
+    "front": 181,
+    "back": 360
    }
   },
   {
@@ -3309,8 +3337,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 138,
-    "back": 349
+    "front": 181,
+    "back": 360
    }
   },
   {
@@ -3326,8 +3354,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 138,
-    "back": 349
+    "front": 181,
+    "back": 360
    }
   },
   {
@@ -3343,8 +3371,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 138,
-    "back": 349
+    "front": 181,
+    "back": 360
    }
   },
   {
@@ -3360,8 +3388,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 138,
-    "back": 349
+    "front": 181,
+    "back": 360
    }
   },
   {
@@ -3377,8 +3405,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 138,
-    "back": 349
+    "front": 181,
+    "back": 360
    }
   },
   {
@@ -3394,8 +3422,8 @@ window.DATA = {
    "note": "Lokal erzeugte Fassung, härterer Pinselstrich",
    "variant": false,
    "dpi": {
-    "front": 138,
-    "back": 349
+    "front": 181,
+    "back": 360
    }
   }
  ],
@@ -3408,8 +3436,8 @@ window.DATA = {
     3048
    ],
    "dpi": {
-    "front": 347,
-    "back": 390
+    "front": 401,
+    "back": 401
    }
   },
   {
@@ -3420,8 +3448,8 @@ window.DATA = {
     3104
    ],
    "dpi": {
-    "front": 350,
-    "back": 350
+    "front": 360,
+    "back": 360
    }
   },
   {
@@ -3432,8 +3460,8 @@ window.DATA = {
     3104
    ],
    "dpi": {
-    "front": 350,
-    "back": 350
+    "front": 360,
+    "back": 360
    }
   },
   {
@@ -3444,8 +3472,8 @@ window.DATA = {
     3077
    ],
    "dpi": {
-    "front": 350,
-    "back": 425
+    "front": 438,
+    "back": 438
    }
   },
   {
@@ -3456,8 +3484,8 @@ window.DATA = {
     3077
    ],
    "dpi": {
-    "front": 350,
-    "back": 425
+    "front": 438,
+    "back": 438
    }
   },
   {
@@ -3468,8 +3496,8 @@ window.DATA = {
     3077
    ],
    "dpi": {
-    "front": 350,
-    "back": 437
+    "front": 449,
+    "back": 449
    }
   },
   {
@@ -3480,8 +3508,8 @@ window.DATA = {
     3077
    ],
    "dpi": {
-    "front": 350,
-    "back": 487
+    "front": 460,
+    "back": 501
    }
   },
   {
@@ -3492,8 +3520,8 @@ window.DATA = {
     1373
    ],
    "dpi": {
-    "front": 156,
-    "back": 350
+    "front": 205,
+    "back": 360
    }
   }
  ],
@@ -5299,8 +5327,8 @@ window.DATA = {
     1823,
     2990
    ],
-   "dpiFront": 329,
-   "dpiBack": 329,
+   "dpiFront": 339,
+   "dpiBack": 339,
    "thumb": "data/artwork/sgcassidy/taylor-hebert-vector.png"
   },
   {
@@ -5316,8 +5344,8 @@ window.DATA = {
     1200,
     1920
    ],
-   "dpiFront": 217,
-   "dpiBack": 217,
+   "dpiFront": 223,
+   "dpiBack": 223,
    "thumb": "data/artwork/ariirf/skitter.jpg"
   },
   {
@@ -5333,8 +5361,8 @@ window.DATA = {
     3840,
     1927
    ],
-   "dpiFront": 219,
-   "dpiBack": 556,
+   "dpiFront": 288,
+   "dpiBack": 576,
    "thumb": "data/artwork/zearoe/gestation-1-01-washroom.jpg"
   },
   {
@@ -5350,8 +5378,8 @@ window.DATA = {
     1668,
     2724
    ],
-   "dpiFront": 301,
-   "dpiBack": 301,
+   "dpiFront": 310,
+   "dpiBack": 310,
    "thumb": "data/artwork/TisItheGreatNoodle/glory-girl.jpg"
   },
   {
@@ -5367,8 +5395,8 @@ window.DATA = {
     1920,
     1080
    ],
-   "dpiFront": 123,
-   "dpiBack": 312,
+   "dpiFront": 161,
+   "dpiBack": 323,
    "thumb": "data/artwork/GrahamasaurusRex/glory-girl-wip.png"
   },
   {
@@ -5384,8 +5412,8 @@ window.DATA = {
     540,
     762
    ],
-   "dpiFront": 87,
-   "dpiBack": 97,
+   "dpiFront": 100,
+   "dpiBack": 100,
    "thumb": "data/artwork/aerryi/green-eyes.png"
   },
   {
@@ -5401,8 +5429,8 @@ window.DATA = {
     2336,
     1230
    ],
-   "dpiFront": 140,
-   "dpiBack": 355,
+   "dpiFront": 184,
+   "dpiBack": 368,
    "thumb": "data/artwork/CyrixDrawsStuff/ward-cast-poster.jpg"
   },
   {
@@ -5418,8 +5446,8 @@ window.DATA = {
     3281,
     4161
    ],
-   "dpiFront": 473,
-   "dpiBack": 592,
+   "dpiFront": 609,
+   "dpiBack": 609,
    "thumb": "data/artwork/TisItheGreatNoodle/sveta-redraw.jpg"
   },
   {
@@ -5435,8 +5463,8 @@ window.DATA = {
     2214,
     1681
    ],
-   "dpiFront": 191,
-   "dpiBack": 400,
+   "dpiFront": 251,
+   "dpiBack": 411,
    "thumb": "data/artwork/AffectionateView1094/snare-arc13-claw-machine.jpg"
   },
   {
@@ -5452,8 +5480,8 @@ window.DATA = {
     850,
     1110
    ],
-   "dpiFront": 126,
-   "dpiBack": 153,
+   "dpiFront": 158,
+   "dpiBack": 158,
    "thumb": "data/worm___endbringer_behemoth_by_sandara-d9n1huj.jpg"
   },
   {
@@ -5469,8 +5497,8 @@ window.DATA = {
     1920,
     1080
    ],
-   "dpiFront": 123,
-   "dpiBack": 312,
+   "dpiFront": 161,
+   "dpiBack": 323,
    "thumb": "data/artwork/Erwidze/brockton-bay-before.jpg"
   },
   {
@@ -5486,8 +5514,8 @@ window.DATA = {
     5668,
     3362
    ],
-   "dpiFront": 382,
-   "dpiBack": 970,
+   "dpiFront": 502,
+   "dpiBack": 1005,
    "thumb": "data/artwork/TisItheGreatNoodle/shatterbird.jpg"
   },
   {
@@ -5503,8 +5531,8 @@ window.DATA = {
     2592,
     1080
    ],
-   "dpiFront": 123,
-   "dpiBack": 312,
+   "dpiFront": 161,
+   "dpiBack": 323,
    "thumb": "data/artwork/zearoe/gestation-1-3-rooftop.jpg"
   },
   {
@@ -5520,8 +5548,8 @@ window.DATA = {
     850,
     1081
    ],
-   "dpiFront": 123,
-   "dpiBack": 153,
+   "dpiFront": 158,
+   "dpiBack": 158,
    "thumb": "data/worm___the_simurgh_by_sandara-d9nzjkl.jpg"
   },
   {
@@ -5537,8 +5565,8 @@ window.DATA = {
     1280,
     906
    ],
-   "dpiFront": 103,
-   "dpiBack": 231,
+   "dpiFront": 135,
+   "dpiBack": 238,
    "thumb": "data/artwork/v-wind/the-simurgh-2025.jpg"
   },
   {
@@ -5554,8 +5582,8 @@ window.DATA = {
     850,
     970
    ],
-   "dpiFront": 110,
-   "dpiBack": 153,
+   "dpiFront": 145,
+   "dpiBack": 158,
    "thumb": "data/worm___taylor_by_sandara-d9kb143.jpg"
   },
   {
@@ -5571,8 +5599,8 @@ window.DATA = {
     1280,
     900
    ],
-   "dpiFront": 102,
-   "dpiBack": 231,
+   "dpiFront": 134,
+   "dpiBack": 238,
    "thumb": "data/artwork/spaghettiandart/taylor-butterflies-wings.jpg"
   },
   {
@@ -5588,8 +5616,8 @@ window.DATA = {
     5333,
     3333
    ],
-   "dpiFront": 379,
-   "dpiBack": 962,
+   "dpiFront": 498,
+   "dpiBack": 991,
    "thumb": "data/artwork/sgcassidy/extra/skitter-wallpaper.png"
   },
   {
@@ -5605,8 +5633,8 @@ window.DATA = {
     4000,
     2500
    ],
-   "dpiFront": 284,
-   "dpiBack": 722,
+   "dpiFront": 374,
+   "dpiBack": 743,
    "thumb": "data/artwork/sgcassidy/extra/grue-wallpaper.png"
   },
   {
@@ -5622,8 +5650,8 @@ window.DATA = {
     3840,
     1927
    ],
-   "dpiFront": 219,
-   "dpiBack": 556,
+   "dpiFront": 288,
+   "dpiBack": 576,
    "thumb": "data/artwork/zearoe/extra/gestation-1-02.jpg"
   },
   {
@@ -5639,8 +5667,8 @@ window.DATA = {
     3840,
     1927
    ],
-   "dpiFront": 219,
-   "dpiBack": 556,
+   "dpiFront": 288,
+   "dpiBack": 576,
    "thumb": "data/artwork/zearoe/extra/undersiders-hideout-pt1.jpg"
   },
   {
@@ -5656,8 +5684,8 @@ window.DATA = {
     5333,
     4000
    ],
-   "dpiFront": 455,
-   "dpiBack": 962,
+   "dpiFront": 598,
+   "dpiBack": 991,
    "thumb": "data/artwork/TisItheGreatNoodle/extra/simurgh.jpg"
   },
   {
@@ -5673,8 +5701,8 @@ window.DATA = {
     3762,
     5570
    ],
-   "dpiFront": 634,
-   "dpiBack": 679,
+   "dpiFront": 699,
+   "dpiBack": 699,
    "thumb": "data/artwork/TisItheGreatNoodle/extra/butcher-xiv.jpg"
   },
   {
@@ -5690,8 +5718,8 @@ window.DATA = {
     3840,
     2150
    ],
-   "dpiFront": 245,
-   "dpiBack": 621,
+   "dpiFront": 321,
+   "dpiBack": 642,
    "thumb": "data/artwork/GrahamasaurusRex/extra/triumvirate.png"
   },
   {
@@ -5707,8 +5735,8 @@ window.DATA = {
     2905,
     1634
    ],
-   "dpiFront": 186,
-   "dpiBack": 472,
+   "dpiFront": 244,
+   "dpiBack": 488,
    "thumb": "data/artwork/GrahamasaurusRex/extra/skitter-movie-poster.png"
   },
   {
@@ -5724,8 +5752,8 @@ window.DATA = {
     600,
     891
    ],
-   "dpiFront": 101,
-   "dpiBack": 108,
+   "dpiFront": 111,
+   "dpiBack": 111,
    "thumb": "data/artwork/aerryi/extra/guts-and-glory.png"
   },
   {
@@ -5741,8 +5769,8 @@ window.DATA = {
     1500,
     1443
    ],
-   "dpiFront": 164,
-   "dpiBack": 271,
+   "dpiFront": 216,
+   "dpiBack": 279,
    "thumb": "data/artwork/aerryi/extra/dragon-defiant.png"
   },
   {
@@ -5758,8 +5786,8 @@ window.DATA = {
     2400,
     1735
    ],
-   "dpiFront": 197,
-   "dpiBack": 433,
+   "dpiFront": 259,
+   "dpiBack": 446,
    "thumb": "data/artwork/CyrixDrawsStuff/extra/weight-of-the-world.jpg"
   },
   {
@@ -5775,8 +5803,8 @@ window.DATA = {
     1732,
     1080
    ],
-   "dpiFront": 123,
-   "dpiBack": 312,
+   "dpiFront": 161,
+   "dpiBack": 322,
    "thumb": "data/artwork/CyrixDrawsStuff/extra/breakthrough.png"
   },
   {
@@ -5792,8 +5820,8 @@ window.DATA = {
     1260,
     1260
    ],
-   "dpiFront": 143,
-   "dpiBack": 227,
+   "dpiFront": 188,
+   "dpiBack": 234,
    "thumb": "data/artwork/AffectionateView1094/extra/bonesaw-apologise-louder.jpg"
   },
   {
@@ -5809,8 +5837,8 @@ window.DATA = {
     1680,
     1779
    ],
-   "dpiFront": 202,
-   "dpiBack": 303,
+   "dpiFront": 266,
+   "dpiBack": 312,
    "thumb": "data/artwork/AffectionateView1094/extra/undersiders-in-the-eyes-of-their-enemies.jpg"
   },
   {
@@ -5826,8 +5854,8 @@ window.DATA = {
     850,
     1122
    ],
-   "dpiFront": 128,
-   "dpiBack": 153,
+   "dpiFront": 158,
+   "dpiBack": 158,
    "thumb": "data/artwork/sandara/extra/endbringer-leviathan.jpg"
   },
   {
@@ -5843,8 +5871,8 @@ window.DATA = {
     1400,
     586
    ],
-   "dpiFront": 67,
-   "dpiBack": 169,
+   "dpiFront": 88,
+   "dpiBack": 175,
    "thumb": "data/artwork/sandara/extra/leviathan-2017.jpg"
   },
   {
@@ -5860,8 +5888,8 @@ window.DATA = {
     1920,
     1080
    ],
-   "dpiFront": 123,
-   "dpiBack": 312,
+   "dpiFront": 161,
+   "dpiBack": 323,
    "thumb": "data/artwork/Erwidze/extra/brockton-bay-after.jpg"
   },
   {
@@ -5877,8 +5905,8 @@ window.DATA = {
     8318,
     5411
    ],
-   "dpiFront": 615,
-   "dpiBack": 1501,
+   "dpiFront": 808,
+   "dpiBack": 1545,
    "thumb": "data/artwork/Erwidze/extra/villains-prt-office.jpg"
   },
   {
@@ -5894,8 +5922,8 @@ window.DATA = {
     1280,
     906
    ],
-   "dpiFront": 103,
-   "dpiBack": 231,
+   "dpiFront": 135,
+   "dpiBack": 238,
    "thumb": "data/artwork/v-wind/extra/simurgh-and-leviathan.jpg"
   },
   {
@@ -5911,8 +5939,8 @@ window.DATA = {
     1280,
     1811
    ],
-   "dpiFront": 206,
-   "dpiBack": 231,
+   "dpiFront": 238,
+   "dpiBack": 238,
    "thumb": "data/artwork/v-wind/extra/taylor-2022.jpg"
   },
   {
@@ -5928,8 +5956,8 @@ window.DATA = {
     1280,
     1748
    ],
-   "dpiFront": 199,
-   "dpiBack": 231,
+   "dpiFront": 238,
+   "dpiBack": 238,
    "thumb": "data/artwork/spaghettiandart/extra/khepri.jpg"
   },
   {
@@ -5945,8 +5973,8 @@ window.DATA = {
     1280,
     1708
    ],
-   "dpiFront": 194,
-   "dpiBack": 231,
+   "dpiFront": 238,
+   "dpiBack": 238,
    "thumb": "data/artwork/spaghettiandart/extra/taylor-weaver-yellow.jpg"
   },
   {
@@ -5962,8 +5990,8 @@ window.DATA = {
     3200,
     5056
    ],
-   "dpiFront": 575,
-   "dpiBack": 577,
+   "dpiFront": 594,
+   "dpiBack": 594,
    "thumb": "data/artwork/alternatives/spine/ghulgecko-skitter.jpg"
   },
   {
@@ -5979,8 +6007,8 @@ window.DATA = {
     3840,
     2160
    ],
-   "dpiFront": 246,
-   "dpiBack": 623,
+   "dpiFront": 323,
+   "dpiBack": 645,
    "thumb": "data/artwork/alternatives/spine/azrael444-skitter-turnaround.jpg"
   },
   {
@@ -5996,8 +6024,8 @@ window.DATA = {
     3840,
     2161
    ],
-   "dpiFront": 246,
-   "dpiBack": 624,
+   "dpiFront": 323,
+   "dpiBack": 646,
    "thumb": "data/artwork/alternatives/spine/azrael444-eidolon-turnaround.jpg"
   },
   {
@@ -6013,8 +6041,8 @@ window.DATA = {
     2690,
     3508
    ],
-   "dpiFront": 399,
-   "dpiBack": 485,
+   "dpiFront": 500,
+   "dpiBack": 500,
    "thumb": "data/artwork/alternatives/spine/ereki-skitter.png"
   },
   {
@@ -6030,8 +6058,8 @@ window.DATA = {
     1280,
     1897
    ],
-   "dpiFront": 216,
-   "dpiBack": 231,
+   "dpiFront": 238,
+   "dpiBack": 238,
    "thumb": "data/artwork/alternatives/spine/terrorus-skitter.png"
   },
   {
@@ -6047,8 +6075,8 @@ window.DATA = {
     1086,
     1942
    ],
-   "dpiFront": 196,
-   "dpiBack": 196,
+   "dpiFront": 202,
+   "dpiBack": 202,
    "thumb": "data/artwork/alternatives/spine/tacovacoaco-bonesaw-halloween.png"
   },
   {
@@ -6064,8 +6092,8 @@ window.DATA = {
     1400,
     2000
    ],
-   "dpiFront": 227,
-   "dpiBack": 253,
+   "dpiFront": 260,
+   "dpiBack": 260,
    "thumb": "data/artwork/alternatives/spine/draidecht-behemoth.jpg"
   },
   {
@@ -6081,8 +6109,8 @@ window.DATA = {
     3400,
     4250
    ],
-   "dpiFront": 483,
-   "dpiBack": 614,
+   "dpiFront": 632,
+   "dpiBack": 632,
    "thumb": "data/artwork/alternatives/front/mikezeddart-skitter.jpg"
   },
   {
@@ -6098,8 +6126,8 @@ window.DATA = {
     3938,
     3063
    ],
-   "dpiFront": 348,
-   "dpiBack": 711,
+   "dpiFront": 458,
+   "dpiBack": 731,
    "thumb": "data/artwork/alternatives/front/artoflariz-skitter.jpg"
   },
   {
@@ -6115,8 +6143,8 @@ window.DATA = {
     4320,
     5400
    ],
-   "dpiFront": 614,
-   "dpiBack": 780,
+   "dpiFront": 802,
+   "dpiBack": 802,
    "thumb": "data/artwork/alternatives/front/treesap0-skitter.jpg"
   },
   {
@@ -6132,8 +6160,8 @@ window.DATA = {
     1457,
     2500
    ],
-   "dpiFront": 263,
-   "dpiBack": 263,
+   "dpiFront": 271,
+   "dpiBack": 271,
    "thumb": "data/artwork/alternatives/front/tayskitter-taylor-bugs.jpg"
   },
   {
@@ -6149,8 +6177,8 @@ window.DATA = {
     1364,
     1719
    ],
-   "dpiFront": 196,
-   "dpiBack": 246,
+   "dpiFront": 253,
+   "dpiBack": 253,
    "thumb": "data/artwork/alternatives/front/codetrillogy-skitter-taylor-comic-cover-textless.jpg"
   },
   {
@@ -6166,8 +6194,8 @@ window.DATA = {
     2448,
     3264
    ],
-   "dpiFront": 371,
-   "dpiBack": 442,
+   "dpiFront": 455,
+   "dpiBack": 455,
    "thumb": "data/artwork/alternatives/front/stefficheneaux-skitter-brockton-bay.jpg"
   },
   {
@@ -6183,8 +6211,8 @@ window.DATA = {
     4000,
     5600
    ],
-   "dpiFront": 637,
-   "dpiBack": 722,
+   "dpiFront": 743,
+   "dpiBack": 743,
    "thumb": "data/artwork/alternatives/front/mikezeddart-taylor-hebert.jpg"
   },
   {
@@ -6200,8 +6228,8 @@ window.DATA = {
     1332,
     2048
    ],
-   "dpiFront": 233,
-   "dpiBack": 240,
+   "dpiFront": 247,
+   "dpiBack": 247,
    "thumb": "data/artwork/alternatives/front/skylarpatridge-idw-worm-0-cover.jpg"
   },
   {
@@ -6217,8 +6245,8 @@ window.DATA = {
     5231,
     4201
    ],
-   "dpiFront": 478,
-   "dpiBack": 944,
+   "dpiFront": 628,
+   "dpiBack": 972,
    "thumb": "data/artwork/alternatives/front/tisithegreatnoodle-bonesaw.jpg"
   },
   {
@@ -6234,8 +6262,8 @@ window.DATA = {
     1522,
     2127
    ],
-   "dpiFront": 242,
-   "dpiBack": 275,
+   "dpiFront": 283,
+   "dpiBack": 283,
    "thumb": "data/artwork/alternatives/front/tisithegreatnoodle-siberian.jpg"
   },
   {
@@ -6251,8 +6279,8 @@ window.DATA = {
     2448,
     3264
    ],
-   "dpiFront": 371,
-   "dpiBack": 442,
+   "dpiFront": 455,
+   "dpiBack": 455,
    "thumb": "data/artwork/alternatives/front/stefficheneaux-jack-bonesaw-brockton-bay.jpg"
   },
   {
@@ -6268,8 +6296,8 @@ window.DATA = {
     1600,
     2165
    ],
-   "dpiFront": 246,
-   "dpiBack": 289,
+   "dpiFront": 297,
+   "dpiBack": 297,
    "thumb": "data/artwork/alternatives/front/respiceposte-jack-slash-wants-you.jpg"
   },
   {
@@ -6285,8 +6313,8 @@ window.DATA = {
     1280,
     3239
    ],
-   "dpiFront": 231,
-   "dpiBack": 231,
+   "dpiFront": 238,
+   "dpiBack": 238,
    "thumb": "data/artwork/alternatives/front/dertodesbote-mannequin.jpg"
   },
   {
@@ -6302,8 +6330,8 @@ window.DATA = {
     2480,
     3508
    ],
-   "dpiFront": 399,
-   "dpiBack": 448,
+   "dpiFront": 461,
+   "dpiBack": 461,
    "thumb": "data/artwork/alternatives/front/joe_duncan-behemoth.jpg"
   },
   {
@@ -6319,8 +6347,8 @@ window.DATA = {
     2000,
     2500
    ],
-   "dpiFront": 284,
-   "dpiBack": 361,
+   "dpiFront": 371,
+   "dpiBack": 371,
    "thumb": "data/artwork/alternatives/front/greenhunternz-leviathan.jpg"
   },
   {
@@ -6336,8 +6364,8 @@ window.DATA = {
     1500,
     2250
    ],
-   "dpiFront": 256,
-   "dpiBack": 271,
+   "dpiFront": 279,
+   "dpiBack": 279,
    "thumb": "data/artwork/alternatives/front/christoefour-endbringers-triptych.jpg"
   },
   {
@@ -6353,8 +6381,8 @@ window.DATA = {
     3840,
     5472
    ],
-   "dpiFront": 622,
-   "dpiBack": 693,
+   "dpiFront": 713,
+   "dpiBack": 713,
    "thumb": "data/artwork/alternatives/front/mikezeddart-triumvirate.jpg"
   },
   {
@@ -6370,8 +6398,8 @@ window.DATA = {
     3000,
     3800
    ],
-   "dpiFront": 432,
-   "dpiBack": 541,
+   "dpiFront": 557,
+   "dpiBack": 557,
    "thumb": "data/artwork/alternatives/front/amouswolf-simurgh.jpg"
   },
   {
@@ -6387,8 +6415,8 @@ window.DATA = {
     3609,
     3171
    ],
-   "dpiFront": 361,
-   "dpiBack": 651,
+   "dpiFront": 474,
+   "dpiBack": 670,
    "thumb": "data/artwork/alternatives/front/zhmurka-simurgh-commission.png"
   },
   {
@@ -6404,8 +6432,8 @@ window.DATA = {
     1600,
     3477
    ],
-   "dpiFront": 289,
-   "dpiBack": 289,
+   "dpiFront": 297,
+   "dpiBack": 297,
    "thumb": "data/artwork/alternatives/front/mutatedeye-simurgh-commission.jpg"
   },
   {
@@ -6421,8 +6449,8 @@ window.DATA = {
     1600,
     2000
    ],
-   "dpiFront": 227,
-   "dpiBack": 289,
+   "dpiFront": 297,
+   "dpiBack": 297,
    "thumb": "data/artwork/alternatives/front/lastcheer-simurgh-in-orbit.png"
   },
   {
@@ -6438,8 +6466,8 @@ window.DATA = {
     1985,
     3037
    ],
-   "dpiFront": 345,
-   "dpiBack": 358,
+   "dpiFront": 369,
+   "dpiBack": 369,
    "thumb": "data/artwork/alternatives/front/seathing-gold-morning-begins.png"
   },
   {
@@ -6455,8 +6483,8 @@ window.DATA = {
     3720,
     5262
    ],
-   "dpiFront": 599,
-   "dpiBack": 671,
+   "dpiFront": 691,
+   "dpiBack": 691,
    "thumb": "data/artwork/alternatives/front/diangu246-scion.png"
   },
   {
@@ -6472,8 +6500,8 @@ window.DATA = {
     4000,
     5000
    ],
-   "dpiFront": 569,
-   "dpiBack": 722,
+   "dpiFront": 743,
+   "dpiBack": 743,
    "thumb": "data/artwork/alternatives/front/mikezeddart-khepri.jpg"
   },
   {
@@ -6489,8 +6517,8 @@ window.DATA = {
     2975,
     3967
    ],
-   "dpiFront": 451,
-   "dpiBack": 537,
+   "dpiFront": 553,
+   "dpiBack": 553,
    "thumb": "data/artwork/alternatives/front/h_lga-golden-morning-portrait.jpg"
   },
   {
@@ -6506,8 +6534,8 @@ window.DATA = {
     2460,
     2438
    ],
-   "dpiFront": 277,
-   "dpiBack": 444,
+   "dpiFront": 364,
+   "dpiBack": 457,
    "thumb": "data/artwork/alternatives/front/h_lga-golden-morning-full.jpg"
   },
   {
@@ -6523,8 +6551,8 @@ window.DATA = {
     4320,
     5400
    ],
-   "dpiFront": 614,
-   "dpiBack": 780,
+   "dpiFront": 802,
+   "dpiBack": 802,
    "thumb": "data/artwork/alternatives/front/treesap0-weaver.jpg"
   },
   {
@@ -6540,8 +6568,8 @@ window.DATA = {
     4320,
     5400
    ],
-   "dpiFront": 614,
-   "dpiBack": 780,
+   "dpiFront": 802,
+   "dpiBack": 802,
    "thumb": "data/artwork/alternatives/front/treesap0-khepri.jpg"
   },
   {
@@ -6557,8 +6585,8 @@ window.DATA = {
     2070,
     2070
    ],
-   "dpiFront": 235,
-   "dpiBack": 374,
+   "dpiFront": 309,
+   "dpiBack": 384,
    "thumb": "data/artwork/alternatives/front/affectionateview1094-golden-morning-chess.jpg"
   },
   {
@@ -6574,8 +6602,8 @@ window.DATA = {
     2000,
     833
    ],
-   "dpiFront": 95,
-   "dpiBack": 240,
+   "dpiFront": 124,
+   "dpiBack": 249,
    "thumb": "data/artwork/alternatives/back/zearoe-battle-at-the-bank.jpg"
   },
   {
@@ -6591,8 +6619,8 @@ window.DATA = {
     2500,
     1406
    ],
-   "dpiFront": 160,
-   "dpiBack": 406,
+   "dpiFront": 210,
+   "dpiBack": 420,
    "thumb": "data/artwork/alternatives/back/zearoe-skitter-princess-of-pestilence.jpg"
   },
   {
@@ -6608,8 +6636,8 @@ window.DATA = {
     5800,
     4000
    ],
-   "dpiFront": 455,
-   "dpiBack": 1047,
+   "dpiFront": 598,
+   "dpiBack": 1077,
    "thumb": "data/artwork/alternatives/back/mikezeddart-undersiders.jpg"
   },
   {
@@ -6625,8 +6653,8 @@ window.DATA = {
     5100,
     3300
    ],
-   "dpiFront": 375,
-   "dpiBack": 920,
+   "dpiFront": 493,
+   "dpiBack": 947,
    "thumb": "data/artwork/alternatives/back/tadpoledraws-undersiders.png"
   },
   {
@@ -6642,8 +6670,8 @@ window.DATA = {
     14032,
     4961
    ],
-   "dpiFront": 564,
-   "dpiBack": 1432,
+   "dpiFront": 741,
+   "dpiBack": 1482,
    "thumb": "data/artwork/alternatives/back/bsart_studios-skitter-regent-warlord-banner.jpg"
   },
   {
@@ -6659,8 +6687,8 @@ window.DATA = {
     5315,
     2362
    ],
-   "dpiFront": 269,
-   "dpiBack": 682,
+   "dpiFront": 353,
+   "dpiBack": 706,
    "thumb": "data/artwork/alternatives/back/bsart_studios-skitter-weaver-face.png"
   },
   {
@@ -6676,8 +6704,8 @@ window.DATA = {
     2000,
     800
    ],
-   "dpiFront": 91,
-   "dpiBack": 231,
+   "dpiFront": 120,
+   "dpiBack": 239,
    "thumb": "data/artwork/alternatives/back/lonsheep-gangs-of-brockton-bay.jpg"
   },
   {
@@ -6693,8 +6721,8 @@ window.DATA = {
     1920,
     1080
    ],
-   "dpiFront": 123,
-   "dpiBack": 312,
+   "dpiFront": 161,
+   "dpiBack": 323,
    "thumb": "data/artwork/alternatives/back/mjzajko-leviathans-wake.png"
   },
   {
@@ -6710,8 +6738,8 @@ window.DATA = {
     7700,
     4000
    ],
-   "dpiFront": 455,
-   "dpiBack": 1155,
+   "dpiFront": 598,
+   "dpiBack": 1195,
    "thumb": "data/artwork/alternatives/back/mikezeddart-slaughterhouse-nine-wip.jpg"
   },
   {
@@ -6727,8 +6755,8 @@ window.DATA = {
     1920,
     920
    ],
-   "dpiFront": 105,
-   "dpiBack": 266,
+   "dpiFront": 137,
+   "dpiBack": 275,
    "thumb": "data/artwork/alternatives/back/cpericardium-slaughterhouse-nine.png"
   },
   {
@@ -6744,8 +6772,8 @@ window.DATA = {
     3840,
     2076
    ],
-   "dpiFront": 236,
-   "dpiBack": 599,
+   "dpiFront": 310,
+   "dpiBack": 620,
    "thumb": "data/artwork/alternatives/back/mikezeddart-end-of-the-line.jpg"
   },
   {
@@ -6761,8 +6789,8 @@ window.DATA = {
     3307,
     1860
    ],
-   "dpiFront": 212,
-   "dpiBack": 537,
+   "dpiFront": 278,
+   "dpiBack": 556,
    "thumb": "data/artwork/alternatives/back/hridr-simurgh.jpg"
   },
   {
@@ -6778,8 +6806,8 @@ window.DATA = {
     4096,
     2160
    ],
-   "dpiFront": 246,
-   "dpiBack": 623,
+   "dpiFront": 323,
+   "dpiBack": 645,
    "thumb": "data/artwork/alternatives/back/elcuervoborracho-simurgh.png"
   },
   {
@@ -6795,8 +6823,8 @@ window.DATA = {
     7680,
     4320
    ],
-   "dpiFront": 491,
-   "dpiBack": 1247,
+   "dpiFront": 645,
+   "dpiBack": 1291,
    "thumb": "data/artwork/alternatives/back/deftcomet27-simurgh-render-violet.jpg"
   },
   {
@@ -6812,8 +6840,8 @@ window.DATA = {
     7680,
     4320
    ],
-   "dpiFront": 491,
-   "dpiBack": 1247,
+   "dpiFront": 645,
+   "dpiBack": 1291,
    "thumb": "data/artwork/alternatives/back/deftcomet27-simurgh-render-orange.jpg"
   },
   {
@@ -6829,8 +6857,8 @@ window.DATA = {
     2500,
     625
    ],
-   "dpiFront": 71,
-   "dpiBack": 180,
+   "dpiFront": 93,
+   "dpiBack": 187,
    "thumb": "data/artwork/alternatives/back/yunyunhakusho-wildbow-patreon-banner.jpg"
   },
   {
@@ -6916,8 +6944,8 @@ window.DATA = {
     4096,
     4096
    ],
-   "dpiFront": 466,
-   "dpiBack": 739,
+   "dpiFront": 612,
+   "dpiBack": 761,
    "thumb": "data/artwork/alternatives/textures/texture-crumpled-paper-light-grey-ambientcg-Paper003.jpg"
   },
   {
@@ -6933,8 +6961,8 @@ window.DATA = {
     4096,
     4096
    ],
-   "dpiFront": 466,
-   "dpiBack": 739,
+   "dpiFront": 612,
+   "dpiBack": 761,
    "thumb": "data/artwork/alternatives/textures/texture-cloudy-plaster-light-grey-ambientcg-Plaster001.jpg"
   },
   {
@@ -6950,8 +6978,8 @@ window.DATA = {
     25677,
     3662
    ],
-   "dpiFront": 417,
-   "dpiBack": 1057,
+   "dpiFront": 547,
+   "dpiBack": 1094,
    "thumb": "data/artwork/textures/skyline-night-midtown-longisland-bw-commons.jpg"
   },
   {
@@ -6967,8 +6995,8 @@ window.DATA = {
     8629,
     1439
    ],
-   "dpiFront": 164,
-   "dpiBack": 415,
+   "dpiFront": 215,
+   "dpiBack": 430,
    "thumb": "data/artwork/textures/skyline-night-manhattan-hudson-commons.jpg"
   },
   {
@@ -6984,8 +7012,8 @@ window.DATA = {
     5617,
     3745
    ],
-   "dpiFront": 426,
-   "dpiBack": 1014,
+   "dpiFront": 560,
+   "dpiBack": 1043,
    "thumb": "data/artwork/textures/skyline-night-frankfurt-cc0-commons.jpg"
   },
   {
@@ -7001,8 +7029,8 @@ window.DATA = {
     8966,
     3285
    ],
-   "dpiFront": 374,
-   "dpiBack": 948,
+   "dpiFront": 491,
+   "dpiBack": 982,
    "thumb": "data/artwork/textures/skyline-night-dallas-cc0-commons.png"
   },
   {
@@ -7018,8 +7046,8 @@ window.DATA = {
     6973,
     4850
    ],
-   "dpiFront": 552,
-   "dpiBack": 1258,
+   "dpiFront": 725,
+   "dpiBack": 1295,
    "thumb": "data/artwork/textures/texture-grey-watercolor-01-pexels.jpg"
   },
   {
@@ -7035,8 +7063,8 @@ window.DATA = {
     4768,
     6936
    ],
-   "dpiFront": 789,
-   "dpiBack": 860,
+   "dpiFront": 886,
+   "dpiBack": 886,
    "thumb": "data/artwork/textures/texture-grey-watercolor-02-pexels.jpg"
   },
   {
@@ -7052,8 +7080,8 @@ window.DATA = {
     4096,
     2048
    ],
-   "dpiFront": 233,
-   "dpiBack": 591,
+   "dpiFront": 306,
+   "dpiBack": 612,
    "thumb": "data/artwork/textures/texture-grey-concrete-ambientcg-concrete034.jpg"
   },
   {
@@ -7069,8 +7097,8 @@ window.DATA = {
     1347,
     2000
    ],
-   "dpiFront": 227,
-   "dpiBack": 243,
+   "dpiFront": 250,
+   "dpiBack": 250,
    "thumb": "data/artwork/symbol/worm-bug-symbol-black-2000.png"
   },
   {
@@ -7114,8 +7142,8 @@ window.DATA = {
     2765,
     2775
    ],
-   "dpiFront": 316,
-   "dpiBack": 499,
+   "dpiFront": 415,
+   "dpiBack": 514,
    "thumb": "data/1gdXAoP.jpg"
   },
   {
@@ -7131,8 +7159,8 @@ window.DATA = {
     375,
     600
    ],
-   "dpiFront": 68,
-   "dpiBack": 68,
+   "dpiFront": 70,
+   "dpiBack": 70,
    "thumb": "data/1nz5zxovuw5z.png"
   },
   {
@@ -7148,8 +7176,8 @@ window.DATA = {
     2000,
     1510
    ],
-   "dpiFront": 172,
-   "dpiBack": 361,
+   "dpiFront": 226,
+   "dpiBack": 371,
    "thumb": "data/2C51j6l.jpg"
   },
   {
@@ -7165,8 +7193,8 @@ window.DATA = {
     1837,
     2775
    ],
-   "dpiFront": 316,
-   "dpiBack": 332,
+   "dpiFront": 341,
+   "dpiBack": 341,
    "thumb": "data/CFMSE4N.png"
   },
   {
@@ -7182,8 +7210,8 @@ window.DATA = {
     1837,
     2775
    ],
-   "dpiFront": 316,
-   "dpiBack": 332,
+   "dpiFront": 341,
+   "dpiBack": 341,
    "thumb": "data/UR5C6o9.png"
   },
   {
@@ -7199,8 +7227,8 @@ window.DATA = {
     938,
     1425
    ],
-   "dpiFront": 162,
-   "dpiBack": 169,
+   "dpiFront": 174,
+   "dpiBack": 174,
    "thumb": "data/Z9KSlxo.jpg"
   },
   {
@@ -7216,8 +7244,8 @@ window.DATA = {
     1838,
     2776
    ],
-   "dpiFront": 316,
-   "dpiBack": 332,
+   "dpiFront": 341,
+   "dpiBack": 341,
    "thumb": "data/cFy0k8h.png"
   },
   {
@@ -7233,8 +7261,8 @@ window.DATA = {
     1050,
     1400
    ],
-   "dpiFront": 159,
-   "dpiBack": 189,
+   "dpiFront": 195,
+   "dpiBack": 195,
    "thumb": "data/es2mrSr.png"
   },
   {
@@ -7250,8 +7278,8 @@ window.DATA = {
     1837,
     2775
    ],
-   "dpiFront": 316,
-   "dpiBack": 332,
+   "dpiFront": 341,
+   "dpiBack": 341,
    "thumb": "data/iZsblXP.jpg"
   },
   {
@@ -7267,8 +7295,8 @@ window.DATA = {
     1838,
     2775
    ],
-   "dpiFront": 316,
-   "dpiBack": 332,
+   "dpiFront": 341,
+   "dpiBack": 341,
    "thumb": "data/no77jcI.png"
   },
   {
@@ -7284,8 +7312,8 @@ window.DATA = {
     1837,
     2775
    ],
-   "dpiFront": 316,
-   "dpiBack": 332,
+   "dpiFront": 341,
+   "dpiBack": 341,
    "thumb": "data/oY6zpJd.png"
   },
   {
@@ -7301,8 +7329,8 @@ window.DATA = {
     938,
     1425
    ],
-   "dpiFront": 162,
-   "dpiBack": 169,
+   "dpiFront": 174,
+   "dpiBack": 174,
    "thumb": "data/r7upMSQ.jpg"
   },
   {
@@ -7318,8 +7346,8 @@ window.DATA = {
     1350,
     664
    ],
-   "dpiFront": 76,
-   "dpiBack": 192,
+   "dpiFront": 99,
+   "dpiBack": 198,
    "thumb": "data/the_undersiders_by_imskeptical-d9cb5ui.jpg"
   },
   {
@@ -7335,8 +7363,8 @@ window.DATA = {
     614,
     870
    ],
-   "dpiFront": 99,
-   "dpiBack": 111,
+   "dpiFront": 114,
+   "dpiBack": 114,
    "thumb": "data/tumblr_n8bigjHH5G1s28h8fo1_640.png"
   },
   {
@@ -7352,8 +7380,8 @@ window.DATA = {
     1837,
     2775
    ],
-   "dpiFront": 316,
-   "dpiBack": 332,
+   "dpiFront": 341,
+   "dpiBack": 341,
    "thumb": "data/wkLM4MY.jpg"
   },
   {
@@ -7369,8 +7397,8 @@ window.DATA = {
     1200,
     727
    ],
-   "dpiFront": 83,
-   "dpiBack": 210,
+   "dpiFront": 109,
+   "dpiBack": 217,
    "thumb": "data/worm___b_b_and__b_by_sandara-d9lqnx0.jpg"
   },
   {
@@ -7386,8 +7414,8 @@ window.DATA = {
     778,
     1027
    ],
-   "dpiFront": 117,
-   "dpiBack": 140,
+   "dpiFront": 145,
+   "dpiBack": 145,
    "thumb": "data/worm___endbringer_leviathan_by_sandara-d9yuupd.jpg"
   },
   {
@@ -7403,8 +7431,8 @@ window.DATA = {
     1600,
     2400
    ],
-   "dpiFront": 273,
-   "dpiBack": 289,
+   "dpiFront": 297,
+   "dpiBack": 297,
    "thumb": "data/worm_cover_by_cactusfantastico-d8ivj4b.png"
   },
   {
@@ -7420,8 +7448,8 @@ window.DATA = {
     2160,
     7535
    ],
-   "dpiFront": 390,
-   "dpiBack": 390,
+   "dpiFront": 401,
+   "dpiBack": 401,
    "thumb": "data/yfr88quzpkz11.jpg"
   },
   {
@@ -7437,8 +7465,8 @@ window.DATA = {
     1838,
     2775
    ],
-   "dpiFront": 316,
-   "dpiBack": 332,
+   "dpiFront": 341,
+   "dpiBack": 341,
    "thumb": "data/zG1Q97j.png"
   },
   {
@@ -7454,8 +7482,8 @@ window.DATA = {
     938,
     1425
    ],
-   "dpiFront": 162,
-   "dpiBack": 169,
+   "dpiFront": 174,
+   "dpiBack": 174,
    "thumb": "data/zJXE2oq.jpg"
   }
  ],
@@ -7477,13 +7505,44 @@ window.DATA = {
  "packs": [],
  "images": {
   "cover-current-1": "img/cover-current-1.webp",
+  "cover-dossier-1": "img/cover-dossier-1.webp",
+  "cover-before-1": "img/cover-before-1.webp",
   "cover-current-2": "img/cover-current-2.webp",
+  "cover-dossier-2": "img/cover-dossier-2.webp",
+  "cover-before-2": "img/cover-before-2.webp",
   "cover-current-3": "img/cover-current-3.webp",
+  "cover-dossier-3": "img/cover-dossier-3.webp",
+  "cover-before-3": "img/cover-before-3.webp",
   "cover-current-4": "img/cover-current-4.webp",
+  "cover-dossier-4": "img/cover-dossier-4.webp",
+  "cover-before-4": "img/cover-before-4.webp",
   "cover-current-5": "img/cover-current-5.webp",
+  "cover-dossier-5": "img/cover-dossier-5.webp",
+  "cover-before-5": "img/cover-before-5.webp",
   "cover-current-6": "img/cover-current-6.webp",
+  "cover-dossier-6": "img/cover-dossier-6.webp",
+  "cover-before-6": "img/cover-before-6.webp",
   "cover-current-7": "img/cover-current-7.webp",
+  "cover-dossier-7": "img/cover-dossier-7.webp",
+  "cover-before-7": "img/cover-before-7.webp",
   "cover-current-8": "img/cover-current-8.webp",
+  "cover-dossier-8": "img/cover-dossier-8.webp",
+  "cover-before-8": "img/cover-before-8.webp",
+  "page-3-1": "img/page-3-1.webp",
+  "page-3-3": "img/page-3-3.webp",
+  "page-3-6": "img/page-3-6.webp",
+  "page-3-506": "img/page-3-506.webp",
+  "page-3-507": "img/page-3-507.webp",
+  "page-3-5": "img/page-3-5.webp",
+  "page-3-2": "img/page-3-2.webp",
+  "page-3-7": "img/page-3-7.webp",
+  "page-3-508": "img/page-3-508.webp",
+  "page-3-4": "img/page-3-4.webp",
+  "page-3-505": "img/page-3-505.webp",
+  "page-8-646": "img/page-8-646.webp",
+  "page-8-647": "img/page-8-647.webp",
+  "page-8-648": "img/page-8-648.webp",
+  "page-8-645": "img/page-8-645.webp",
   "spines-0": "img/spines-0.webp",
   "spines-1": "img/spines-1.webp",
   "spines-2": "img/spines-2.webp",

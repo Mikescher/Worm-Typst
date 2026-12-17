@@ -121,10 +121,9 @@ def collect():
 
 def target_boxes(printer, design):
     panel_w = printer["trim-width"] + printer.get("board-extra-width", 0.0)
-    panel_h = printer["trim-height"] + printer.get("board-extra-height", 0.0)
     fr, bk = design["front"], design["back"]
     return {
-        "front": (panel_w - 2 * fr["art-inset-x"], panel_h - fr["art-inset-top"] - fr["art-inset-bottom"]),
+        "front": (panel_w - 2 * fr["art-inset-x"], fr["art-height"]),
         "back": (panel_w - 2 * bk["art-inset-x"], bk["art-height"]),
     }
 
@@ -134,6 +133,15 @@ def dpi(size, box, zoom=1.0):
         return None
     w, h = size
     return round(25.4 / (max(box[0] / w, box[1] / h) * zoom))
+
+
+def visible_focus(size, box, v, side):
+    """Focus of the crop including front-shift, which moves the picture in mm."""
+    focus = v.get(f"{side}-focus", [0.5, 0.0 if side == "front" else 0.5])
+    shift = v.get(f"{side}-shift", [0, 0])
+    scale = max(box[0] / size[0], box[1] / size[1]) * v.get(f"{side}-zoom", 1.0)
+    extra = [size[i] * scale - box[i] for i in (0, 1)]
+    return [round(min(1, max(0, focus[i] - shift[i] / extra[i])), 3) if extra[i] > 0.1 else focus[i] for i in (0, 1)]
 
 
 def run(args):
@@ -271,9 +279,10 @@ def main():
     covers = CACHE / "covers"
     covers.mkdir(exist_ok=True)
 
-    def cover(n):
-        png = covers / f"current-{n}.png"
-        inputs = {"volume": n, "spines": spines}
+    def cover(job):
+        n, name, extra = job
+        png = covers / f"{name}-{n}.png"
+        inputs = {"volume": n, "spines": spines} | extra
         build.typst("template/cover.typ", png, inputs, extra=["--ppi", "110"])
         run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(png), "-q:v", "82", str(png.with_suffix(".webp"))])
         png.unlink()
@@ -289,11 +298,30 @@ def main():
         run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(png), "-q:v", "85", str(png.with_suffix(".webp"))])
         png.unlink()
 
+    # the pages around the text: front matter and closing pages
+    matter = {3: f"1-7,{pages[3] - 3}-{pages[3]}", 8: f"{pages[8] - 3}-{pages[8]}"}
+
+    def matter_pages(n):
+        for old in covers.glob(f"page-{n}-*"):
+            old.unlink()
+        build.typst("template/interior.typ", covers / f"page-{n}-{{p}}.png", {"volume": n}, extra=["--ppi", "90", "--pages", matter[n]])
+        for png in covers.glob(f"page-{n}-*.png"):
+            run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(png), "-q:v", "85", str(png.with_suffix(".webp"))])
+            png.unlink()
+
     with ThreadPoolExecutor(6) as ex:
-        list(ex.map(cover, pages))
+        list(ex.map(cover, [(n, "current", {"dossier": "false"}) for n in pages] + [(n, "dossier", {"dossier": "true"}) for n in pages]))
+        list(ex.map(matter_pages, matter))
         list(ex.map(spine_row, enumerate(figures)))
     for n in pages:
         files[f"cover-current-{n}"] = covers / f"current-{n}.webp"
+        files[f"cover-dossier-{n}"] = covers / f"dossier-{n}.webp"
+        # covers of an earlier state, put there by hand for a comparison
+        if (CACHE / "before" / f"current-{n}.webp").exists():
+            files[f"cover-before-{n}"] = CACHE / "before" / f"current-{n}.webp"
+    for n in matter:
+        for p in covers.glob(f"page-{n}-*.webp"):
+            files[p.stem] = p
     for i, figure in enumerate(figures):
         figure["img"] = f"spines-{i}"
         files[figure["img"]] = covers / f"spines-{i}.webp"
@@ -331,7 +359,7 @@ def main():
                 "size": size,
                 "dpi": dpi(size, boxes[side], v.get(f"{side}-zoom", 1.0)),
                 "zoom": v.get(f"{side}-zoom", 1.0),
-                "focus": v.get(f"{side}-focus", [0.5, 0.5]),
+                "focus": visible_focus(size, boxes[side], v, side),
             }
         entry["symbol"] = v.get("symbol", cfg["book"]["symbol"])
         image(entry["symbol"])
@@ -350,6 +378,9 @@ def main():
         "book": {"blurb": cfg["book"]["blurb"], "symbol": image(cfg["book"]["symbol"])},
         "volumes": volumes,
         "spines": figures,
+        "before": [n for n in pages if f"cover-before-{n}" in files],
+        "matter": [k for k in files if k.startswith("page-")],
+        "dossier": design["back"]["dossier"],
         "divider": cfg["layout"]["divider"],
         "pages": pages,
         "spineWidths": widths,
