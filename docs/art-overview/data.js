@@ -12,7 +12,7 @@ window.DATA = {
  },
  "book": {
   "blurb": "An introverted teenage girl with an unconventional superpower, Taylor goes out in costume to find escape from a deeply unhappy and frustrated civilian life. Her first attempt at taking down a supervillain sees her mistaken for one, thrusting her into the midst of the local ‘cape’ scene’s politics, unwritten rules, and ambiguous morals. As she risks life and limb, Taylor faces the dilemma of having to do the wrong things for the right reasons.",
-  "symbol": "data/artwork/symbol/worm-bug-symbol-black-2000.png"
+  "symbol": "data/artwork/symbol/worm-bug-symbol-print.svg"
  },
  "volumes": [
   {
@@ -50,7 +50,7 @@ window.DATA = {
      0.5
     ]
    },
-   "symbol": "data/artwork/symbol/worm-bug-symbol-black-2000.png",
+   "symbol": "data/artwork/symbol/worm-bug-symbol-print.svg",
    "blurb": null
   },
   {
@@ -7074,7 +7074,7 @@ window.DATA = {
    "thumb": "data/artwork/symbol/worm-bug-symbol-black-2000.png"
   },
   {
-   "path": "data/artwork/symbol/worm-bug-symbol.svg",
+   "path": "data/artwork/symbol/worm-bug-symbol-print.svg",
    "cat": "texture",
    "artist": "",
    "title": "Worm-Symbol (nachgezeichnet)",
@@ -7082,6 +7082,20 @@ window.DATA = {
    "use": "Rückseite, Arc-Seiten",
    "notes": "",
    "id": "a106",
+   "size": null,
+   "dpiFront": null,
+   "dpiBack": null,
+   "thumb": "data/artwork/symbol/worm-bug-symbol-print.svg"
+  },
+  {
+   "path": "data/artwork/symbol/worm-bug-symbol.svg",
+   "cat": "texture",
+   "artist": "",
+   "title": "Worm-Symbol (nachgezeichnet)",
+   "source": "",
+   "use": "Rückseite, Arc-Seiten",
+   "notes": "",
+   "id": "a107",
    "size": null,
    "dpiFront": null,
    "dpiBack": null,
@@ -7095,7 +7109,7 @@ window.DATA = {
    "source": "",
    "use": "",
    "notes": "ältere Sammlung in data/",
-   "id": "a107",
+   "id": "a108",
    "size": [
     2765,
     2775
@@ -7112,7 +7126,7 @@ window.DATA = {
    "source": "",
    "use": "",
    "notes": "ältere Sammlung in data/",
-   "id": "a108",
+   "id": "a109",
    "size": [
     375,
     600
@@ -7129,7 +7143,7 @@ window.DATA = {
    "source": "",
    "use": "",
    "notes": "ältere Sammlung in data/",
-   "id": "a109",
+   "id": "a110",
    "size": [
     2000,
     1510
@@ -7146,7 +7160,7 @@ window.DATA = {
    "source": "",
    "use": "",
    "notes": "ältere Sammlung in data/",
-   "id": "a110",
+   "id": "a111",
    "size": [
     1837,
     2775
@@ -7163,7 +7177,7 @@ window.DATA = {
    "source": "",
    "use": "",
    "notes": "ältere Sammlung in data/",
-   "id": "a111",
+   "id": "a112",
    "size": [
     1837,
     2775
@@ -7180,7 +7194,7 @@ window.DATA = {
    "source": "",
    "use": "",
    "notes": "ältere Sammlung in data/",
-   "id": "a112",
+   "id": "a113",
    "size": [
     938,
     1425
@@ -7197,7 +7211,7 @@ window.DATA = {
    "source": "",
    "use": "",
    "notes": "ältere Sammlung in data/",
-   "id": "a113",
+   "id": "a114",
    "size": [
     1838,
     2776
@@ -7214,7 +7228,7 @@ window.DATA = {
    "source": "",
    "use": "",
    "notes": "ältere Sammlung in data/",
-   "id": "a114",
+   "id": "a115",
    "size": [
     1050,
     1400
@@ -7231,7 +7245,7 @@ window.DATA = {
    "source": "",
    "use": "",
    "notes": "ältere Sammlung in data/",
-   "id": "a115",
+   "id": "a116",
    "size": [
     1837,
     2775
@@ -7248,7 +7262,7 @@ window.DATA = {
    "source": "",
    "use": "",
    "notes": "ältere Sammlung in data/",
-   "id": "a116",
+   "id": "a117",
    "size": [
     1838,
     2775
@@ -7265,7 +7279,7 @@ window.DATA = {
    "source": "",
    "use": "",
    "notes": "ältere Sammlung in data/",
-   "id": "a117",
+   "id": "a118",
    "size": [
     1837,
     2775
@@ -7282,7 +7296,7 @@ window.DATA = {
    "source": "",
    "use": "",
    "notes": "ältere Sammlung in data/",
-   "id": "a118",
+   "id": "a119",
    "size": [
     938,
     1425
@@ -7299,7 +7313,7 @@ window.DATA = {
    "source": "",
    "use": "",
    "notes": "ältere Sammlung in data/",
-   "id": "a119",
+   "id": "a120",
    "size": [
     1350,
     664
@@ -7316,7 +7330,7 @@ window.DATA = {
    "source": "",
    "use": "",
    "notes": "ältere Sammlung in data/",
-   "id": "a120",
+   "id": "a121",
    "size": [
     614,
     870
@@ -7333,7 +7347,7 @@ window.DATA = {
    "source": "",
    "use": "",
    "notes": "ältere Sammlung in data/",
-   "id": "a121",
+   "id": "a122",
    "size": [
     1837,
     2775
@@ -7350,7 +7364,7 @@ window.DATA = {
    "source": "",
    "use": "",
    "notes": "ältere Sammlung in data/",
-   "id": "a122",
+   "id": "a123",
    "size": [
     1200,
     727
@@ -7367,7 +7381,7 @@ window.DATA = {
    "source": "",
    "use": "",
    "notes": "ältere Sammlung in data/",
-   "id": "a123",
+   "id": "a124",
    "size": [
     778,
     1027
@@ -7384,7 +7398,7 @@ window.DATA = {
    "source": "",
    "use": "",
    "notes": "ältere Sammlung in data/",
-   "id": "a124",
+   "id": "a125",
    "size": [
     1600,
     2400
@@ -7401,7 +7415,7 @@ window.DATA = {
    "source": "",
    "use": "",
    "notes": "ältere Sammlung in data/",
-   "id": "a125",
+   "id": "a126",
    "size": [
     2160,
     7535
@@ -7418,7 +7432,7 @@ window.DATA = {
    "source": "",
    "use": "",
    "notes": "ältere Sammlung in data/",
-   "id": "a126",
+   "id": "a127",
    "size": [
     1838,
     2775
@@ -7435,7 +7449,7 @@ window.DATA = {
    "source": "",
    "use": "",
    "notes": "ältere Sammlung in data/",
-   "id": "a127",
+   "id": "a128",
    "size": [
     938,
     1425
@@ -7768,6 +7782,7 @@ window.DATA = {
   "data/artwork/textures/texture-grey-watercolor-02-pexels.jpg": "img/artwork_textures_texture-grey-watercolor-02-pexels.jpg.webp",
   "data/artwork/textures/texture-grey-concrete-ambientcg-concrete034.jpg": "img/artwork_textures_texture-grey-concrete-ambientcg-concrete034.jpg.webp",
   "data/artwork/symbol/worm-bug-symbol-black-2000.png": "img/artwork_symbol_worm-bug-symbol-black-2000.png.webp",
+  "data/artwork/symbol/worm-bug-symbol-print.svg": "img/artwork_symbol_worm-bug-symbol-print.svg",
   "data/artwork/symbol/worm-bug-symbol.svg": "img/artwork_symbol_worm-bug-symbol.svg",
   "data/1gdXAoP.jpg": "img/1gdXAoP.jpg.webp",
   "data/1nz5zxovuw5z.png": "img/1nz5zxovuw5z.png.webp",
