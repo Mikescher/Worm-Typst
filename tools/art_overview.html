@@ -369,7 +369,7 @@ document.addEventListener('click', async e => {
 });
 
 (async () => {
-  // the copy in docs/ is opened as a local file, where fetch is not allowed
+  // the copy in art-overview/ is opened as a local file, where fetch is not allowed
   const d = window.DATA ?? await (await fetch('data.json')).json();
   for (const [k, src] of Object.entries(d.images ?? {})) IMG.set(k, src);
   $('#printer').textContent = d.printer;

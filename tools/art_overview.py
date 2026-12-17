@@ -4,7 +4,7 @@
 collected images.
 
 Images are bundled as data URIs into packs/*.json, which keeps the number of
-files to publish small. docs/art-overview/ gets the same page with plain image
+files to publish small. art-overview/ gets the same page with plain image
 files; it runs without a server or network: open its index.html in a browser.
 
   tools/art_overview.py            (needs built interiors for the spine widths)
@@ -26,7 +26,7 @@ import build  # noqa: E402
 ROOT = build.ROOT
 ART = ROOT / "data" / "artwork"
 OUT = ROOT / "out" / "art-overview"
-LOCAL = ROOT / "docs" / "art-overview"
+LOCAL = ROOT / "art-overview"
 CACHE = build.OUT / "art-overview-cache"
 THUMBS = CACHE / "img"
 PACK_LIMIT = 2_500_000  # bytes of image data per pack
