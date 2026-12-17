@@ -133,7 +133,7 @@
   #v(2em)
   #set text(size: 8.5pt)
   Typeset by #cfg.book.typeset-by (#cfg.book.typeset-url) with Typst. \
-  Cover art: #vol.art-credits.
+  #cfg.book.art-credits
 
   #if cfg.book.at("publisher-logo", default: "") != "" {
     place(bottom + center, image("/" + cfg.book.publisher-logo, width: 26mm))
