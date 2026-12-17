@@ -164,3 +164,7 @@ Two tall front candidates also fit the 1:2.1 shape of spines 6-8: `front/mutated
 - **Official covers:** Wildbow never published prose cover art for Worm. The IDW comic (2027) covers are the only official art; see the Worm #0 entry above.
 - **Fan prints checked:** the prints in 5fyodl and l8d54y use art already listed (the 3D covers in `data/`, sandara). n20eja uses DaMoonhorse96's art. 1cz1i1h credits its art in the post, and its new sources were downloaded above (TisItheGreatNoodle, dertodesbote, diangu246, mikezeddart).
 - **Duplicate:** A. Irsigler's "Taylor on Atlas" (https://www.artstation.com/artwork/mz94G9) is the same picture as `CyrixDrawsStuff/extra/weight-of-the-world.jpg`, so it was not kept.
+
+## Cutouts
+
+`cutouts/*.png` are masks of the front pictures in `generated/front/` with the same name, made with rembg (`birefnet-general`). `cutouts/bee.png` is cut from `generated/front/v6-watchtower.jpg`.

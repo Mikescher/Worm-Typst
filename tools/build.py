@@ -157,10 +157,9 @@ def check_art(cfg, printer):
     with open(ROOT / "cover.toml", "rb") as f:
         design = tomllib.load(f)
     panel_w = printer["trim-width"] + printer.get("board-extra-width", 0.0)
-    panel_h = printer["trim-height"] + printer.get("board-extra-height", 0.0)
     fr, bk = design["front"], design["back"]
     boxes = {
-        "front": (panel_w - 2 * fr["art-inset-x"], panel_h - fr["art-inset-top"] - fr["art-inset-bottom"]),
+        "front": (panel_w - 2 * fr["art-inset-x"], fr["art-height"]),
         "back": (panel_w - 2 * bk["art-inset-x"], bk["art-height"]),
     }
     for v in cfg["volume"]:

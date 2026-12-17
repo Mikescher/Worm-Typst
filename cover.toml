@@ -3,6 +3,7 @@
 
 background = "data/artwork/textures/texture-grey-watercolor-02-pexels.jpg"
 paper-color = "#f4f4f4"
+accent-color = "#a9660f"     # the light in the pictures, dark enough to read on the paper
 
 [panorama]
 # elements spanning all spines (see template/cover.typ)
@@ -32,29 +33,37 @@ number-size = 17.0
 number-y = 18.0
 
 [front]
-art-inset-x = 9.0
-art-inset-top = 9.0
-art-inset-bottom = 9.0
-fade = 0.28                 # share of the art height that fades to paper at the bottom
+art-inset-x = 11.0
+art-inset-top = 14.0        # the subject reaches into this margin
+art-height = 170.0          # the picture has faded to paper here
+fade = 0.36                 # share of the art height that fades
+series-size = 4.2
+series-bottom = 62.5        # distance of the line's top from the bottom trim edge
 title-font = "Rubik Dirt"
 title-size = 16.0          # cap, shrinks to title-max-width
 title-max-width = 0.8
 title-color = "#1e1e24"
-title-bottom = 35.0         # distance of the title's top from the bottom trim edge
+title-bottom = 54.5         # distance of the title's top from the bottom trim edge
 author-font = "Archivo"
 author-weight = 400
 author-size = 3.6
 author-tracking = 0.12
-author-bottom = 18.0        # distance of the author line's top from the bottom trim edge
+author-bottom = 37.5        # distance of the author line's top from the bottom trim edge
 
 [back]
-art-inset-x = 9.0
-art-inset-top = 9.0
-art-height = 88.0
+art-inset-x = 11.0
+art-inset-top = 14.0
+art-height = 85.0
 symbol-gap = 6.0
 symbol-size = 12.0
-text-inset-x = 14.0
-text-font = "Patrick Hand SC"
-text-size = 15.0
-imprint-bottom = 15.5       # baseline of the last line, level with the author on the front
+text-inset-x = 15.0
+text-font = "EB Garamond"
+text-size = 12.5
+imprint-font = "Archivo"
+imprint-weight = 400
+imprint-size = 3.2
+imprint-tracking = 0.12
+imprint-bottom = 34.5       # baseline of the last line, clear of the skyline
 text-color = "#1e1e24"
+dossier = false             # PRT case file instead of the imprint
+dossier-width = 84.0

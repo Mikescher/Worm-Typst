@@ -51,6 +51,8 @@
 #let spine-x = edge + panel-w
 #let front-x = spine-x + spine
 
+// the PRT case file in place of the imprint on the back
+#let show-dossier = sys.inputs.at("dossier", default: repr(design.back.dossier)) == "true"
 #let show-guides = sys.inputs.at("guides", default: "false") == "true"
 
 #set page(width: total-w, height: total-h, margin: 0pt)
@@ -88,32 +90,12 @@
   }
 }
 
-#let design-white() = rgb(design.paper-color)
-
-#let fade(height, from: top) = rect(
-  width: 100%,
-  height: height,
-  stroke: none,
-  fill: gradient.linear(
-    design-white().transparentize(100%),
-    design-white(),
-    angle: if from == top { 90deg } else { 270deg },
-  ),
-)
-
-
 // ---------------------------------------------------------------- panorama
 // Everything that spans the spines, positioned in panorama coordinates
 // (x = 0 is the left edge of volume 1's spine, y = 0 the top trim edge).
 #let panorama() = {
   let pano = design.panorama
   let h = panel-h
-  // skyline along the bottom of all spines
-  if pano.skyline == "procedural" {
-    place(bottom + left, dy: edge, skyline(panorama-width, mm(pano.skyline-height) + edge, seed: pano.skyline-seed))
-  } else if pano.skyline != "" {
-    place(bottom + left, dy: edge, image("/" + pano.skyline, width: panorama-width, height: mm(pano.skyline-height) + edge, fit: "cover"))
-  }
   // character art on the last spines
   let from = spine-offset(pano.character-from)
   if pano.character != "" {
@@ -166,6 +148,22 @@
   }
 }
 
+// The skyline runs around the whole cover. On the spine it is the slice of the
+// panorama; the boards show what comes before and after it.
+#let skyline-band() = {
+  let pano = design.panorama
+  let h = mm(pano.skyline-height) + edge
+  let x0 = spine-x - spine-offset(vol-no)
+  if pano.skyline == "procedural" {
+    if x0 > 0mm {
+      place(bottom + left, box(width: x0, height: h, clip: true, place(bottom + right, skyline(spine-x, h, seed: pano.skyline-seed + 1))))
+    }
+    place(bottom + left, dx: x0, skyline(calc.max(panorama-width, total-w - x0), h, seed: pano.skyline-seed))
+  } else if pano.skyline != "" {
+    place(bottom + left, image("/" + pano.skyline, width: total-w, height: h, fit: "cover"))
+  }
+}
+
 #let spine-slice() = {
   let overlap = mm(design.panorama.overlap)
   let x0 = spine-x - overlap
@@ -180,40 +178,119 @@
 }
 
 // ---------------------------------------------------------------- front
+// The picture fades into the paper, and its subject (white in the cutout mask)
+// reaches over the frame. Typst has no masks, so this is an SVG in mm;
+// its links are relative to this file. Masked pictures with negative coordinates
+// are drawn in the wrong place, so the canvas has a margin that is clipped off.
+#let front-art(f) = {
+  let n(x) = str(calc.round(x, digits: 3))
+  let margin = 120
+  let pw = panel-w / 1mm + 2 * margin
+  let ph = panel-h / 1mm + 2 * margin
+  let (x, y) = (margin + f.art-inset-x, margin + f.art-inset-top)
+  let w = panel-w / 1mm - 2 * f.art-inset-x
+  let h = f.art-height
+  context {
+    let natural = measure(image("/" + vol.front-art))
+    let scale = calc.max(w / natural.width.mm(), h / natural.height.mm()) * vol.at("front-zoom", default: 1.0)
+    let (iw, ih) = (natural.width.mm() * scale, natural.height.mm() * scale)
+    let focus = vol.at("front-focus", default: (0.5, 0.0))
+    let shift = vol.at("front-shift", default: (0, 0))
+    let ix = x - (iw - w) * focus.at(0) + shift.at(0)
+    let iy = y - (ih - h) * focus.at(1) + shift.at(1)
+    let place-image(path) = (
+      "<image href=\"../" + path + "\" x=\"" + n(ix) + "\" y=\"" + n(iy) + "\" width=\"" + n(iw) + "\" height=\"" + n(ih) + "\" preserveAspectRatio=\"none\"/>"
+    )
+    let picture = place-image(vol.front-art)
+    let cutout = vol.at("front-cutout", default: "")
+    let svg = (
+      "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"" + n(pw) + "mm\" height=\"" + n(ph) + "mm\" viewBox=\"0 0 " + n(pw) + " " + n(ph) + "\"><defs>",
+      "<linearGradient id=\"g\" gradientUnits=\"userSpaceOnUse\" x1=\"0\" x2=\"0\" y1=\"" + n(y + h * (1 - f.fade)) + "\" y2=\"" + n(y + h) + "\">",
+      // eased, a straight ramp shows its start as an edge
+      ..((0, 1), (0.2, 0.9), (0.5, 0.5), (0.8, 0.1), (1, 0)).map(((o, a)) => "<stop offset=\"" + str(o) + "\" stop-color=\"#fff\" stop-opacity=\"" + str(a) + "\"/>"),
+      "</linearGradient>",
+      "<mask id=\"fade\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"" + n(pw) + "\" height=\"" + n(ph) + "\"><rect width=\"" + n(pw) + "\" height=\"" + n(ph) + "\" fill=\"url(#g)\"/></mask>",
+      "<clipPath id=\"frame\"><rect x=\"" + n(x) + "\" y=\"" + n(y) + "\" width=\"" + n(w) + "\" height=\"" + n(h) + "\"/></clipPath>",
+      if cutout != "" { "<mask id=\"subject\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"" + n(pw) + "\" height=\"" + n(ph) + "\">" + place-image(cutout) + "</mask>" },
+      "</defs><g mask=\"url(#fade)\"><g clip-path=\"url(#frame)\">" + picture + "</g>",
+      if cutout != "" { "<g mask=\"url(#subject)\">" + picture + "</g>" },
+      "</g></svg>",
+    ).filter(s => s != none).join()
+    place(top + left, dx: front-x, dy: edge, box(width: panel-w, height: panel-h, clip: true, place(
+      top + left,
+      dx: -mm(margin),
+      dy: -mm(margin),
+      image(bytes(svg), format: "svg", width: mm(pw), height: mm(ph)),
+    )))
+  }
+  for e in vol.at("front-extras", default: ()) {
+    place(top + left, dx: front-x + mm(e.x), dy: edge + mm(e.y), rotate(e.at("rotate", default: 0) * 1deg, image("/" + e.image, width: mm(e.width))))
+  }
+}
+
+#let accent = rgb(design.accent-color)
+
 #let front() = {
   let f = design.front
-  let x = front-x + mm(f.art-inset-x)
-  let w = panel-w - mm(f.art-inset-x) - mm(f.art-inset-x)
-  let y = edge + mm(f.art-inset-top)
-  let h = panel-h - mm(f.art-inset-top) - mm(f.art-inset-bottom)
-  place(top + left, dx: x, dy: y, box(width: w, height: h, clip: true, {
-    art(vol.front-art, width: w, height: h, focus: vol.at("front-focus", default: (0.5, 0.5)), zoom: vol.at("front-zoom", default: 1.0), label: "front " + str(vol-no))
-    place(bottom, fade(h * f.fade))
-  }))
+  if vol.front-art == "" {
+    place(top + left, dx: front-x + mm(f.art-inset-x), dy: edge + mm(f.art-inset-top), art("", width: panel-w - 2 * mm(f.art-inset-x), height: mm(f.art-height), label: "front " + str(vol-no)))
+  } else {
+    front-art(f)
+  }
+  let line-at(bottom-y, body) = place(top + left, dx: front-x, dy: edge + panel-h - mm(bottom-y), box(width: panel-w, align(center, body)))
+  let small(size, fill, body) = text(font: f.author-font, weight: f.author-weight, size: mm(size), tracking: f.author-tracking * 1em, fill: fill, upper(body))
   context {
     let title = upper(vol.title)
     let max-w = panel-w * f.title-max-width
     let probe = measure(text(font: f.title-font, size: mm(f.title-size), title))
     let size = if probe.width > max-w { mm(f.title-size) * (max-w / probe.width) } else { mm(f.title-size) }
-    place(top + left, dx: front-x, dy: edge + panel-h - mm(f.title-bottom), box(width: panel-w, align(
-      center,
-      text(font: f.title-font, size: size, fill: rgb(f.title-color), title),
-    )))
-    place(top + left, dx: front-x, dy: edge + panel-h - mm(f.author-bottom), box(width: panel-w, align(
-      center,
-      text(
-        font: f.author-font,
-        weight: f.author-weight,
-        size: mm(f.author-size),
-        tracking: f.author-tracking * 1em,
-        fill: rgb(f.title-color),
-        upper(cfg.book.author),
-      ),
-    )))
+    line-at(f.title-bottom, text(font: f.title-font, size: size, fill: rgb(f.title-color), title))
+    line-at(f.author-bottom, small(f.author-size, rgb(f.title-color), cfg.book.author))
+    line-at(f.series-bottom, {
+      small(f.series-size, rgb(f.title-color), cfg.book.title)
+      h(0.9em)
+      small(f.series-size, accent, "Book " + roman(vol-no))
+    })
   }
 }
 
 // ---------------------------------------------------------------- back
+// The emblem in the accent colour; the files are black.
+#let emblem(path, height) = {
+  if path.ends-with(".svg") {
+    let svg = read("/" + path)
+    image(bytes(svg.replace("<svg ", "<svg fill=\"" + design.accent-color + "\" ", count: 1).replace(regex("#000000|#000\\b|\\bblack\\b"), design.accent-color)), format: "svg", height: height)
+  } else {
+    image("/" + path, height: height)
+  }
+}
+
+#let dossier(width) = {
+  let d = vol.at("dossier", default: none)
+  if d == none { return }
+  let label(body) = text(font: "Archivo", weight: 400, size: 5.4pt, tracking: 0.1em, upper(body))
+  let bar = box(width: 24mm, height: 2.6mm, baseline: 0.4mm, fill: rgb(design.back.text-color))
+  let value(body) = if body == "redacted" { bar } else { text(size: 10pt, body) }
+  let rows = (
+    ("File", "BB-" + roman(vol-no) + " / " + str(vol.arcs.at(0)) + "–" + str(vol.arcs.at(1))),
+    ("Subject", d.subject),
+    ("Classification", d.classification),
+    ("Disposition", d.disposition),
+  )
+  box(width: width, fill: rgb(design.paper-color), stroke: 0.7pt + rgb(design.back.text-color), {
+    block(width: 100%, below: 0pt, fill: rgb(design.back.text-color), inset: (x: 2.5mm, y: 1.4mm), {
+      set text(fill: rgb(design.paper-color))
+      label("Parahuman Response Team")
+      h(1fr)
+      label("Case file")
+    })
+    block(width: 100%, inset: (x: 2.5mm, y: 2mm), {
+      set align(left)
+      grid(columns: (auto, 1fr), column-gutter: 4mm, row-gutter: 1.9mm, align: (left + horizon, left + horizon), ..rows.map(((k, v)) => (label(k), value(v))).flatten())
+    })
+  })
+}
+
 #let back() = {
   let b = design.back
   let x = back-x + mm(b.art-inset-x)
@@ -227,25 +304,25 @@
     zoom: vol.at("back-zoom", default: 1.0),
     label: "back " + str(vol-no),
   )))
-  let first = vol.arcs.at(0)
-  let last = vol.arcs.at(1)
-  set par(justify: false, leading: 0.55em)
-  set text(font: b.text-font, size: b.text-size * 1pt, fill: rgb(b.text-color))
+  set par(justify: false, leading: 0.6em)
+  set text(font: b.text-font, size: b.text-size * 1pt, fill: rgb(b.text-color), hyphenate: false)
   let text-w = panel-w - 2 * mm(b.text-inset-x)
   place(top + left, dx: back-x + mm(b.text-inset-x), dy: edge + mm(b.art-inset-top) + art-h + mm(b.symbol-gap), box(width: text-w)[
     #set align(center)
     #let symbol = vol.at("symbol", default: cfg.book.symbol)
-    #if symbol != "" { image("/" + symbol, height: mm(b.symbol-size)) }
-    #v(0.6em)
+    #if symbol != "" { emblem(symbol, mm(b.symbol-size)) }
+    #v(0.5em)
     #vol.at("blurb", default: cfg.book.blurb)
   ])
-  place(bottom + left, dx: back-x + mm(b.text-inset-x), dy: -edge - mm(b.imprint-bottom), box(width: text-w)[
-    #set align(center)
-    #set text(size: b.text-size * 1.12pt, bottom-edge: "baseline")
-    Book #roman(vol-no) \
-    Arcs #first–#last \
-    By #cfg.book.author
-  ])
+  let imprint = if show-dossier { dossier(mm(b.dossier-width)) } else {
+    set text(font: b.imprint-font, weight: b.imprint-weight, size: mm(b.imprint-size), tracking: b.imprint-tracking * 1em, bottom-edge: "baseline")
+    set par(leading: 0.95em)
+    upper[
+      #text(fill: accent)[Book #roman(vol-no)] #h(0.6em) Arcs #vol.arcs.at(0)–#vol.arcs.at(1) \
+      #cfg.book.author
+    ]
+  }
+  place(bottom + left, dx: back-x + mm(b.text-inset-x), dy: -edge - mm(b.imprint-bottom), box(width: text-w, align(center, imprint)))
 }
 
 // ---------------------------------------------------------------- guides
@@ -264,6 +341,7 @@
 
 // ---------------------------------------------------------------- page
 #place(top + left, background(total-w, total-h))
+#skyline-band()
 #back()
 #front()
 #spine-slice()
