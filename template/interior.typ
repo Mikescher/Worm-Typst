@@ -77,7 +77,7 @@
   width: mm(printer.trim-width),
   height: mm(printer.trim-height),
   margin: (
-    inside: mm(printer.inside-margin),
+    inside: mm(vol.at("inside-margin", default: printer.inside-margin)),
     outside: mm(printer.outside-margin),
     top: mm(printer.top-margin),
     bottom: mm(printer.bottom-margin),

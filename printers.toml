@@ -8,6 +8,8 @@
 # spine width = pages * spine-per-page + spine-extra, unless spine-table is given
 # (rows of [max-pages, width]; the first row with max-pages >= page count wins).
 # Page counts are padded with blank pages to a multiple of page-multiple first.
+# inside-margin-min: rows of [max-pages, mm] like spine-table; the build warns when a
+# volume's inside margin is below the row for its page count.
 
 ["lulu-casewrap-us-trade"]
 name = "Lulu Hardcover Casewrap, US Trade 6×9 in"
@@ -22,7 +24,8 @@ page-multiple = 2
 max-pages = 800
 cover-format = "pdf"
 cover-flatten-ppi = 590    # no transparency in the PDF; Lulu warns above 600
-inside-margin = 27.0
+inside-margin = 29.0       # a volume can set its own in book.toml
+inside-margin-min = [[600, 29.0], [800, 32.0]]  # Lulu's minimum per page count, checked by the build
 outside-margin = 15.0
 top-margin = 17.0
 bottom-margin = 20.0

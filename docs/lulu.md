@@ -1,21 +1,21 @@
 # Lulu projects
 
 One project per volume at <https://www.lulu.com/account/projects>, goal "Print Your Book"
-(not for sale). All eight are published (status *Complete*): only this account can order
-them, from *My Projects*; the bookstore does not list them. Open one with *Revise*.
+(not for sale). All eight are published (status *Complete*, *Private Access*): only this account
+can order them, from *My Projects*; the bookstore does not list them. Open one with *Revise*.
 
 | Book | Project ID | Pages | Spine    | Cover (mm)      | Print cost |
 |------|------------|-------|----------|-----------------|------------|
-| I    | `yv4g8qd`  | 626   | 42.88 mm | 392.13 × 273.05 | 21.08 EUR  |
-| II   | `45z8qwy`  | 536   | 38.10 mm | 387.35 × 273.05 | 19.34 EUR  |
-| III  | `w4n7rdg`  | 516   | 36.53 mm | 385.78 × 273.05 | 18.96 EUR  |
-| IV   | `gjed27v`  | 612   | 42.88 mm | 392.13 × 273.05 | 20.81 EUR  |
-| V    | `w4n7rmg`  | 522   | 36.53 mm | 385.78 × 273.05 | 19.07 EUR  |
-| VI   | `p6z57vq`  | 614   | 42.88 mm | 392.13 × 273.05 | 20.85 EUR  |
-| VII  | `w4n7rpg`  | 540   | 38.10 mm | 387.35 × 273.05 | 19.42 EUR  |
-| VIII | `7k28e7m`  | 658   | 44.45 mm | 393.70 × 273.05 | 21.70 EUR  |
+| I    | `yv4g8qd`  | 646   | 44.45 mm | 393.70 × 273.05 | 21.47 EUR  |
+| II   | `45z8qwy`  | 544   | 38.10 mm | 387.35 × 273.05 | 19.50 EUR  |
+| III  | `w4n7rdg`  | 522   | 36.53 mm | 385.78 × 273.05 | 19.07 EUR  |
+| IV   | `gjed27v`  | 632   | 42.88 mm | 392.13 × 273.05 | 21.20 EUR  |
+| V    | `w4n7rmg`  | 530   | 38.10 mm | 387.35 × 273.05 | 19.23 EUR  |
+| VI   | `p6z57vq`  | 630   | 42.88 mm | 392.13 × 273.05 | 21.16 EUR  |
+| VII  | `w4n7rpg`  | 544   | 38.10 mm | 387.35 × 273.05 | 19.50 EUR  |
+| VIII | `7k28e7m`  | 666   | 44.45 mm | 393.70 × 273.05 | 21.85 EUR  |
 
-Spine, cover size and cost are Lulu's figures (December 2026, 161.23 EUR in total, without
+Spine, cover size and cost are Lulu's figures (December 2026, 162.98 EUR in total, without
 shipping).
 
 Settings, the same for all: language English, category Fiction, US Trade 6×9 in, Standard
@@ -41,13 +41,15 @@ reaches the edge.
 
 ## Margins
 
-Lulu recommends more than the profile in `printers.toml` has:
+Lulu recommends more than the profile in `printers.toml` has for the headers:
 
-| What                      | Lulu                                   | Profile              |
-|---------------------------|----------------------------------------|----------------------|
-| inside margin             | 29 mm (400–600 pages), 32 mm (> 600)   | 27 mm                |
-| running header            | 12.7 mm from the edge                  | about 8 mm           |
-| page number               | 12.7 mm from the edge                  | about 11 mm          |
+| What                      | Lulu                                   | Profile                       |
+|---------------------------|----------------------------------------|-------------------------------|
+| inside margin             | 29 mm (400–600 pages), 32 mm (> 600)   | the same, see `inside-margin` |
+| running header            | 12.7 mm from the edge                  | about 8 mm                    |
+| page number               | 12.7 mm from the edge                  | about 11 mm                   |
 
-Lulu accepts the files without a warning. A wider inside margin adds pages and can change
-the spine width, so every volume needs both files uploaded again.
+Volumes over 600 pages set `inside-margin = 32.0` in `book.toml`; `tools/build.py interior`
+warns when a volume's page count needs more than it has. A change of the inside margin
+changes page counts and can change spine widths, which moves the spine panorama on every
+cover: then all interiors and covers need uploading again.

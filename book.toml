@@ -40,6 +40,7 @@ divider-width = "35mm"
 
 [[volume]]
 number = 1
+inside-margin = 32.0  # over 600 pages, see inside-margin-min in printers.toml
 title = "Gestation"
 arcs = [1, 7]
 front-art = "data/artwork/generated/front/v1-a1.jpg"
@@ -74,6 +75,7 @@ blurb = "Hundreds of dead rats are leaving a house on the backs of cockroaches. 
 
 [[volume]]
 number = 4
+inside-margin = 32.0  # over 600 pages, see inside-margin-min in printers.toml
 title = "Migration"
 arcs = [15, 17]
 teaser = { quote = "Everyone contributes, everyone benefits.", by = "Skitter" }
@@ -99,6 +101,7 @@ blurb = "Coil is dead, and Dinah Alcott is going home. Skitter has a cracked rib
 
 [[volume]]
 number = 6
+inside-margin = 32.0  # over 600 pages, see inside-margin-min in printers.toml
 title = "Cell"
 arcs = [21, 24]
 teaser = { quote = "I enjoyed the peace. A moment of quiet before the storm.", by = "Taylor" }
@@ -125,6 +128,7 @@ blurb = "Taylor Hebert is a hero now. As Weaver she belongs to the Chicago Wards
 
 [[volume]]
 number = 8
+inside-margin = 32.0  # over 600 pages, see inside-margin-min in printers.toml
 title = "Teneral"
 arcs = [28, 31]
 teaser = { quote = "There are options. There are always options.", by = "Taylor" }

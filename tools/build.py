@@ -58,6 +58,18 @@ def spine_width(printer, pages: int) -> float:
     return pages * printer["spine-per-page"] + printer.get("spine-extra", 0.0)
 
 
+def inside_margin(cfg, printer, vol):
+    v = next(x for x in cfg["volume"] if x["number"] == vol)
+    return v.get("inside-margin", printer["inside-margin"])
+
+
+def inside_margin_min(printer, pages: int) -> float:
+    for max_pages, margin in printer.get("inside-margin-min", []):
+        if pages <= max_pages:
+            return float(margin)
+    return 0.0
+
+
 def interior_pdf(vol):
     return OUT / f"worm-{vol}-interior.pdf"
 
@@ -193,6 +205,10 @@ def main():
             print(f"  {n} pages")
             if n > printer.get("max-pages", 10**6):
                 print(f"  WARNING: more than {printer['max-pages']} pages")
+            need = inside_margin_min(printer, n)
+            have = inside_margin(cfg, printer, v)
+            if have < need:
+                print(f"  WARNING: inside margin {have} mm, {n} pages need {need} mm (inside-margin in book.toml)")
         if cmd == "all":
             pages = volume_pages(all_vols)
             for v in vols:
