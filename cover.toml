@@ -56,4 +56,5 @@ symbol-size = 12.0
 text-inset-x = 14.0
 text-font = "Patrick Hand SC"
 text-size = 15.0
+imprint-bottom = 15.5       # baseline of the last line, level with the author on the front
 text-color = "#1e1e24"

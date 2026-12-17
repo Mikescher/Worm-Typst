@@ -229,18 +229,19 @@
   )))
   let first = vol.arcs.at(0)
   let last = vol.arcs.at(1)
-  place(top + left, dx: back-x + mm(b.text-inset-x), dy: edge + mm(b.art-inset-top) + art-h + mm(b.symbol-gap), box(
-    width: panel-w - 2 * mm(b.text-inset-x),
-  )[
+  set par(justify: false, leading: 0.55em)
+  set text(font: b.text-font, size: b.text-size * 1pt, fill: rgb(b.text-color))
+  let text-w = panel-w - 2 * mm(b.text-inset-x)
+  place(top + left, dx: back-x + mm(b.text-inset-x), dy: edge + mm(b.art-inset-top) + art-h + mm(b.symbol-gap), box(width: text-w)[
     #set align(center)
-    #set par(justify: false, leading: 0.55em)
-    #set text(font: b.text-font, size: b.text-size * 1pt, fill: rgb(b.text-color))
     #let symbol = vol.at("symbol", default: cfg.book.symbol)
     #if symbol != "" { image("/" + symbol, height: mm(b.symbol-size)) }
     #v(0.6em)
     #vol.at("blurb", default: cfg.book.blurb)
-    #v(1em)
-    #set text(size: b.text-size * 1.12pt)
+  ])
+  place(bottom + left, dx: back-x + mm(b.text-inset-x), dy: -edge - mm(b.imprint-bottom), box(width: text-w)[
+    #set align(center)
+    #set text(size: b.text-size * 1.12pt, bottom-edge: "baseline")
     Book #roman(vol-no) \
     Arcs #first–#last \
     By #cfg.book.author
