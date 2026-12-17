@@ -21,6 +21,7 @@ hinge-groove = 6.35        # fold in the board, 0.25 in outside each spine edge
 page-multiple = 2
 max-pages = 800
 cover-format = "pdf"
+cover-flatten-ppi = 590    # no transparency in the PDF; Lulu warns above 600
 inside-margin = 27.0
 outside-margin = 15.0
 top-margin = 17.0

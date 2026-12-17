@@ -80,13 +80,33 @@ def volume_pages(volumes, build_missing=True):
     return pages
 
 
+def flat_cover(pdf, inputs, ppi):
+    """The cover as a single picture on a page of the same size."""
+    png, jpg, page = (pdf.with_suffix(s) for s in (".flat.png", ".flat.jpg", ".flat.typ"))
+    typst("template/cover.typ", pdf, inputs)
+    w, h = map(float, re.search(rb"/MediaBox\s*\[\s*0 0 ([\d.]+) ([\d.]+)", pdf.read_bytes()).groups())
+    typst("template/cover.typ", png, inputs, extra=["--ppi", str(ppi)])
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(png), "-pix_fmt", "yuvj444p", "-q:v", "1", str(jpg)], check=True)
+    page.write_text(
+        f"#set page(width: {w}pt, height: {h}pt, margin: 0pt)\n"
+        f'#image("{jpg.name}", width: 100%, height: 100%, fit: "stretch")\n'
+    )
+    typst(page.relative_to(ROOT), pdf, {})
+    for f in (png, jpg, page):
+        f.unlink()
+
+
 def build_cover(cfg, printer, vol, all_pages):
     # the spine panorama needs every volume's spine width, not just this one
     widths = {v: spine_width(printer, p) for v, p in all_pages.items()}
     print(f"cover {vol} (spine {widths[vol]:.2f} mm) ...", flush=True)
     inputs = {"volume": vol, "spines": json.dumps({str(k): round(w, 3) for k, w in widths.items()})}
     if printer.get("cover-format", "pdf") == "pdf":
-        typst("template/cover.typ", OUT / f"worm-{vol}-cover.pdf", inputs)
+        pdf = OUT / f"worm-{vol}-cover.pdf"
+        if "cover-flatten-ppi" in printer:
+            flat_cover(pdf, inputs, printer["cover-flatten-ppi"])
+        else:
+            typst("template/cover.typ", pdf, inputs)
         return
     # raster upload (epubli): 300 dpi JPG
     png = OUT / f"worm-{vol}-cover.png"
