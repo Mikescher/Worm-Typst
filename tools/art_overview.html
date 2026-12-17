@@ -250,7 +250,6 @@ function gallery(d) {
 
 function todo(d) {
   const rows = [
-    ['Buchrücken', 'Jetzige Figur behalten oder eine der neuen nehmen?', 'Skitter mit Falter passt am besten zu den Covern. Die gemalte Taylor bleibt am nächsten an der jetzigen Figur.', '#figuren'],
     ['Druckerei', 'Lulu oder epubli? Das Layout ist zurzeit auf Lulu eingestellt.', 'Zuerst nur Band I als Probeexemplar bestellen', ''],
   ];
   $('#todo').innerHTML = rows.map(([a, b, c, l]) => `<tr><td><b>${l ? `<a href="${l}">${a}</a>` : a}</b></td><td>${b}</td><td>${c}</td></tr>`).join('');
@@ -323,7 +322,9 @@ document.addEventListener('click', async e => {
 });
 
 (async () => {
-  const d = await (await fetch('data.json')).json();
+  // the copy in docs/ is opened as a local file, where fetch is not allowed
+  const d = window.DATA ?? await (await fetch('data.json')).json();
+  for (const [k, src] of Object.entries(d.images ?? {})) IMG.set(k, src);
   $('#printer').textContent = d.printer;
   todo(d);
   VOLUMES = d.volumes;
@@ -337,6 +338,7 @@ document.addEventListener('click', async e => {
   gallery(d);
   mark();
   if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
+  hydrate();
   for (const p of d.packs) {
     for (const [k, src] of Object.entries(await (await fetch(p)).json())) IMG.set(k, src);
     hydrate();

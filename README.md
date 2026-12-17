@@ -47,6 +47,13 @@ typst compile --root . --font-path fonts --input volume=1 --input guides=true \
   --input spines='{"1":40.5,"2":35.4,...}' template/cover.typ cover.png
 ~~~
 
+## Decision page
+
+`docs/art-overview/index.html` shows every cover picture, emblem, blurb, epigraph,
+divider and spine figure that can be chosen, with the current state of the books
+preselected. Open it in a browser; it needs no server and no network.
+`tools/art_overview.py` regenerates it.
+
 ## Volumes
 
 | Book | Arcs  | Title      |

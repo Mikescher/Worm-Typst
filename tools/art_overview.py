@@ -4,7 +4,8 @@
 collected images.
 
 Images are bundled as data URIs into packs/*.json, which keeps the number of
-files to publish small.
+files to publish small. docs/art-overview/ gets the same page with plain image
+files; it runs without a server or network: open its index.html in a browser.
 
   tools/art_overview.py            (needs built interiors for the spine widths)
 """
@@ -25,6 +26,7 @@ import build  # noqa: E402
 ROOT = build.ROOT
 ART = ROOT / "data" / "artwork"
 OUT = ROOT / "out" / "art-overview"
+LOCAL = ROOT / "docs" / "art-overview"
 CACHE = build.OUT / "art-overview-cache"
 THUMBS = CACHE / "img"
 PACK_LIMIT = 2_500_000  # bytes of image data per pack
@@ -213,6 +215,27 @@ def write_packs(files):
     return names
 
 
+FONT_LINKS = re.compile(r'<link rel="preconnect".*?rel="stylesheet"[^>]*>\n', re.S)
+
+
+def write_local(data, files):
+    shutil.rmtree(LOCAL / "img", ignore_errors=True)
+    (LOCAL / "img").mkdir(parents=True)
+    images = {}
+    for key, path in files.items():
+        name = re.sub(r"[^\w.-]+", "_", key.removeprefix("data/"))
+        name = name if name.endswith(path.suffix) else name + path.suffix
+        assert f"img/{name}" not in images.values(), name
+        shutil.copy(path, LOCAL / "img" / name)
+        images[key] = f"img/{name}"
+    local = {k: v for k, v in data.items() if k != "packs"} | {"packs": [], "images": images}
+    (LOCAL / "data.js").write_text("window.DATA = " + json.dumps(local, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
+    html = (ROOT / "tools" / "art_overview.html").read_text(encoding="utf-8")
+    html, n = FONT_LINKS.subn('<link rel="stylesheet" href="fonts/fonts.css">\n<script src="data.js"></script>\n', html)
+    assert n == 1
+    (LOCAL / "index.html").write_text(html, encoding="utf-8")
+
+
 def main():
     cfg, printer = build.load_cfg()
     with open(ROOT / "cover.toml", "rb") as f:
@@ -348,6 +371,7 @@ def main():
     data["packs"] = write_packs(files)
     (OUT / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     shutil.copy(ROOT / "tools" / "art_overview.html", OUT / "index.html")
+    write_local(data, files)
     total = sum(p.stat().st_size for p in OUT.rglob("*") if p.is_file())
     print(OUT / "index.html", f"({len(files)} images, {len(data['packs'])} packs, {total / 1e6:.1f} MB)")
 
