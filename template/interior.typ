@@ -174,11 +174,7 @@
   #set par(justify: false, spacing: 1.6em)
   #set align(center + horizon)
   #set text(size: 10.5pt)
-  #balanced[
-    The book you're holding is a fan-made print of the web serial *#cfg.book.title*,
-    made for personal use only. It is not to be sold, purchased or marketed in
-    any shape or form.
-  ]
+  Fan-made print of the web serial *#cfg.book.title*
 
   All rights belong to its author, #cfg.book.author.
 
