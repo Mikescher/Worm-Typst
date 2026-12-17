@@ -185,6 +185,11 @@
   Read and support the original at \
   #link(cfg.book.url)
 
+  #if cfg.book.at("author-note", default: "") != "" {
+    v(1em)
+    balanced(emph(cfg.book.author-note))
+  }
+
   #if cfg.book.at("publisher-logo", default: "") != "" {
     place(bottom + center, image("/" + cfg.book.publisher-logo, width: 26mm))
   }
