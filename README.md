@@ -16,6 +16,7 @@ For personal use only – not for sale or distribution.
 | `content/chapters/`      | chapter text as Typst, generated from `html/`                    |
 | `content/structure.json` | arcs and chapters, generated from `html/`                        |
 | `content/epigraphs.toml` | quote on each arc's title page                                   |
+| `content/cast.toml`      | cast list, each character with the arc of the first appearance   |
 | `book.toml`              | book metadata, layout options, volume split and cover art        |
 | `cover.toml`             | cover design parameters (fonts, sizes, positions)                |
 | `printers.toml`          | trim size, margins, bleed and spine width per print service      |
@@ -28,7 +29,7 @@ For personal use only – not for sale or distribution.
 
 ## Build
 
-Needs `typst` (≥ 0.14) and Python ≥ 3.11.
+Needs `typst` (≥ 0.14, for the decision page 0.15) and Python ≥ 3.11.
 
 ~~~
 tools/build.py interior        # out/worm-N-interior.pdf for all volumes
@@ -48,6 +49,13 @@ To check the cover geometry, render it with guide lines:
 typst compile --root . --font-path fonts --input volume=1 --input guides=true \
   --input spines='{"1":40.5,"2":35.4,...}' template/cover.typ cover.png
 ~~~
+
+## Cast list
+
+Each volume ends with the characters who have appeared so far, taken from Wildbow's
+[spoiler-free cast page](https://parahumans.wordpress.com/cast-spoiler-free/); `cast` in
+`book.toml` turns it off. The page stops around arc 20 and leaves out a few characters
+(Legend, Trickster, the Siberian), so volumes V to VIII have the same list.
 
 ## Decision page
 

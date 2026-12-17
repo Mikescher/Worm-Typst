@@ -10,6 +10,7 @@
 #let printers = toml("/printers.toml")
 #let structure = json("/content/structure.json")
 #let epigraphs = toml("/content/epigraphs.toml")
+#let cast = toml("/content/cast.toml").character
 
 #let vol-no = int(sys.inputs.at("volume", default: "1"))
 #let vol = cfg.volume.find(v => v.number == vol-no)
@@ -215,7 +216,34 @@
 
     #cfg.book.art-credits
   ]
+  #[#metadata(none) <content-end>]
 ]
+
+// The characters who have appeared by the end of this volume. The pages follow the last
+// <part-end>, so the normal header and footer would treat them as fillers.
+#let cast-pages() = {
+  let header = context {
+    let p = here().page()
+    if query(<cast-start>).first().location().page() == p { return }
+    set text(font: display, size: 0.72em, tracking: 0.06em, number-type: "lining")
+    align(center, if calc.even(p) { upper(cfg.book.title) + " · Book " + roman(vol-no) } else [Cast])
+  }
+  let footer = context align(center, text(size: 0.85em, counter(page).display()))
+  page(header: header, footer: footer)[
+    #[#metadata(none) <cast-start>]
+    #heading(level: 1, outlined: true)[Cast]
+    #v(4mm)
+    #align(center, text(font: display, size: 17pt, tracking: 0.04em)[Cast])
+    #v(1mm)
+    #align(center, text(size: 9.5pt, style: "italic")[Characters who have appeared by the end of this book, as described by #cfg.book.author-short])
+    #v(5mm)
+    #set text(size: 9.5pt)
+    #set par(leading: 0.55em, spacing: 0.8em, first-line-indent: 0pt, hanging-indent: 1.2em)
+    #for c in cast.filter(c => c.arc <= vol.arcs.at(1)) {
+      par[*#c.name* – #c.text]
+    }
+  ]
+}
 
 // The last volume ends on its emblem alone; the others name the next one on the
 // facing page.
@@ -223,10 +251,11 @@
   let next = cfg.volume.find(v => v.number == vol-no + 1)
   if next == none {
     pagebreak(to: "odd", weak: true)
-    page(header: none, footer: none, align(center + horizon, symbol-image(24mm)))
+    page(header: none, footer: none, align(center + horizon)[#[#metadata(none) <closing-start>]#symbol-image(24mm)])
   } else {
     pagebreak(to: "even", weak: true)
     page(header: none, footer: none, margin: (x: 18mm, y: 25mm))[
+      #[#metadata(none) <closing-start>]
       #set align(center)
       #v(1fr)
       #symbol-image(24mm)
@@ -252,6 +281,7 @@
       #v(1.6fr)
     ]
   }
+  if cfg.layout.cast { cast-pages() }
   colophon-page()
 }
 
@@ -300,8 +330,8 @@
 
 #closing-pages()
 
-// pad to the page multiple the printer requires
-#[#metadata(none) <content-end>]
+// pad to the page multiple the printer requires; <content-end> is on the last page with
+// content, since on a page of its own it would move with the padding
 #context {
   let m = printer.at("page-multiple", default: 1)
   let last = locate(<content-end>).page()

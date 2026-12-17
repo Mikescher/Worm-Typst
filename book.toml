@@ -20,6 +20,8 @@ paragraph-style = "spaced"
 # 1 = arcs only (like kkzinho's print), 2 = arcs and chapters
 toc-depth = 1
 running-headers = true
+# list of the characters so far at the end of each volume (content/cast.toml)
+cast = true
 # image between scenes; empty = ■
 divider = "data/artwork/divider/d4-motte.svg"
 divider-width = "35mm"
