@@ -4,8 +4,9 @@
   tools/make_skyline.py OUT.svg [SEED]
 
 Three rows of buildings, the nearest one darkest. Within a row the buildings
-touch without overlapping and stand on a closed base. A window is only drawn
-where it is completely clear of the rows in front.
+touch without overlapping, apart from single gaps that show the row behind.
+All of them stand on the lower edge of the sheet, TRIM mm below the edge of the
+board. A window is only drawn where it is completely clear of the rows in front.
 """
 
 import math
@@ -13,15 +14,17 @@ import random
 import sys
 
 WIDTH = 700.0
-HEIGHT = 36.0
-# far to near: colour, base height, how much of the district profile is added,
-# width range of a building, share of lit windows, window colours
+TRIM = 16.0
+HEIGHT = TRIM + 31.0
+# far to near: colour, range of the roofs above the sheet's edge, the same for
+# single towers, width range of a building, share of lit windows, window colours,
+# share of gaps, width range of a gap
 WARM = ["#f6c445", "#ffd97a", "#f2a93b", "#ffe9b0", "#ffd97a", "#bfe3ff"]
 DIM = ["#a08d55", "#8a7f60", "#b09a5c"]
 ROWS = [
-    {"fill": (0x93, 0x98, 0xA6), "base": 12.0, "gain": 20.0, "w": (2.0, 6.5), "lit": 0.0, "colors": DIM},
-    {"fill": (0x5D, 0x61, 0x70), "base": 9.5, "gain": 18.0, "w": (2.2, 7.5), "lit": 0.13, "colors": DIM},
-    {"fill": (0x1B, 0x1C, 0x22), "base": 7.0, "gain": 13.0, "w": (2.4, 8.5), "lit": 0.34, "colors": WARM},
+    {"fill": (0x93, 0x98, 0xA6), "low": (13, 26), "tower": (30, 42), "w": (2.0, 5.5), "lit": 0.0, "colors": DIM, "gaps": 0.2, "gap": (1.5, 6.0)},
+    {"fill": (0x5D, 0x61, 0x70), "low": (13, 29), "tower": (32, 42), "w": (2.0, 5.5), "lit": 0.12, "colors": DIM, "gaps": 0.12, "gap": (1.3, 4.0)},
+    {"fill": (0x1B, 0x1C, 0x22), "low": (8, 21.5), "tower": (24, 31), "w": (2.4, 6.8), "lit": 0.3, "colors": WARM, "gaps": 0.12, "gap": (1.2, 3.6)},
 ]
 
 
@@ -70,7 +73,7 @@ def windows(rng, tiers, row, clear):
     """Lit windows on one grid per building; clear(x0, x1) is the height hidden by the rows in front."""
     out = []
     x, w, _ = tiers[0]
-    cw, ch = rng.choice([(0.62, 0.85), (0.7, 0.95), (0.85, 0.9), (0.7, 1.2)])
+    cw, ch = rng.choice([(0.7, 0.95), (0.75, 1.0), (0.9, 0.95), (0.75, 1.25)])
     ww, wh = cw * 0.56, ch * 0.52
     cols = int((w - 0.7) / cw)
     pad = (w - cols * cw + cw - ww) / 2
@@ -100,7 +103,7 @@ def windows(rng, tiers, row, clear):
 
 def main():
     out = sys.argv[1]
-    rng = random.Random(int(sys.argv[2]) if len(sys.argv) > 2 else 31)
+    rng = random.Random(int(sys.argv[2]) if len(sys.argv) > 2 else 83)
     rows = []
     for row in ROWS:
         # every row has quarters of its own, so that they do not rise and fall together
@@ -112,10 +115,14 @@ def main():
             w = min(lo + (hi - lo) * rng.betavariate(1.6, 2.6), WIDTH - x)
             if WIDTH - x - w < lo:
                 w = WIDTH - x
+            if items and items[-1] is not None and rng.random() < row["gaps"]:
+                x += rng.uniform(*row["gap"])
+                items.append(None)
+                continue
             p = profile(x + w / 2)
-            tall = rng.random() < 0.08 + 0.34 * p
-            reach = rng.uniform(0.7, 1.0) if tall else rng.uniform(0.05, 0.5)
-            top = row["base"] * rng.uniform(0.8, 1.1) + row["gain"] * p * reach
+            tall = rng.random() < 0.05 + 0.2 * p
+            lo, hi = row["tower" if tall else "low"]
+            top = lo + (hi - lo) * (0.35 * p + 0.65 * rng.random())
             if abs(top - last) < 0.7:
                 top += rng.choice([-1.1, 1.3])
             last = top
@@ -123,7 +130,7 @@ def main():
             fill = "#%02x%02x%02x" % tuple(min(255, round(c * shade)) for c in row["fill"])
             items.append((*building(rng, x, w, top, tall), fill))
             x += w
-        rows.append((row, items, own))
+        rows.append((row, [i for i in items if i], own))
 
     limit = HEIGHT - 0.2
     highest = max(y for _, items, _ in rows for tiers, extras, _ in items for y in [t for *_, t in tiers] + [q[1] for e in extras for q in e])
@@ -136,8 +143,7 @@ def main():
         def clear(x0, x1):
             return max((t for tx, tw, t in front if tx < x1 and tx + tw > x0), default=0.0)
 
-        base = "#%02x%02x%02x" % row["fill"]
-        svg.append(f'<g><rect y="{n(HEIGHT - 4)}" width="{WIDTH}" height="4" fill="{base}"/>')
+        svg.append("<g>")
         for tiers, extras, fill in items:
             shapes = []
             for tx, tw, t in tiers:

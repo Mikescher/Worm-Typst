@@ -159,8 +159,6 @@
       height: mm(pano.skyline-height),
     ))
   }
-  // a hair of overlap hides the joint
-  place(bottom + left, rect(width: total-w, height: foot + 0.1mm, fill: rgb(pano.skyline-color), stroke: none))
 }
 
 #let spine-slice() = {

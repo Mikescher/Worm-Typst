@@ -8,9 +8,8 @@ paper-color = "#f4f4f4"
 # elements spanning all spines (see template/cover.typ)
 overlap = 6.0               # how far the spine art reaches onto the boards
 skyline = "data/artwork/textures/skyline-night-panorama.svg" # tools/make_skyline.py; as wide as all spines and two boards
-skyline-height = 36.0
-skyline-sink = 5.0          # how much of it lies below the trim edge
-skyline-color = "#1b1c22"   # front row, continued to the edge of the sheet
+skyline-height = 47.0
+skyline-sink = 16.0         # how much of it lies below the trim edge, at least wrap and bleed
 character = "data/artwork/sgcassidy/taylor-hebert-vector.png"
 character-from = 6          # first volume whose spine shows the character
 character-dx = -8.0         # left limit, from the left edge of that spine
