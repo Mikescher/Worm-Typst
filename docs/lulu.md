@@ -1,7 +1,8 @@
 # Lulu projects
 
 One project per volume at <https://www.lulu.com/account/projects>, goal "Print Your Book"
-(not for sale). Open one with *Revise*.
+(not for sale). All eight are published (status *Complete*): only this account can order
+them, from *My Projects*; the bookstore does not list them. Open one with *Revise*.
 
 | Book | Project ID | Pages | Spine    | Cover (mm)      | Print cost |
 |------|------------|-------|----------|-----------------|------------|
@@ -29,9 +30,11 @@ Black & White, 60# Cream — Uncoated, Hardcover Case Wrap, Matte, own cover upl
    changed or the spine width did.
 4. Replace `out/worm-N-cover.pdf` and compare its size with the one Lulu shows.
 5. Wait for the preview: fold lines on the spine edges, text outside the shaded margin.
+6. *Review*, then "Confirm and Publish": the change counts only from then on. Orders
+   already placed keep the version they were placed with.
 
-*Review* ends with a button "Confirm and Publish", also for print-only projects. Nothing is
-ordered before that.
+*Print-Ready Files* on the design and review pages downloads the files exactly as Lulu prints
+them.
 
 The notice about a missing full bleed on the interior can be ignored: nothing on the pages
 reaches the edge.
