@@ -261,7 +261,7 @@ window.DATA = {
     "zoom": 1.0,
     "focus": [
      0.5,
-     0.298
+     0
     ]
    },
    "back": {
@@ -299,7 +299,7 @@ window.DATA = {
     "zoom": 1.0,
     "focus": [
      0.5,
-     0.341
+     0
     ]
    },
    "back": {
@@ -395,23 +395,22 @@ window.DATA = {
   8
  ],
  "matter": [
-  "page-3-1",
-  "page-3-3",
-  "page-3-6",
   "page-3-506",
+  "page-3-1",
+  "page-3-7",
+  "page-3-6",
   "page-3-507",
   "page-3-5",
-  "page-3-2",
-  "page-3-7",
-  "page-3-508",
+  "page-3-3",
   "page-3-4",
+  "page-3-508",
+  "page-3-2",
   "page-3-505",
   "page-8-646",
   "page-8-647",
   "page-8-648",
   "page-8-645"
  ],
- "dossier": false,
  "divider": "data/artwork/divider/d4-motte.svg",
  "pages": {
   "1": 620,
@@ -7505,39 +7504,31 @@ window.DATA = {
  "packs": [],
  "images": {
   "cover-current-1": "img/cover-current-1.webp",
-  "cover-dossier-1": "img/cover-dossier-1.webp",
   "cover-before-1": "img/cover-before-1.webp",
   "cover-current-2": "img/cover-current-2.webp",
-  "cover-dossier-2": "img/cover-dossier-2.webp",
   "cover-before-2": "img/cover-before-2.webp",
   "cover-current-3": "img/cover-current-3.webp",
-  "cover-dossier-3": "img/cover-dossier-3.webp",
   "cover-before-3": "img/cover-before-3.webp",
   "cover-current-4": "img/cover-current-4.webp",
-  "cover-dossier-4": "img/cover-dossier-4.webp",
   "cover-before-4": "img/cover-before-4.webp",
   "cover-current-5": "img/cover-current-5.webp",
-  "cover-dossier-5": "img/cover-dossier-5.webp",
   "cover-before-5": "img/cover-before-5.webp",
   "cover-current-6": "img/cover-current-6.webp",
-  "cover-dossier-6": "img/cover-dossier-6.webp",
   "cover-before-6": "img/cover-before-6.webp",
   "cover-current-7": "img/cover-current-7.webp",
-  "cover-dossier-7": "img/cover-dossier-7.webp",
   "cover-before-7": "img/cover-before-7.webp",
   "cover-current-8": "img/cover-current-8.webp",
-  "cover-dossier-8": "img/cover-dossier-8.webp",
   "cover-before-8": "img/cover-before-8.webp",
-  "page-3-1": "img/page-3-1.webp",
-  "page-3-3": "img/page-3-3.webp",
-  "page-3-6": "img/page-3-6.webp",
   "page-3-506": "img/page-3-506.webp",
+  "page-3-1": "img/page-3-1.webp",
+  "page-3-7": "img/page-3-7.webp",
+  "page-3-6": "img/page-3-6.webp",
   "page-3-507": "img/page-3-507.webp",
   "page-3-5": "img/page-3-5.webp",
-  "page-3-2": "img/page-3-2.webp",
-  "page-3-7": "img/page-3-7.webp",
-  "page-3-508": "img/page-3-508.webp",
+  "page-3-3": "img/page-3-3.webp",
   "page-3-4": "img/page-3-4.webp",
+  "page-3-508": "img/page-3-508.webp",
+  "page-3-2": "img/page-3-2.webp",
   "page-3-505": "img/page-3-505.webp",
   "page-8-646": "img/page-8-646.webp",
   "page-8-647": "img/page-8-647.webp",
@@ -7884,6 +7875,7 @@ window.DATA = {
   "data/reference/kkzinho/11_z791lk3pa47i1.jpeg": "img/reference_kkzinho_11_z791lk3pa47i1.jpeg.webp",
   "data/reference/kkzinho/12_7nnw0k3pa47i1.jpeg": "img/reference_kkzinho_12_7nnw0k3pa47i1.jpeg.webp",
   "data/reference/kkzinho/13_t4o1bk3pa47i1.jpeg": "img/reference_kkzinho_13_t4o1bk3pa47i1.jpeg.webp",
+  "skyline": "img/skyline.webp",
   "paper": "img/paper.webp",
   "data/artwork/upscaled/compare/aerryi-green-eyes--nomos8ksc.webp": "img/artwork_upscaled_compare_aerryi-green-eyes--nomos8ksc.webp",
   "data/artwork/upscaled/compare/ariirf-skitter--lsdirplusc.webp": "img/artwork_upscaled_compare_ariirf-skitter--lsdirplusc.webp",

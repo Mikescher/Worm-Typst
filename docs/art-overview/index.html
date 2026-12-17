@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Worm Artwork-Übersicht</title>
-<meta name="claude:search" content="Entscheidungsseite für einen privaten achtbändigen Druck des Webromans Worm: Vorder- und Rückseiten, Symbole, Klappentexte, Arc-Zitate und Divider zum Auswählen, dazu gerenderte Umschläge, der Vergleich vorher und nachher, Titelei und Schlussseiten, ein PRT-Aktenfeld für die Rückseite, das Buchrücken-Panorama und eine Galerie aller Bilder. Die Auswahl bleibt im Browser gespeichert und lässt sich als Text kopieren und einfügen. Helle Papieroptik mit großen Titeln.">
+<meta name="claude:search" content="Entscheidungsseite für einen privaten achtbändigen Druck des Webromans Worm: Vorder- und Rückseiten, Symbole, Klappentexte, Arc-Zitate und Divider zum Auswählen, dazu gerenderte Umschläge, der Vergleich vorher und nachher, Titelei und Schlussseiten, das Buchrücken-Panorama und eine Galerie aller Bilder. Die Auswahl bleibt im Browser gespeichert und lässt sich als Text kopieren und einfügen. Helle Papieroptik mit großen Titeln.">
 <link rel="stylesheet" href="fonts/fonts.css">
 <script src="data.js"></script>
 <style>
@@ -73,16 +73,15 @@ figcaption,.cap{font-size:14px;color:var(--mute);margin-top:6px}
 .quote{font:italic 19px/1.35 "EB Garamond",serif;margin:0}
 .ba{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px;margin-top:18px}
 .ba h4{grid-column:1/-1;margin:14px 0 0}
-.ba img,.back img{width:100%;border-radius:3px;box-shadow:0 6px 20px #0002;cursor:zoom-in}
+.ba img{width:100%;border-radius:3px;box-shadow:0 6px 20px #0002;cursor:zoom-in}
 @media(max-width:620px){.ba{grid-template-columns:minmax(0,1fr)}}
 .spreads{display:flex;flex-wrap:wrap;gap:22px;margin-top:10px}
 .spread{display:flex;max-width:100%}
 .spread>span{flex:0 1 190px;background:#f7f1e1;box-shadow:0 6px 20px #0002;cursor:zoom-in}
 .spread>span+span{border-left:1px solid #d9d0ba}
 .spread img{width:100%;mix-blend-mode:multiply}
-.ph.low img{inset:auto auto 0 0;width:226%;height:auto;max-width:none}
-.back .ph{aspect-ratio:var(--r)}
-.back .ph img{object-fit:cover;object-position:0 0;width:auto;height:100%;max-width:none;box-shadow:none;border-radius:0}
+.sky{overflow-x:auto;margin-top:18px;padding-top:14px}
+.sky img{height:170px;width:auto;max-width:none}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
 .more{margin-top:12px}
 .refs{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin-top:16px}
@@ -126,12 +125,11 @@ footer{font-size:14px;color:var(--mute)}
 </div></header>
 <nav><div><a href="#neu">Neu</a><a href="#offen">Was offen ist</a><a href="#baende">Bände</a><a href="#figuren">Buchrücken</a><a href="#zitate">Arc-Zitate</a><a href="#divider">Divider</a><a href="#scharf">Upscaling</a><a href="#galerie">Alle Bilder</a><a href="#referenz">Vorlage</a><a href="#auswahl">Deine Auswahl</a></div></nav>
 <section class="band" id="neu"><div class="wrap"><h2>Neu an den Büchern</h2>
-<p class="lede">Vorn steht jetzt „Worm Book I“ über dem Titel, das Bild läuft in die Papierstruktur aus, und das Motiv ragt über den Rahmen. Bernstein ist die einzige Akzentfarbe. Die Skyline zieht sich um das ganze Buch, und der Klappentext steht in EB Garamond. Alles hier ist schon eingebaut, nur das Aktenfeld nicht.</p>
+<p class="lede">Vorn steht „Worm · Book I“ über dem Titel, das Bild läuft in die Papierstruktur aus, und bei Band I bis VI ragt das Motiv über den Rahmen. Der Klappentext steht in EB Garamond. Die Skyline ist neu gezeichnet und zieht sich um das ganze Buch. Alles hier ist schon eingebaut.</p>
+<h3 style="margin-top:34px">Die neue Skyline</h3>
+<p class="lede">Ein durchgehendes Panorama: Wohnviertel, Docks, Innenstadt und Altstadt. Jeder Band zeigt den Ausschnitt, der zu seinem Platz im Regal gehört. Zum Durchsehen seitlich scrollen.</p>
+<div class="sky" tabindex="0" role="region" aria-label="Die ganze Skyline"><img data-k="skyline" alt="Nächtliche Skyline einer Hafenstadt mit Kränen, Silos, Hochhäusern und Uhrturm"></div>
 <div id="vergleich"></div>
-<h3 style="margin-top:34px">PRT-Aktenfeld auf der Rückseite</h3>
-<p class="lede">Es würde die Zeilen mit Band, Arcs und Autor ersetzen. Die Einstufungen von Skitter und Noelle und „Class S“ stehen so im Buchtext. Aktennummern und das Feld zu Scion sind erfunden, Band VIII ist geschwärzt.</p>
-<div class="opts" id="akte" style="--w:400px;margin-top:18px"></div>
-<div class="opts back" id="akten" style="--w:240px;--r:176/273;margin-top:18px"></div>
 <h3 style="margin-top:34px">Erste Seiten, am Beispiel von Band III</h3>
 <p class="lede">Schmutztitel, Bandübersicht, Titelseite, Hinweis auf deren Rückseite, Inhalt rechts. Danach beginnt der erste Arc.</p>
 <div class="spreads" id="anfang"></div>
@@ -277,19 +275,12 @@ function gallery(d) {
 
 function todo(d) {
   const rows = [
-    ['Aktenfeld', 'Soll das PRT-Aktenfeld auf die Rückseiten, statt Band, Arcs und Autor?', 'Ja. Es gehört in die Welt des Buchs, und Autor und Band stehen schon vorn', '#neu'],
     ['Druckerei', 'Lulu oder epubli? Das Layout ist zurzeit auf Lulu eingestellt.', 'Zuerst nur Band I als Probeexemplar bestellen', ''],
   ];
   $('#todo').innerHTML = rows.map(([a, b, c, l]) => `<tr><td><b>${l ? `<a href="${l}">${a}</a>` : a}</b></td><td>${b}</td><td>${c}</td></tr>`).join('');
 }
 
 function news(d) {
-  const mini = (k, alt) => `<div class="ph low" data-zoom style="--r:8/6">${img(k, alt)}</div>`;
-  $('#akte').innerHTML = [
-    ['ohne', 'Ohne Aktenfeld', 'cover-current-2', 'Band, Arcs und Autor als Textzeilen'],
-    ['mit', 'Mit Aktenfeld', 'cover-dossier-2', 'Aktennummer, Person, Einstufung und Status'],
-  ].map(([v, t, k, note]) => opt('aktenfeld', v, `${mini(k, `${t}, Umschlag Band II`)}<div class="tx"><b>${t}</b><div>${(v === 'mit') === d.dossier ? NOW : ''}</div><div class="m">${note}</div></div>`, (v === 'mit') === d.dossier)).join('');
-  $('#akten').innerHTML = d.volumes.map(v => `<figure><div class="ph" data-zoom>${img('cover-dossier-' + v.number, `Umschlag Band ${roman(v.number)} mit Aktenfeld`)}</div><figcaption>${roman(v.number)} · ${esc(v.title)}</figcaption></figure>`).join('');
   const page = (n, p) => `<span data-zoom>${img(`page-${n}-${p}`, `Band ${roman(n)}, Seite ${p}`)}</span>`;
   // even pages are on the left of a spread
   const spreads = (n, from, to) => {
@@ -317,7 +308,7 @@ function restore(text) {
   for (const o of $$('.opt[data-g]')) (valid[o.dataset.g] ??= new Map()).set(squash(o.dataset.v), o.dataset.v);
   const next = {}, unknown = [];
   for (const line of text.split('\n')) {
-    const m = line.match(/^\W*((?:band-\d+-[a-z]+|arc-\d+|divider|ruecken|aktenfeld)): (.+)$/);
+    const m = line.match(/^\W*((?:band-\d+-[a-z]+|arc-\d+|divider|ruecken)): (.+)$/);
     if (!m) continue;
     const v = valid[m[1]]?.get(squash(m[2]));
     if (v === undefined) unknown.push(m[1]); else next[m[1]] = v;

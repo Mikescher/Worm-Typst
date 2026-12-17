@@ -279,10 +279,9 @@ def main():
     covers = CACHE / "covers"
     covers.mkdir(exist_ok=True)
 
-    def cover(job):
-        n, name, extra = job
-        png = covers / f"{name}-{n}.png"
-        inputs = {"volume": n, "spines": spines} | extra
+    def cover(n):
+        png = covers / f"current-{n}.png"
+        inputs = {"volume": n, "spines": spines}
         build.typst("template/cover.typ", png, inputs, extra=["--ppi", "110"])
         run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(png), "-q:v", "82", str(png.with_suffix(".webp"))])
         png.unlink()
@@ -310,12 +309,11 @@ def main():
             png.unlink()
 
     with ThreadPoolExecutor(6) as ex:
-        list(ex.map(cover, [(n, "current", {"dossier": "false"}) for n in pages] + [(n, "dossier", {"dossier": "true"}) for n in pages]))
+        list(ex.map(cover, pages))
         list(ex.map(matter_pages, matter))
         list(ex.map(spine_row, enumerate(figures)))
     for n in pages:
         files[f"cover-current-{n}"] = covers / f"current-{n}.webp"
-        files[f"cover-dossier-{n}"] = covers / f"dossier-{n}.webp"
         # covers of an earlier state, put there by hand for a comparison
         if (CACHE / "before" / f"current-{n}.webp").exists():
             files[f"cover-before-{n}"] = CACHE / "before" / f"current-{n}.webp"
@@ -369,6 +367,8 @@ def main():
     refs = []
     for r in sorted((ROOT / "data" / "reference" / "kkzinho").glob("*.jpeg")):
         refs.append(image(str(r.relative_to(ROOT)), 900))
+    files["skyline"] = THUMBS / "skyline.webp"
+    jobs.append((ROOT / design["panorama"]["skyline"], THUMBS / "skyline.webp", 6500))
     files["paper"] = THUMBS / "paper.webp"
     jobs.append((ROOT / design["background"], THUMBS / "paper.webp", 1400))
 
@@ -380,7 +380,6 @@ def main():
         "spines": figures,
         "before": [n for n in pages if f"cover-before-{n}" in files],
         "matter": [k for k in files if k.startswith("page-")],
-        "dossier": design["back"]["dossier"],
         "divider": cfg["layout"]["divider"],
         "pages": pages,
         "spineWidths": widths,
