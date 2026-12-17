@@ -133,7 +133,7 @@
   #v(2em)
   #set text(size: 8.5pt)
   Typeset by #cfg.book.typeset-by (#cfg.book.typeset-url) with Typst. \
-  Cover art by #vol.art-credits.
+  Cover art: #vol.art-credits.
 
   #if cfg.book.at("publisher-logo", default: "") != "" {
     place(bottom + center, image("/" + cfg.book.publisher-logo, width: 26mm))
@@ -157,6 +157,16 @@
 ]
 
 // ---------------------------------------------------------------- arc page
+// Sets the text as narrow as it goes without needing another line, so that no
+// single word is left over on the last one.
+#let balanced(body) = layout(size => {
+  let height(w) = measure(block(width: w, body)).height
+  let full = size.width * 84%
+  let w = full
+  while w > full * 0.4 and height(w - 1mm) == height(full) { w -= 1mm }
+  block(width: w, body)
+})
+
 #let arc-page(arc) = {
   pagebreak(to: "odd", weak: true)
   page(header: none, footer: none, margin: 12mm)[
@@ -172,7 +182,7 @@
       #v(1.5fr)
       #let ep = epigraphs.at(str(arc.number), default: none)
       #if ep != none [
-        #text(size: 12pt)["#ep.quote"]
+        #balanced(text(size: 12pt, hyphenate: false)["#ep.quote"])
         #v(0.2em)
         #text(size: 11pt)[– #ep.by]
       ]
